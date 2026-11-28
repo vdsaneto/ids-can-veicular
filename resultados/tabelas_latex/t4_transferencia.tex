@@ -1,0 +1,16 @@
+% Gerado por scripts/e7_tabelas_latex.py a partir de ec_final_v2.json. Não editar.
+\providecommand{\fx}[3]{\begin{tabular}[t]{@{}c@{}}#1\\[-3pt]{\tiny[#2--#3]}\end{tabular}}
+\begin{tabular}{lcccccccc}
+\hline
+ & \multicolumn{2}{c}{Unilateral$^{b}$} & \multicolumn{2}{c}{Calibrado$^{a,b}$} & \multicolumn{2}{c}{RF} & \multicolumn{2}{c}{Fusão} \\
+\textbf{Unidade} & \textit{rec.} & \texttt{FP\_o.} & \textit{rec.} & \texttt{FP\_o.} & \textit{rec.} & \texttt{FP\_o.} & \textit{rec.} & \texttt{FP\_o.} \\
+\hline
+ctt Impala & 0,995 & 0,002 & 1,000 & 0,002 & 1,000 & \fx{0,000}{0,000}{0,001} & 1,000 & 0,002 \\ % src: targets.ctt_impala.rf.range.units._all_noleak.operating.q0.999.recall
+ctt Traverse & 0,766 & 0,002 & 0,999 & 0,006 & 1,000 & \fx{0,003}{0,002}{0,003} & 1,000 & \fx{0,006}{0,005}{0,006} \\ % src: targets.ctt_traverse.rf.range.units._all_noleak.operating.q0.999.recall
+ctt Silverado & 0,912 & 0,004 & 0,910 & 0,003 & \fx{0,992}{0,990}{0,996} & 0,004 & \fx{0,961}{0,947}{0,971} & 0,006 \\ % src: targets.ctt_silverado.rf.range.units._all.operating.q0.999.recall
+ctt Forester & 0,988 & 0,000 & 0,988 & 0,001 & 0,999 & 0,001 & \fx{0,999}{0,999}{1,000} & 0,001 \\ % src: targets.ctt_subaru.rf.range.units._all.operating.q0.999.recall
+HCRL $\to$ ROAD fabricação & (0,966) & (0,002) & (0,905) & (0,000) & \fx{0,832}{0,731}{0,889} & 0,001 & 0,970 & 0,002 \\ % src: targets.road_from_hcrl.rf.range.units._fabricacao.operating.q0.999.recall | nativo: targets.road
+ROAD $\to$ HCRL & (0,996) & (0,002) & (0,997) & (0,052) & 0,996 & \fx{0,002}{0,002}{0,003} & 0,996 & 0,003 \\ % src: targets.hcrl_from_road.rf.range.units._all.operating.q0.999.recall | nativo: targets.hcrl
+ctt $\to$ CAN-MIRGU, injeções & (0,831) & (0,000) & (0,922) & (0,000) & \fx{0,887}{0,884}{0,888} & 0,000 & \fx{0,885}{0,882}{0,888} & 0,000 \\ % src: targets.mirgu_from_ctt.rf.range.units.real.operating.q0.999.recall | nativo: targets.mirgu
+\hline
+\end{tabular}

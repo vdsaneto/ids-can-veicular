@@ -1,0 +1,14 @@
+% Gerado por scripts/e7_tabelas_latex.py a partir de ec_final_v2.json. Não editar.
+\providecommand{\fx}[3]{\begin{tabular}[t]{@{}c@{}}#1\\[-3pt]{\tiny[#2--#3]}\end{tabular}}
+\begin{tabular}{lccccc}
+\hline
+ & \multicolumn{2}{c}{ROAD fabricação} & \texttt{coolant}$^{b}$ & \multicolumn{2}{c}{HCRL} \\
+\textbf{Detector} & \textit{recall} & \texttt{FP\_other} & \textit{recall} & \textit{recall} & \texttt{FP\_other} \\
+\hline
+Estatístico unilateral & 0,966 & 0,002 & 0,667 & 0,996 & 0,002 \\ % src: targets.road.stat4_uni.units._fabricacao.operating.q0.999.recall | max_engine_coolant_temp | hcrl._all
+Estatístico bilateral & 0,875 & 0,000 & 0,000 & 0,999 & 0,818 \\ % src: targets.road.stat4_bi.units._fabricacao.operating.q0.999.recall | max_engine_coolant_temp | hcrl._all
+Estatístico calibrado$^{a}$ & 0,905 & 0,000 & 0,000 & 0,997 & 0,052 \\ % src: targets.road.stat4_rate_cal.units._fabricacao.operating.q0.999.recall | max_engine_coolant_temp | hcrl._all
+RF & 0,909 & \fx{0,002}{0,001}{0,003} & 0,000 & 1,000 & \fx{0,004}{0,004}{0,005} \\ % src: targets.road.rf.range.units._fabricacao.operating.q0.999.recall | max_engine_coolant_temp | hcrl._all
+Fusão (RF + unilateral) & 0,970 & 0,002 & 0,667 & 1,000 & 0,005 \\ % src: targets.road.hyb_maxcal_uni4.range.units._fabricacao.operating.q0.999.recall | max_engine_coolant_temp | hcrl._all
+\hline
+\end{tabular}

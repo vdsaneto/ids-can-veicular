@@ -1,0 +1,13 @@
+# Dados brutos e processados — não redistribuídos (ver README, seção "Dados")
+data/
+
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Logs brutos de depuração da fase 2
+notebooks/output/phase2_tmp/
+
+.DS_Store

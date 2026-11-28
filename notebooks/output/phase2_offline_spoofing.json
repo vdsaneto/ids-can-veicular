@@ -1,0 +1,43 @@
+{
+  "attack_type": "spoofing",
+  "target_id": "0x0D0",
+  "detected": true,
+  "latency_s": 0.07472209699881205,
+  "detection_reason": "rf",
+  "fp_other_ids_during_attack": [
+    "0x00E",
+    "0x03D",
+    "0x0A7",
+    "0x125",
+    "0x162",
+    "0x19C",
+    "0x20E",
+    "0x239",
+    "0x274",
+    "0x2A3",
+    "0x354",
+    "0x366",
+    "0x407",
+    "0x5E1",
+    "0x69E",
+    "0x6E0"
+  ],
+  "n_fp_other_ids": 16,
+  "n_alerts_before_attack": 40,
+  "n_target_alerts": 3,
+  "mode": "offline_sim",
+  "speed": 1.0,
+  "theta_quantile": "q0.999",
+  "benign_capture": "road/ambient/ambient_dyno_drive_basic_short",
+  "calib_capture": "road/ambient/ambient_dyno_drive_extended_short",
+  "streaming_theta_rf": 0.35621999999999987,
+  "streaming_theta_baseline": 1843467999.9999979,
+  "artifact_theta_rf": 0.02,
+  "n_frames": 72383,
+  "n_benign_frames": 71783,
+  "n_attack_frames": 600,
+  "attack_window_s": [
+    12.0,
+    18.0
+  ]
+}

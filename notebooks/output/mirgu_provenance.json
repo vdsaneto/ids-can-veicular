@@ -1,0 +1,308 @@
+{
+ "params": {
+  "k": 32,
+  "mod": 128
+ },
+ "benign_spans": {
+  "Benign/Day_3/Benign_day3_file1": [
+   1684237040.838539,
+   1684242211.721128
+  ],
+  "Benign/Day_4/Benign_day4_file1": [
+   1684490560.931921,
+   1684496607.620726
+  ]
+ },
+ "queries": {
+  "Attack/Masquerade_attacks/Break_and_fog_light_masquerade_attack": {
+   "span": [
+    1698232894.363802,
+    1698233160.372604
+   ],
+   "n_samples": 3864,
+   "time_overlap_with_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "coverage_by_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "top_sources": [
+    [
+     "Attack/Real_attacks/Break_and_fog_light_attack",
+     0.9891
+    ],
+    [
+     "Benign/Day_3/Benign_day3_file1",
+     0.0
+    ],
+    [
+     "Benign/Day_4/Benign_day4_file1",
+     0.0
+    ]
+   ]
+  },
+  "Attack/Masquerade_attacks/Break_warning_masquerade_attack": {
+   "span": [
+    1698233215.764846,
+    1698233518.188955
+   ],
+   "n_samples": 4332,
+   "time_overlap_with_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "coverage_by_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "top_sources": [
+    [
+     "Attack/Real_attacks/Break_warning_attack",
+     0.5545
+    ],
+    [
+     "Benign/Day_3/Benign_day3_file1",
+     0.0
+    ],
+    [
+     "Benign/Day_4/Benign_day4_file1",
+     0.0
+    ]
+   ]
+  },
+  "Attack/Masquerade_attacks/Min_speedometer_masquerade_attack_1": {
+   "span": [
+    1698231124.225401,
+    1698231407.647923
+   ],
+   "n_samples": 4121,
+   "time_overlap_with_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "coverage_by_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "top_sources": [
+    [
+     "Attack/Real_attacks/Min_speedometer_attack_1",
+     0.5557
+    ],
+    [
+     "Benign/Day_3/Benign_day3_file1",
+     0.0
+    ],
+    [
+     "Benign/Day_4/Benign_day4_file1",
+     0.0
+    ]
+   ]
+  },
+  "Attack/Masquerade_attacks/Steering_angle_masquerade_attack": {
+   "span": [
+    1698233862.416588,
+    1698234052.680682
+   ],
+   "n_samples": 2760,
+   "time_overlap_with_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "coverage_by_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "top_sources": [
+    [
+     "Attack/Real_attacks/Steering_angle_attack",
+     0.6975
+    ],
+    [
+     "Benign/Day_3/Benign_day3_file1",
+     0.0
+    ],
+    [
+     "Benign/Day_4/Benign_day4_file1",
+     0.0
+    ]
+   ]
+  },
+  "Attack/Masquerade_attacks/Wiper_warning_masquerade_attack": {
+   "span": [
+    1698235085.714665,
+    1698235207.821696
+   ],
+   "n_samples": 1838,
+   "time_overlap_with_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "coverage_by_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "top_sources": [
+    [
+     "Attack/Real_attacks/Wiper_warning_attack",
+     0.9494
+    ],
+    [
+     "Benign/Day_3/Benign_day3_file1",
+     0.0
+    ],
+    [
+     "Benign/Day_4/Benign_day4_file1",
+     0.0
+    ]
+   ]
+  },
+  "Attack/Suspension_attacks/ID_07F_suspension_attack": {
+   "span": [
+    1683206665.477632,
+    1683206979.838107
+   ],
+   "n_samples": 4594,
+   "time_overlap_with_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "coverage_by_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "top_sources": [
+    [
+     "Benign/Day_3/Benign_day3_file1",
+     0.0
+    ],
+    [
+     "Benign/Day_4/Benign_day4_file1",
+     0.0
+    ],
+    [
+     "Attack/Real_attacks/Break_and_fog_light_attack",
+     0.0
+    ]
+   ]
+  },
+  "Attack/Suspension_attacks/ID_160_suspension_attack": {
+   "span": [
+    1683205408.034354,
+    1683205722.552396
+   ],
+   "n_samples": 4693,
+   "time_overlap_with_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "coverage_by_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "top_sources": [
+    [
+     "Benign/Day_3/Benign_day3_file1",
+     0.0
+    ],
+    [
+     "Benign/Day_4/Benign_day4_file1",
+     0.0
+    ],
+    [
+     "Attack/Real_attacks/Break_and_fog_light_attack",
+     0.0
+    ]
+   ]
+  },
+  "Attack/Suspension_attacks/ID_371_suspension_attack": {
+   "span": [
+    1683205722.552397,
+    1683206037.244945
+   ],
+   "n_samples": 4719,
+   "time_overlap_with_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "coverage_by_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "top_sources": [
+    [
+     "Benign/Day_3/Benign_day3_file1",
+     0.0
+    ],
+    [
+     "Benign/Day_4/Benign_day4_file1",
+     0.0
+    ],
+    [
+     "Attack/Real_attacks/Break_and_fog_light_attack",
+     0.0
+    ]
+   ]
+  },
+  "Attack/Suspension_attacks/ID_386_suspension_attack": {
+   "span": [
+    1683206037.244947,
+    1683206351.761562
+   ],
+   "n_samples": 4687,
+   "time_overlap_with_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "coverage_by_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "top_sources": [
+    [
+     "Benign/Day_3/Benign_day3_file1",
+     0.0
+    ],
+    [
+     "Benign/Day_4/Benign_day4_file1",
+     0.0
+    ],
+    [
+     "Attack/Real_attacks/Break_and_fog_light_attack",
+     0.0
+    ]
+   ]
+  },
+  "Attack/Suspension_attacks/ID_541_suspension_attack": {
+   "span": [
+    1683206351.761563,
+    1683206665.47763
+   ],
+   "n_samples": 4655,
+   "time_overlap_with_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "coverage_by_benign_days": {
+    "Benign/Day_3/Benign_day3_file1": 0.0,
+    "Benign/Day_4/Benign_day4_file1": 0.0
+   },
+   "top_sources": [
+    [
+     "Benign/Day_3/Benign_day3_file1",
+     0.0
+    ],
+    [
+     "Benign/Day_4/Benign_day4_file1",
+     0.0
+    ],
+    [
+     "Attack/Real_attacks/Break_and_fog_light_attack",
+     0.0
+    ]
+   ]
+  }
+ }
+}

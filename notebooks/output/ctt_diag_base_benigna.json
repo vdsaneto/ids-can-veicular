@@ -1,0 +1,3636 @@
+{
+ "params": {
+  "k": 32,
+  "mod": 128,
+  "ts_tol_s": 1e-06
+ },
+ "n_distinct_files": 174,
+ "calibration": {
+  "cross_vehicle_pairs_with_common": 0,
+  "cross_vehicle_max_coverage": 0.0
+ },
+ "per_file": [
+  {
+   "md5": "64e10705e78c1c9560a569c101b30cd6",
+   "vehicle": "impala",
+   "file": "DoS-3",
+   "appears_in": [
+    "set_01/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 1023,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "01c0d1df8aa001be91893a88dc0bbb94",
+   "vehicle": "impala",
+   "file": "DoS-4",
+   "appears_in": [
+    "set_01/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 6991,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:interval-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.000176,
+   "best_frac_at_mode": 0.0027
+  },
+  {
+   "md5": "8c4d7b3edc06ab1e504edcf7276b80a3",
+   "vehicle": "impala",
+   "file": "force-neutral-3",
+   "appears_in": [
+    "set_01/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 7126,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:double-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -7.3e-05,
+   "best_frac_at_mode": 0.0053
+  },
+  {
+   "md5": "249c1139af446ad42792998608a33ff4",
+   "vehicle": "impala",
+   "file": "force-neutral-4",
+   "appears_in": [
+    "set_01/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 6455,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:double-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -3.4e-05,
+   "best_frac_at_mode": 0.0028
+  },
+  {
+   "md5": "a1187e78cc51d7298334d63e8d209ff7",
+   "vehicle": "impala",
+   "file": "rpm-3",
+   "appears_in": [
+    "set_01/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 6267,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:triple-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 7.6e-05,
+   "best_frac_at_mode": 0.0029
+  },
+  {
+   "md5": "9db94017cfe41ff6671e06c6430caab4",
+   "vehicle": "impala",
+   "file": "rpm-4",
+   "appears_in": [
+    "set_01/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 6474,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:triple-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 6.2e-05,
+   "best_frac_at_mode": 0.0037
+  },
+  {
+   "md5": "d0ef4a1e78ca10f21b79e58f0a333d1e",
+   "vehicle": "impala",
+   "file": "standstill-3",
+   "appears_in": [
+    "set_01/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 4894,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:speed-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.000415,
+   "best_frac_at_mode": 0.0035
+  },
+  {
+   "md5": "27c8a2f8cc0fe586572515b6af3925aa",
+   "vehicle": "impala",
+   "file": "standstill-4",
+   "appears_in": [
+    "set_01/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 4915,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:speed-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 5e-05,
+   "best_frac_at_mode": 0.0028
+  },
+  {
+   "md5": "811a51b9d57eaa26735ce7b3ea27ac46",
+   "vehicle": "silverado",
+   "file": "DoS-3",
+   "appears_in": [
+    "set_01/test_02_unknown_vehicle_known_attack",
+    "set_03/train_01"
+   ],
+   "n_samples": 7380,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:interval-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -8.6e-05,
+   "best_frac_at_mode": 0.0034
+  },
+  {
+   "md5": "3436d5529a75fdb9f465b258ecaea02e",
+   "vehicle": "silverado",
+   "file": "DoS-4",
+   "appears_in": [
+    "set_01/test_02_unknown_vehicle_known_attack",
+    "set_03/train_01"
+   ],
+   "n_samples": 5361,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "21dc851752e082f37f89a76eb4e7942a",
+   "vehicle": "silverado",
+   "file": "force-neutral-3",
+   "appears_in": [
+    "set_01/test_02_unknown_vehicle_known_attack",
+    "set_03/train_01"
+   ],
+   "n_samples": 3498,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:double-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.000132,
+   "best_frac_at_mode": 0.0026
+  },
+  {
+   "md5": "414c7eee83c05aea0260a2b6612cf022",
+   "vehicle": "silverado",
+   "file": "force-neutral-4",
+   "appears_in": [
+    "set_01/test_02_unknown_vehicle_known_attack",
+    "set_03/train_01"
+   ],
+   "n_samples": 12770,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:double-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 9.4e-05,
+   "best_frac_at_mode": 0.0025
+  },
+  {
+   "md5": "bef35c020ec5dca788e7f7b400da8602",
+   "vehicle": "silverado",
+   "file": "rpm-3",
+   "appears_in": [
+    "set_01/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 4905,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:standstill-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -6.6e-05,
+   "best_frac_at_mode": 0.0041
+  },
+  {
+   "md5": "96f2eec8eedb31adc396fd1a24e0945b",
+   "vehicle": "silverado",
+   "file": "rpm-4",
+   "appears_in": [
+    "set_01/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 5052,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:standstill-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -2.5e-05,
+   "best_frac_at_mode": 0.0026
+  },
+  {
+   "md5": "3230e739c8729c23788f142e18f88154",
+   "vehicle": "silverado",
+   "file": "standstill-3",
+   "appears_in": [
+    "set_01/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 4905,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:rpm-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 6.6e-05,
+   "best_frac_at_mode": 0.0041
+  },
+  {
+   "md5": "9d34378a7d004c66ba961c484f996c01",
+   "vehicle": "silverado",
+   "file": "standstill-4",
+   "appears_in": [
+    "set_01/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 5052,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:rpm-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -9.4e-05,
+   "best_frac_at_mode": 0.0026
+  },
+  {
+   "md5": "cc6e24f0df2ddbf0277cfb783e621104",
+   "vehicle": "impala",
+   "file": "double-3",
+   "appears_in": [
+    "set_01/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 7126,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:force-neutral-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 7.3e-05,
+   "best_frac_at_mode": 0.0053
+  },
+  {
+   "md5": "670ae4b8a289c4c371b23ec821cb6b5d",
+   "vehicle": "impala",
+   "file": "double-4",
+   "appears_in": [
+    "set_01/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 6455,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:force-neutral-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -1.7e-05,
+   "best_frac_at_mode": 0.0034
+  },
+  {
+   "md5": "b0669a7adfbf58d421ac601ef4ef6ded",
+   "vehicle": "impala",
+   "file": "fuzzing-3",
+   "appears_in": [
+    "set_01/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 4514,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:systematic-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -7.8e-05,
+   "best_frac_at_mode": 0.0029
+  },
+  {
+   "md5": "cb7d02cc2491b05c267c098272c510ce",
+   "vehicle": "impala",
+   "file": "fuzzing-4",
+   "appears_in": [
+    "set_01/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 3144,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "3e934188673acee10d8248f6577602ca",
+   "vehicle": "impala",
+   "file": "interval-3",
+   "appears_in": [
+    "set_01/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 6175,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:systematic-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -5.6e-05,
+   "best_frac_at_mode": 0.0034
+  },
+  {
+   "md5": "63690dda7d0a31e79917742d27d90ba1",
+   "vehicle": "impala",
+   "file": "interval-4",
+   "appears_in": [
+    "set_01/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 6991,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:DoS-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 7e-06,
+   "best_frac_at_mode": 0.0021
+  },
+  {
+   "md5": "00c1b639714fbf4f52b773e1dd537806",
+   "vehicle": "impala",
+   "file": "speed-3",
+   "appears_in": [
+    "set_01/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 4894,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:standstill-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 0.000415,
+   "best_frac_at_mode": 0.0035
+  },
+  {
+   "md5": "272e6804fcf3188b6a7e55dfc655c7ba",
+   "vehicle": "impala",
+   "file": "speed-4",
+   "appears_in": [
+    "set_01/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 4915,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:standstill-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.000295,
+   "best_frac_at_mode": 0.0031
+  },
+  {
+   "md5": "58331e530b6777cc86b554a89f39066e",
+   "vehicle": "impala",
+   "file": "systematic-3",
+   "appears_in": [
+    "set_01/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 6175,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:interval-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.000216,
+   "best_frac_at_mode": 0.0036
+  },
+  {
+   "md5": "ea5f27eb928e99ee35736e8292f5075f",
+   "vehicle": "impala",
+   "file": "systematic-4",
+   "appears_in": [
+    "set_01/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 4514,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:fuzzing-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 1.5e-05,
+   "best_frac_at_mode": 0.0031
+  },
+  {
+   "md5": "0d63e861c318859c1f8a87da9ea25876",
+   "vehicle": "impala",
+   "file": "triple-3",
+   "appears_in": [
+    "set_01/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 6267,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:rpm-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -7.6e-05,
+   "best_frac_at_mode": 0.0029
+  },
+  {
+   "md5": "cc547645c099e684d40b27a8c2214995",
+   "vehicle": "impala",
+   "file": "triple-4",
+   "appears_in": [
+    "set_01/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 6474,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:rpm-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -6.2e-05,
+   "best_frac_at_mode": 0.0037
+  },
+  {
+   "md5": "2a9adaacd796d33910d322a101b7c32d",
+   "vehicle": "traverse",
+   "file": "double-3",
+   "appears_in": [
+    "set_01/test_04_unknown_vehicle_unknown_attack",
+    "set_02/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 8789,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "ec656ee7711af4465bdc380717f1cf0d",
+   "vehicle": "traverse",
+   "file": "double-4",
+   "appears_in": [
+    "set_01/test_04_unknown_vehicle_unknown_attack",
+    "set_02/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 10090,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "2934bc2f18a7379144232f950efb90d3",
+   "vehicle": "traverse",
+   "file": "fuzzing-3",
+   "appears_in": [
+    "set_01/test_04_unknown_vehicle_unknown_attack",
+    "set_02/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 3876,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "42b484efdc491a1f4ccc1d859bab5ae0",
+   "vehicle": "traverse",
+   "file": "fuzzing-4",
+   "appears_in": [
+    "set_01/test_04_unknown_vehicle_unknown_attack",
+    "set_02/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 4901,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "traverse:interval-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.000304,
+   "best_frac_at_mode": 0.0033
+  },
+  {
+   "md5": "40a2768a63d0b759d8775fd1511dd44f",
+   "vehicle": "traverse",
+   "file": "interval-3",
+   "appears_in": [
+    "set_01/test_04_unknown_vehicle_unknown_attack",
+    "set_02/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 6964,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "67f281eb2072c0e885bf06eea9970918",
+   "vehicle": "traverse",
+   "file": "interval-4",
+   "appears_in": [
+    "set_01/test_04_unknown_vehicle_unknown_attack",
+    "set_02/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 6724,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "694341234932d0a5d5da45a88758950f",
+   "vehicle": "traverse",
+   "file": "speed-3",
+   "appears_in": [
+    "set_01/test_04_unknown_vehicle_unknown_attack",
+    "set_02/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 20652,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "60575fb24b7c2e3909bf6864ce02cb4c",
+   "vehicle": "traverse",
+   "file": "speed-4",
+   "appears_in": [
+    "set_01/test_04_unknown_vehicle_unknown_attack",
+    "set_02/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 14625,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "00d221c9fd6c8e10989b1060fbf11416",
+   "vehicle": "traverse",
+   "file": "systematic-3",
+   "appears_in": [
+    "set_01/test_04_unknown_vehicle_unknown_attack",
+    "set_02/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 3958,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "1c0b0101c053717a7a48110dcdd9eceb",
+   "vehicle": "traverse",
+   "file": "systematic-4",
+   "appears_in": [
+    "set_01/test_04_unknown_vehicle_unknown_attack",
+    "set_02/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 2554,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "fc9993b43e09ad72c05a3659fb70558d",
+   "vehicle": "traverse",
+   "file": "triple-3",
+   "appears_in": [
+    "set_01/test_04_unknown_vehicle_unknown_attack",
+    "set_02/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 15421,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "33714a91c8f0d1619db115faac47eee7",
+   "vehicle": "traverse",
+   "file": "triple-4",
+   "appears_in": [
+    "set_01/test_04_unknown_vehicle_unknown_attack",
+    "set_02/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 4538,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "8cda6b12fc7aa87472abaf2d97084e54",
+   "vehicle": "impala",
+   "file": "DoS-1",
+   "appears_in": [
+    "set_01/train_01"
+   ],
+   "n_samples": 662,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "be837e567516b9400996393c24599fed",
+   "vehicle": "impala",
+   "file": "DoS-2",
+   "appears_in": [
+    "set_01/train_01"
+   ],
+   "n_samples": 2282,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "7b596c953a1a964b6b076ff43ed06f81",
+   "vehicle": "impala",
+   "file": "accessory-1",
+   "appears_in": [
+    "set_01/train_01"
+   ],
+   "n_samples": 1660,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "11ecfbf83a9638609101c158a5cea74e",
+   "vehicle": "impala",
+   "file": "accessory-2",
+   "appears_in": [
+    "set_01/train_01"
+   ],
+   "n_samples": 1831,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "e9db0c3f3a2352a8f0c1132cd98c096f",
+   "vehicle": "impala",
+   "file": "attack-free-1",
+   "appears_in": [
+    "set_01/train_01"
+   ],
+   "n_samples": 15034,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:standstill-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.001096,
+   "best_frac_at_mode": 0.0034
+  },
+  {
+   "md5": "971ca4776fa22c872b7753922b0ff80e",
+   "vehicle": "impala",
+   "file": "attack-free-2",
+   "appears_in": [
+    "set_01/train_01"
+   ],
+   "n_samples": 9980,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:standstill-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.001055,
+   "best_frac_at_mode": 0.0034
+  },
+  {
+   "md5": "2ed5007f369bec2e30e9901662eca30c",
+   "vehicle": "impala",
+   "file": "force-neutral-1",
+   "appears_in": [
+    "set_01/train_01"
+   ],
+   "n_samples": 5472,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "927ed5ed7eedaf11afd6573e45ccb748",
+   "vehicle": "impala",
+   "file": "force-neutral-2",
+   "appears_in": [
+    "set_01/train_01"
+   ],
+   "n_samples": 7695,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "578ec136ef343c51b57270e70bf96043",
+   "vehicle": "impala",
+   "file": "rpm-1",
+   "appears_in": [
+    "set_01/train_01"
+   ],
+   "n_samples": 6590,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "5720f173876d86a9165a4e8d46b529ae",
+   "vehicle": "impala",
+   "file": "rpm-2",
+   "appears_in": [
+    "set_01/train_01"
+   ],
+   "n_samples": 6423,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "ff688c85c406d8a12ad16b7aaef89e72",
+   "vehicle": "impala",
+   "file": "standstill-1",
+   "appears_in": [
+    "set_01/train_01"
+   ],
+   "n_samples": 15034,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:attack-free-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 0.001096,
+   "best_frac_at_mode": 0.0034
+  },
+  {
+   "md5": "15f647257437b8922d0778932bff8c2d",
+   "vehicle": "impala",
+   "file": "standstill-2",
+   "appears_in": [
+    "set_01/train_01"
+   ],
+   "n_samples": 9980,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "impala:attack-free-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 0.001055,
+   "best_frac_at_mode": 0.0034
+  },
+  {
+   "md5": "9e9eb134777b34d21fcc38d1feea3765",
+   "vehicle": "subaru",
+   "file": "double-3",
+   "appears_in": [
+    "set_02/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 5351,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "subaru:triple-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 4.6e-05,
+   "best_frac_at_mode": 0.0041
+  },
+  {
+   "md5": "6a813cf034515d4f4dcc13ad46c7887f",
+   "vehicle": "subaru",
+   "file": "double-4",
+   "appears_in": [
+    "set_02/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 4716,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "subaru:triple-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 3.7e-05,
+   "best_frac_at_mode": 0.003
+  },
+  {
+   "md5": "48ee5c59ec23d21b820d4d0189d96280",
+   "vehicle": "subaru",
+   "file": "fuzzing-3",
+   "appears_in": [
+    "set_02/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 3942,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "subaru:systematic-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.000206,
+   "best_frac_at_mode": 0.0033
+  },
+  {
+   "md5": "8a2336aa8bc4fdede71d18ffe8ff34da",
+   "vehicle": "subaru",
+   "file": "fuzzing-4",
+   "appears_in": [
+    "set_02/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 4832,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "subaru:systematic-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.000149,
+   "best_frac_at_mode": 0.0035
+  },
+  {
+   "md5": "8ad9bac4e6833ce4d961562d16503390",
+   "vehicle": "subaru",
+   "file": "interval-3",
+   "appears_in": [
+    "set_02/test_02_unknown_vehicle_known_attack",
+    "set_04/train_01"
+   ],
+   "n_samples": 2900,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "3afcedd4d9096a902911f301807f0a1c",
+   "vehicle": "subaru",
+   "file": "interval-4",
+   "appears_in": [
+    "set_02/test_02_unknown_vehicle_known_attack",
+    "set_04/train_01"
+   ],
+   "n_samples": 7117,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "6519c2a54e7acdeff43a22df7de94076",
+   "vehicle": "subaru",
+   "file": "speed-3",
+   "appears_in": [
+    "set_02/test_02_unknown_vehicle_known_attack",
+    "set_04/train_01"
+   ],
+   "n_samples": 5086,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "db33e20cd924f45d72ac99de06e1d145",
+   "vehicle": "subaru",
+   "file": "speed-4",
+   "appears_in": [
+    "set_02/test_02_unknown_vehicle_known_attack",
+    "set_04/train_01"
+   ],
+   "n_samples": 3882,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "509e04af5b3412872382e19a85c6dda3",
+   "vehicle": "subaru",
+   "file": "systematic-3",
+   "appears_in": [
+    "set_02/test_02_unknown_vehicle_known_attack",
+    "set_04/train_01"
+   ],
+   "n_samples": 7762,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "8ea8316803944ef551e23ae2f08e71a6",
+   "vehicle": "subaru",
+   "file": "systematic-4",
+   "appears_in": [
+    "set_02/test_02_unknown_vehicle_known_attack",
+    "set_04/train_01"
+   ],
+   "n_samples": 9780,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "subaru:double-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -5.8e-05,
+   "best_frac_at_mode": 0.0026
+  },
+  {
+   "md5": "27bfe8701f7462dc837258c423f8ae83",
+   "vehicle": "subaru",
+   "file": "triple-3",
+   "appears_in": [
+    "set_02/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 5351,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "subaru:double-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -4.6e-05,
+   "best_frac_at_mode": 0.0041
+  },
+  {
+   "md5": "771cd4cf48ce6cc5ce16ae36ed5d750b",
+   "vehicle": "subaru",
+   "file": "triple-4",
+   "appears_in": [
+    "set_02/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 4716,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "subaru:double-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -3.7e-05,
+   "best_frac_at_mode": 0.003
+  },
+  {
+   "md5": "19bcc464d5911cfff3d609fe06a9425e",
+   "vehicle": "traverse",
+   "file": "DoS-3",
+   "appears_in": [
+    "set_02/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 7408,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "traverse:fuzzing-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 0.000255,
+   "best_frac_at_mode": 0.0023
+  },
+  {
+   "md5": "02e46670d1521f8bcbd06f2461c3c0f8",
+   "vehicle": "traverse",
+   "file": "DoS-4",
+   "appears_in": [
+    "set_02/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 4027,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "494ad59bf745e35b7ccad3298e1b57b2",
+   "vehicle": "traverse",
+   "file": "force-neutral-3",
+   "appears_in": [
+    "set_02/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 32841,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "48c7c0082dd309dca9de0cf1b40a501c",
+   "vehicle": "traverse",
+   "file": "force-neutral-4",
+   "appears_in": [
+    "set_02/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 20656,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "fb855870a62f1f1efcaa72cc536deaf7",
+   "vehicle": "traverse",
+   "file": "rpm-3",
+   "appears_in": [
+    "set_02/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 9769,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "02ec5f6d20773724a761c93c6ada5ae2",
+   "vehicle": "traverse",
+   "file": "rpm-4",
+   "appears_in": [
+    "set_02/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 8111,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "6424810c72c642e32e1170c1de224598",
+   "vehicle": "traverse",
+   "file": "standstill-3",
+   "appears_in": [
+    "set_02/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 5218,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "84de87cbba27adef5469e4339cc1abeb",
+   "vehicle": "traverse",
+   "file": "standstill-4",
+   "appears_in": [
+    "set_02/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 6272,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "619c676132a17bc773ff12397b745484",
+   "vehicle": "subaru",
+   "file": "DoS-3",
+   "appears_in": [
+    "set_02/test_04_unknown_vehicle_unknown_attack"
+   ],
+   "n_samples": 2107,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "02bfc600878d56dc510dca80ea6e2169",
+   "vehicle": "subaru",
+   "file": "DoS-4",
+   "appears_in": [
+    "set_02/test_04_unknown_vehicle_unknown_attack"
+   ],
+   "n_samples": 5029,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "subaru:fuzzing-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 3.8e-05,
+   "best_frac_at_mode": 0.0028
+  },
+  {
+   "md5": "b153603479d09f5243df180539dd3d39",
+   "vehicle": "subaru",
+   "file": "force-neutral-3",
+   "appears_in": [
+    "set_02/test_04_unknown_vehicle_unknown_attack"
+   ],
+   "n_samples": 3779,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "f8a36c9f4192ea4b34961a5053001d85",
+   "vehicle": "subaru",
+   "file": "force-neutral-4",
+   "appears_in": [
+    "set_02/test_04_unknown_vehicle_unknown_attack"
+   ],
+   "n_samples": 6750,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "59361a3b2eb57a85b962cc3ba9cecbd3",
+   "vehicle": "subaru",
+   "file": "rpm-3",
+   "appears_in": [
+    "set_02/test_04_unknown_vehicle_unknown_attack",
+    "set_04/train_01"
+   ],
+   "n_samples": 5408,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "52f8575c52adab4c74a9826d27693e7d",
+   "vehicle": "subaru",
+   "file": "rpm-4",
+   "appears_in": [
+    "set_02/test_04_unknown_vehicle_unknown_attack",
+    "set_04/train_01"
+   ],
+   "n_samples": 4934,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "b48ca2b26797b7779e32672b15815d5d",
+   "vehicle": "subaru",
+   "file": "standstill-3",
+   "appears_in": [
+    "set_02/test_04_unknown_vehicle_unknown_attack",
+    "set_04/train_01"
+   ],
+   "n_samples": 6361,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "9e2d8049a090e489908bae913d57144a",
+   "vehicle": "subaru",
+   "file": "standstill-4",
+   "appears_in": [
+    "set_02/test_04_unknown_vehicle_unknown_attack",
+    "set_04/train_01"
+   ],
+   "n_samples": 2696,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "171e7f0e7dbee0eae5665129d8ba0c96",
+   "vehicle": "traverse",
+   "file": "accessory-1",
+   "appears_in": [
+    "set_02/train_01"
+   ],
+   "n_samples": 4109,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "traverse:rpm-accessory-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.001068,
+   "best_frac_at_mode": 0.0034
+  },
+  {
+   "md5": "c4c741f0455e57f11e4b692d02aec559",
+   "vehicle": "traverse",
+   "file": "accessory-2",
+   "appears_in": [
+    "set_02/train_01"
+   ],
+   "n_samples": 2464,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "traverse:rpm-accessory-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.000785,
+   "best_frac_at_mode": 0.0049
+  },
+  {
+   "md5": "bd11417ebbef86a69e3ce8bf50be426a",
+   "vehicle": "traverse",
+   "file": "attack-free-1",
+   "appears_in": [
+    "set_02/train_01"
+   ],
+   "n_samples": 6917,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "5254221eab5d891657db83fc5593fc5b",
+   "vehicle": "traverse",
+   "file": "attack-free-2",
+   "appears_in": [
+    "set_02/train_01"
+   ],
+   "n_samples": 4446,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "c34e656ef7ecb8f43f46348cf44e33dc",
+   "vehicle": "traverse",
+   "file": "double-1",
+   "appears_in": [
+    "set_02/train_01",
+    "set_04/test_04_unknown_vehicle_unknown_attack"
+   ],
+   "n_samples": 8512,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "9ace13535ea2c6140aa38cdc3c4996d6",
+   "vehicle": "traverse",
+   "file": "double-2",
+   "appears_in": [
+    "set_02/train_01",
+    "set_04/test_04_unknown_vehicle_unknown_attack"
+   ],
+   "n_samples": 3588,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "d1b9bc0f82c14f2c7548162e1ce8b612",
+   "vehicle": "traverse",
+   "file": "fuzzing-1",
+   "appears_in": [
+    "set_02/train_01",
+    "set_04/test_04_unknown_vehicle_unknown_attack"
+   ],
+   "n_samples": 8710,
+   "coverage_by_union_of_others": 0.8505,
+   "best_source": "traverse:DoS-3",
+   "best_coverage": 0.8505,
+   "best_dts_mode_s": -0.000255,
+   "best_frac_at_mode": 0.0023
+  },
+  {
+   "md5": "9519a6851197dc11300567de23d20b78",
+   "vehicle": "traverse",
+   "file": "fuzzing-2",
+   "appears_in": [
+    "set_02/train_01",
+    "set_04/test_04_unknown_vehicle_unknown_attack"
+   ],
+   "n_samples": 8937,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "c4d7e5b3b706f423c503c6dd7b78e643",
+   "vehicle": "traverse",
+   "file": "interval-1",
+   "appears_in": [
+    "set_02/train_01",
+    "set_04/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 4901,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "traverse:fuzzing-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.000206,
+   "best_frac_at_mode": 0.0033
+  },
+  {
+   "md5": "f8df71fc5dc5ceb73e2ad7b0951004da",
+   "vehicle": "traverse",
+   "file": "interval-2",
+   "appears_in": [
+    "set_02/train_01",
+    "set_04/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 12933,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "9236fb6121487d624dbffc2597e6e33c",
+   "vehicle": "traverse",
+   "file": "speed-1",
+   "appears_in": [
+    "set_02/train_01",
+    "set_04/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 20458,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "8da52e81baea556cd203fd2e347ac15d",
+   "vehicle": "traverse",
+   "file": "speed-2",
+   "appears_in": [
+    "set_02/train_01",
+    "set_04/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 20925,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "0a9ea95d076c632e668c1e0eca1207db",
+   "vehicle": "traverse",
+   "file": "systematic-1",
+   "appears_in": [
+    "set_02/train_01",
+    "set_04/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 4024,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "d33b6bd30a4280ecc660f11acbafacf6",
+   "vehicle": "traverse",
+   "file": "systematic-2",
+   "appears_in": [
+    "set_02/train_01",
+    "set_04/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 3552,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "ef7542aba7a0752865c11fbc2f02d250",
+   "vehicle": "traverse",
+   "file": "triple-1",
+   "appears_in": [
+    "set_02/train_01",
+    "set_04/test_04_unknown_vehicle_unknown_attack"
+   ],
+   "n_samples": 13656,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "b4f4e9a187775c2bd27781cf66232c80",
+   "vehicle": "traverse",
+   "file": "triple-2",
+   "appears_in": [
+    "set_02/train_01",
+    "set_04/test_04_unknown_vehicle_unknown_attack"
+   ],
+   "n_samples": 5195,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "4094da1606344ae624c352ac3b1168a1",
+   "vehicle": "silverado",
+   "file": "DoS-1",
+   "appears_in": [
+    "set_03/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 1594,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "60eb9bcaf4c3960f49dde1121f7e08e6",
+   "vehicle": "silverado",
+   "file": "DoS-2",
+   "appears_in": [
+    "set_03/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 3057,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "c35e2fb2d3d6e9b8819d87623da51597",
+   "vehicle": "silverado",
+   "file": "double-1",
+   "appears_in": [
+    "set_03/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 9972,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:force-neutral-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -9.7e-05,
+   "best_frac_at_mode": 0.0031
+  },
+  {
+   "md5": "7184ce07bbb0ed9bb3cffb0c95fe3a74",
+   "vehicle": "silverado",
+   "file": "double-2",
+   "appears_in": [
+    "set_03/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 7310,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:force-neutral-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 1.8e-05,
+   "best_frac_at_mode": 0.0023
+  },
+  {
+   "md5": "11618ae46698673bd2fafd0b57c0c9b5",
+   "vehicle": "silverado",
+   "file": "force-neutral-1",
+   "appears_in": [
+    "set_03/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 9972,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:double-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 9.7e-05,
+   "best_frac_at_mode": 0.0031
+  },
+  {
+   "md5": "5ad35a167443e99cb25b42be99ae0d1b",
+   "vehicle": "silverado",
+   "file": "force-neutral-2",
+   "appears_in": [
+    "set_03/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 7310,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:double-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -1.8e-05,
+   "best_frac_at_mode": 0.0023
+  },
+  {
+   "md5": "667a2cac27eb899bcdf30acda546e949",
+   "vehicle": "silverado",
+   "file": "fuzzing-1",
+   "appears_in": [
+    "set_03/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 7802,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:interval-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -5.1e-05,
+   "best_frac_at_mode": 0.0035
+  },
+  {
+   "md5": "6630bac031b63c78d3a21523aedb7af8",
+   "vehicle": "silverado",
+   "file": "fuzzing-2",
+   "appears_in": [
+    "set_03/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 6175,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "307a393a02175e421f742c11856e01fb",
+   "vehicle": "silverado",
+   "file": "triple-1",
+   "appears_in": [
+    "set_03/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 4115,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:rpm-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.000198,
+   "best_frac_at_mode": 0.0034
+  },
+  {
+   "md5": "3859676bace838b8d641d60e77a96b08",
+   "vehicle": "silverado",
+   "file": "triple-2",
+   "appears_in": [
+    "set_03/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 8943,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:rpm-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 0.000355,
+   "best_frac_at_mode": 0.0031
+  },
+  {
+   "md5": "d9679197408a9120f2ac7d1149b4f895",
+   "vehicle": "subaru",
+   "file": "DoS-1",
+   "appears_in": [
+    "set_03/test_02_unknown_vehicle_known_attack",
+    "set_04/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 5007,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "subaru:fuzzing-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -8.9e-05,
+   "best_frac_at_mode": 0.0026
+  },
+  {
+   "md5": "739b85551abdffa5bf1a86d90686a8c3",
+   "vehicle": "subaru",
+   "file": "DoS-2",
+   "appears_in": [
+    "set_03/test_02_unknown_vehicle_known_attack",
+    "set_04/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 5379,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "e1944499ca053b76d7604e586a0cabfb",
+   "vehicle": "subaru",
+   "file": "double-1",
+   "appears_in": [
+    "set_03/test_02_unknown_vehicle_known_attack",
+    "set_04/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 9780,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "subaru:systematic-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 5.8e-05,
+   "best_frac_at_mode": 0.0026
+  },
+  {
+   "md5": "77ad1b6e8363c55ef50f8a898828b335",
+   "vehicle": "subaru",
+   "file": "double-2",
+   "appears_in": [
+    "set_03/test_02_unknown_vehicle_known_attack",
+    "set_04/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 5232,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "subaru:triple-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.000159,
+   "best_frac_at_mode": 0.0032
+  },
+  {
+   "md5": "8126df265a576bcae189c258eee611dd",
+   "vehicle": "subaru",
+   "file": "force-neutral-1",
+   "appears_in": [
+    "set_03/test_02_unknown_vehicle_known_attack",
+    "set_04/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 4134,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "19116eeca5381a2dc0013c3904cafffd",
+   "vehicle": "subaru",
+   "file": "force-neutral-2",
+   "appears_in": [
+    "set_03/test_02_unknown_vehicle_known_attack",
+    "set_04/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 3622,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "abcfdff4c1f51d70b8e0a82ff6f2c5ee",
+   "vehicle": "subaru",
+   "file": "fuzzing-1",
+   "appears_in": [
+    "set_03/test_02_unknown_vehicle_known_attack",
+    "set_04/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 5007,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "subaru:DoS-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -5.4e-05,
+   "best_frac_at_mode": 0.0026
+  },
+  {
+   "md5": "896505dc67fc1e14763df814fbd826f9",
+   "vehicle": "subaru",
+   "file": "fuzzing-2",
+   "appears_in": [
+    "set_03/test_02_unknown_vehicle_known_attack",
+    "set_04/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 5029,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "subaru:DoS-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -3.8e-05,
+   "best_frac_at_mode": 0.0028
+  },
+  {
+   "md5": "d4679523cbda31c1a103e3e76202e1a7",
+   "vehicle": "subaru",
+   "file": "triple-1",
+   "appears_in": [
+    "set_03/test_02_unknown_vehicle_known_attack",
+    "set_04/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 3839,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "260d117e562d8a5dd86631e51959137f",
+   "vehicle": "subaru",
+   "file": "triple-2",
+   "appears_in": [
+    "set_03/test_02_unknown_vehicle_known_attack",
+    "set_04/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 5232,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "subaru:double-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 0.000159,
+   "best_frac_at_mode": 0.0032
+  },
+  {
+   "md5": "49830a99718b4b75cf4be9a032a54806",
+   "vehicle": "silverado",
+   "file": "interval-1",
+   "appears_in": [
+    "set_03/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 7380,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:DoS-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 8.6e-05,
+   "best_frac_at_mode": 0.0034
+  },
+  {
+   "md5": "57576c0e3d6bdf95ade8a1c2ff4d4553",
+   "vehicle": "silverado",
+   "file": "interval-2",
+   "appears_in": [
+    "set_03/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 7802,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:fuzzing-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 5.1e-05,
+   "best_frac_at_mode": 0.0035
+  },
+  {
+   "md5": "10e6fcfc18686af0cb75baa1cbedcd1e",
+   "vehicle": "silverado",
+   "file": "rpm-1",
+   "appears_in": [
+    "set_03/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 4115,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:triple-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 8.1e-05,
+   "best_frac_at_mode": 0.0034
+  },
+  {
+   "md5": "133690c480a87dcd94112cefd1e315ba",
+   "vehicle": "silverado",
+   "file": "rpm-2",
+   "appears_in": [
+    "set_03/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 8943,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:triple-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.000355,
+   "best_frac_at_mode": 0.0031
+  },
+  {
+   "md5": "9b7a23f0cb7e19ed1201b23bcdbf8355",
+   "vehicle": "silverado",
+   "file": "rpm-accessory-1",
+   "appears_in": [
+    "set_03/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 1234,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:speed-accessory-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -4.6e-05,
+   "best_frac_at_mode": 0.0049
+  },
+  {
+   "md5": "895a63eb35176f052bccc0ad938fdd97",
+   "vehicle": "silverado",
+   "file": "rpm-accessory-2",
+   "appears_in": [
+    "set_03/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 1158,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:speed-accessory-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -9e-06,
+   "best_frac_at_mode": 0.0052
+  },
+  {
+   "md5": "309f87934f095c506a2b473c70cd62ac",
+   "vehicle": "silverado",
+   "file": "speed-1",
+   "appears_in": [
+    "set_03/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 9972,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:double-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 7.1e-05,
+   "best_frac_at_mode": 0.0024
+  },
+  {
+   "md5": "5f4a026b26b6e8325eb7aa63fe2685c2",
+   "vehicle": "silverado",
+   "file": "speed-2",
+   "appears_in": [
+    "set_03/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 7310,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:double-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 2.9e-05,
+   "best_frac_at_mode": 0.0022
+  },
+  {
+   "md5": "16e61563805201d5afc5874e374528dc",
+   "vehicle": "silverado",
+   "file": "speed-accessory-1",
+   "appears_in": [
+    "set_03/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 1234,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:rpm-accessory-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 2.5e-05,
+   "best_frac_at_mode": 0.0057
+  },
+  {
+   "md5": "700e130b5fd70aaa5e94b7313b0cd566",
+   "vehicle": "silverado",
+   "file": "speed-accessory-2",
+   "appears_in": [
+    "set_03/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 1158,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:rpm-accessory-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 9e-06,
+   "best_frac_at_mode": 0.0052
+  },
+  {
+   "md5": "838d84f92dc5f927776bb22c78f022bf",
+   "vehicle": "silverado",
+   "file": "standstill-1",
+   "appears_in": [
+    "set_03/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 4115,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:triple-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -9.6e-05,
+   "best_frac_at_mode": 0.0027
+  },
+  {
+   "md5": "82214d4110541c57465b2daaead07f6b",
+   "vehicle": "silverado",
+   "file": "standstill-2",
+   "appears_in": [
+    "set_03/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 8943,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:triple-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 5.4e-05,
+   "best_frac_at_mode": 0.0026
+  },
+  {
+   "md5": "a13f99ec22c2ca425b82f74e10e6adea",
+   "vehicle": "silverado",
+   "file": "systematic-1",
+   "appears_in": [
+    "set_03/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 6098,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "46c3ab48a02b9c17d58a3bf9eeaaa795",
+   "vehicle": "silverado",
+   "file": "systematic-2",
+   "appears_in": [
+    "set_03/test_03_known_vehicle_unknown_attack"
+   ],
+   "n_samples": 4472,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "e9ba54afe092ddac10dab5b92c0f7f1a",
+   "vehicle": "subaru",
+   "file": "interval-1",
+   "appears_in": [
+    "set_03/test_04_unknown_vehicle_unknown_attack",
+    "set_04/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 5801,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "10d6aa8ddf11b49ecb56e9bf7fa7b869",
+   "vehicle": "subaru",
+   "file": "interval-2",
+   "appears_in": [
+    "set_03/test_04_unknown_vehicle_unknown_attack",
+    "set_04/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 3575,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "bb51ad4beff596ae15457f148f91eb1b",
+   "vehicle": "subaru",
+   "file": "rpm-1",
+   "appears_in": [
+    "set_03/test_04_unknown_vehicle_unknown_attack",
+    "set_04/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 3787,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "07f527f10c08e3bdde56bc17b9726997",
+   "vehicle": "subaru",
+   "file": "rpm-2",
+   "appears_in": [
+    "set_03/test_04_unknown_vehicle_unknown_attack",
+    "set_04/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 4557,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "6e69fb15ed0ed22388d2e7d97f517c60",
+   "vehicle": "subaru",
+   "file": "rpm-accessory-1",
+   "appears_in": [
+    "set_03/test_04_unknown_vehicle_unknown_attack",
+    "set_04/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 988,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "02e1ef09a51d1f2b5f87d2a1497b2ab9",
+   "vehicle": "subaru",
+   "file": "rpm-accessory-2",
+   "appears_in": [
+    "set_03/test_04_unknown_vehicle_unknown_attack",
+    "set_04/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 1051,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "43ae1ad5b6836e8ad805bcb8875c89ac",
+   "vehicle": "subaru",
+   "file": "speed-1",
+   "appears_in": [
+    "set_03/test_04_unknown_vehicle_unknown_attack",
+    "set_04/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 5835,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "95df51d65c541a7f90d7dea4f106673f",
+   "vehicle": "subaru",
+   "file": "speed-2",
+   "appears_in": [
+    "set_03/test_04_unknown_vehicle_unknown_attack",
+    "set_04/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 5544,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "0c5e6532d5c7fb2bafeac56858990240",
+   "vehicle": "subaru",
+   "file": "speed-accessory-1",
+   "appears_in": [
+    "set_03/test_04_unknown_vehicle_unknown_attack",
+    "set_04/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 2056,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "b4febd227fd6aaaf4379af644251abea",
+   "vehicle": "subaru",
+   "file": "speed-accessory-2",
+   "appears_in": [
+    "set_03/test_04_unknown_vehicle_unknown_attack",
+    "set_04/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 1294,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "e696eebc7e0245dcc06ac5c9cec2b31f",
+   "vehicle": "subaru",
+   "file": "standstill-1",
+   "appears_in": [
+    "set_03/test_04_unknown_vehicle_unknown_attack",
+    "set_04/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 2384,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "7b2c9a32bb7c89bb29ceb13cf2c38deb",
+   "vehicle": "subaru",
+   "file": "standstill-2",
+   "appears_in": [
+    "set_03/test_04_unknown_vehicle_unknown_attack",
+    "set_04/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 6873,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "70938d51cc933f72b9ff7586f1d95fc4",
+   "vehicle": "subaru",
+   "file": "systematic-1",
+   "appears_in": [
+    "set_03/test_04_unknown_vehicle_unknown_attack",
+    "set_04/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 3942,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "subaru:fuzzing-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -6.3e-05,
+   "best_frac_at_mode": 0.003
+  },
+  {
+   "md5": "f4e46488ee54bdfa9d8267cb84a876bd",
+   "vehicle": "subaru",
+   "file": "systematic-2",
+   "appears_in": [
+    "set_03/test_04_unknown_vehicle_unknown_attack",
+    "set_04/test_01_known_vehicle_known_attack"
+   ],
+   "n_samples": 4832,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "subaru:fuzzing-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.000272,
+   "best_frac_at_mode": 0.0033
+  },
+  {
+   "md5": "c6ea9128961f908148433a5736ecf48b",
+   "vehicle": "silverado",
+   "file": "accessory-3",
+   "appears_in": [
+    "set_03/train_01"
+   ],
+   "n_samples": 1727,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "54ad827a8d06f1481ff544010c86a9f6",
+   "vehicle": "silverado",
+   "file": "accessory-4",
+   "appears_in": [
+    "set_03/train_01"
+   ],
+   "n_samples": 3500,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "fdb53f73d2950bae632852ef2fc0c50a",
+   "vehicle": "silverado",
+   "file": "attack-free-3",
+   "appears_in": [
+    "set_03/train_01"
+   ],
+   "n_samples": 13354,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "f78cc06e3ada2d6fa5ea7b07e901a56c",
+   "vehicle": "silverado",
+   "file": "attack-free-4",
+   "appears_in": [
+    "set_03/train_01"
+   ],
+   "n_samples": 10367,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "ba6b50b1b479466076e96d613a4b6b1e",
+   "vehicle": "silverado",
+   "file": "double-3",
+   "appears_in": [
+    "set_03/train_01"
+   ],
+   "n_samples": 3498,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:force-neutral-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 3e-05,
+   "best_frac_at_mode": 0.0046
+  },
+  {
+   "md5": "efa232e965e5146126ee9c0807ab1218",
+   "vehicle": "silverado",
+   "file": "double-4",
+   "appears_in": [
+    "set_03/train_01"
+   ],
+   "n_samples": 12770,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:force-neutral-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -9.4e-05,
+   "best_frac_at_mode": 0.0025
+  },
+  {
+   "md5": "11e9735281fb5229dc2b14df2f9034f9",
+   "vehicle": "silverado",
+   "file": "fuzzing-3",
+   "appears_in": [
+    "set_03/train_01"
+   ],
+   "n_samples": 2285,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "7d518d68c858c5d6f4b1e14aaff3509c",
+   "vehicle": "silverado",
+   "file": "fuzzing-4",
+   "appears_in": [
+    "set_03/train_01"
+   ],
+   "n_samples": 6108,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "ca82619c42e5aef13631c93455e535a6",
+   "vehicle": "silverado",
+   "file": "triple-3",
+   "appears_in": [
+    "set_03/train_01"
+   ],
+   "n_samples": 4905,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:rpm-3",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -3.9e-05,
+   "best_frac_at_mode": 0.0024
+  },
+  {
+   "md5": "bfa3e202f4737da2a2c87897fbd9e615",
+   "vehicle": "silverado",
+   "file": "triple-4",
+   "appears_in": [
+    "set_03/train_01"
+   ],
+   "n_samples": 5052,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "silverado:rpm-4",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": -0.00019,
+   "best_frac_at_mode": 0.0036
+  },
+  {
+   "md5": "ec35ec1dcfa89aba78b69a6fde82aea1",
+   "vehicle": "traverse",
+   "file": "rpm-1",
+   "appears_in": [
+    "set_04/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 25472,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "dea0c78f8d72befc578ecbd08f3175ce",
+   "vehicle": "traverse",
+   "file": "rpm-2",
+   "appears_in": [
+    "set_04/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 15468,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "bc6c04ac8ef5e24fcef2447320cd1697",
+   "vehicle": "traverse",
+   "file": "rpm-accessory-1",
+   "appears_in": [
+    "set_04/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 4109,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "traverse:accessory-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 0.000346,
+   "best_frac_at_mode": 0.0034
+  },
+  {
+   "md5": "ac7866df8562e9a645d9dbfb6cfc0e25",
+   "vehicle": "traverse",
+   "file": "rpm-accessory-2",
+   "appears_in": [
+    "set_04/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 2464,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "traverse:accessory-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 0.000785,
+   "best_frac_at_mode": 0.0049
+  },
+  {
+   "md5": "2ad7405226bac034c86a7803890782cd",
+   "vehicle": "traverse",
+   "file": "speed-accessory-1",
+   "appears_in": [
+    "set_04/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 4109,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "traverse:accessory-1",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 0.000539,
+   "best_frac_at_mode": 0.0029
+  },
+  {
+   "md5": "8ff9a76291f2921095c31e9c4fdd2dbe",
+   "vehicle": "traverse",
+   "file": "speed-accessory-2",
+   "appears_in": [
+    "set_04/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 2464,
+   "coverage_by_union_of_others": 1.0,
+   "best_source": "traverse:accessory-2",
+   "best_coverage": 1.0,
+   "best_dts_mode_s": 0.000208,
+   "best_frac_at_mode": 0.0037
+  },
+  {
+   "md5": "d385edf4e44354c0eaf5078920913781",
+   "vehicle": "traverse",
+   "file": "standstill-1",
+   "appears_in": [
+    "set_04/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 9473,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "0cf781f73260570adaa9019a855f9df1",
+   "vehicle": "traverse",
+   "file": "standstill-2",
+   "appears_in": [
+    "set_04/test_02_unknown_vehicle_known_attack"
+   ],
+   "n_samples": 4768,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "3f15a721e1333478277434348bcde6dc",
+   "vehicle": "traverse",
+   "file": "DoS-1",
+   "appears_in": [
+    "set_04/test_04_unknown_vehicle_unknown_attack"
+   ],
+   "n_samples": 3069,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "ad8c594d03e0ff0bdf4d9b89309ea9a5",
+   "vehicle": "traverse",
+   "file": "DoS-2",
+   "appears_in": [
+    "set_04/test_04_unknown_vehicle_unknown_attack"
+   ],
+   "n_samples": 3008,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "eb25cf2f137c3c891894471321c7cc3b",
+   "vehicle": "traverse",
+   "file": "force-neutral-1",
+   "appears_in": [
+    "set_04/test_04_unknown_vehicle_unknown_attack"
+   ],
+   "n_samples": 3869,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "a8ef9a8c2a9762672ad38f3cb9594789",
+   "vehicle": "traverse",
+   "file": "force-neutral-2",
+   "appears_in": [
+    "set_04/test_04_unknown_vehicle_unknown_attack"
+   ],
+   "n_samples": 3571,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "ca84d7d0ccc58528a1ba5f13fc9cde86",
+   "vehicle": "subaru",
+   "file": "accessory-3",
+   "appears_in": [
+    "set_04/train_01"
+   ],
+   "n_samples": 146,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "25fe1a495f3f0c4ec8a282d6901f7c17",
+   "vehicle": "subaru",
+   "file": "accessory-4",
+   "appears_in": [
+    "set_04/train_01"
+   ],
+   "n_samples": 460,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "cb59108eab79c0e66e8662dee94346db",
+   "vehicle": "subaru",
+   "file": "attack-free-3",
+   "appears_in": [
+    "set_04/train_01"
+   ],
+   "n_samples": 7270,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "ad5a84a6f1b03f61b4bd106e82c22ad5",
+   "vehicle": "subaru",
+   "file": "attack-free-4",
+   "appears_in": [
+    "set_04/train_01"
+   ],
+   "n_samples": 2563,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "0626d2a12ce39a05020aa5f18ad817aa",
+   "vehicle": "subaru",
+   "file": "rpm-accessory-3",
+   "appears_in": [
+    "set_04/train_01"
+   ],
+   "n_samples": 1304,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "b5bc254fd81ebb9de035b8cfb28631d1",
+   "vehicle": "subaru",
+   "file": "rpm-accessory-4",
+   "appears_in": [
+    "set_04/train_01"
+   ],
+   "n_samples": 1278,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "e8e5d62a116f17bb5f6a654b28f501bb",
+   "vehicle": "subaru",
+   "file": "speed-accessory-3",
+   "appears_in": [
+    "set_04/train_01"
+   ],
+   "n_samples": 2018,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  },
+  {
+   "md5": "25e6e76fb5973aa8e55bc210dfbcece7",
+   "vehicle": "subaru",
+   "file": "speed-accessory-4",
+   "appears_in": [
+    "set_04/train_01"
+   ],
+   "n_samples": 2995,
+   "coverage_by_union_of_others": 0.0,
+   "best_source": null,
+   "best_coverage": 0.0,
+   "best_dts_mode_s": NaN,
+   "best_frac_at_mode": NaN
+  }
+ ],
+ "pairs_coverage_ge_0.05": [
+  {
+   "a": "impala:DoS-4",
+   "b": "impala:interval-4",
+   "a_md5": "01c0d1df8aa001be91893a88dc0bbb94",
+   "b_md5": "63690dda7d0a31e79917742d27d90ba1",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 6991,
+   "dts_mode_s": -0.000176,
+   "frac_common_at_mode": 0.0027
+  },
+  {
+   "a": "impala:attack-free-1",
+   "b": "impala:standstill-1",
+   "a_md5": "e9db0c3f3a2352a8f0c1132cd98c096f",
+   "b_md5": "ff688c85c406d8a12ad16b7aaef89e72",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 15034,
+   "dts_mode_s": -0.001096,
+   "frac_common_at_mode": 0.0034
+  },
+  {
+   "a": "impala:attack-free-2",
+   "b": "impala:standstill-2",
+   "a_md5": "971ca4776fa22c872b7753922b0ff80e",
+   "b_md5": "15f647257437b8922d0778932bff8c2d",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 9980,
+   "dts_mode_s": -0.001055,
+   "frac_common_at_mode": 0.0034
+  },
+  {
+   "a": "impala:double-3",
+   "b": "impala:force-neutral-3",
+   "a_md5": "cc6e24f0df2ddbf0277cfb783e621104",
+   "b_md5": "8c4d7b3edc06ab1e504edcf7276b80a3",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 7126,
+   "dts_mode_s": 7.3e-05,
+   "frac_common_at_mode": 0.0053
+  },
+  {
+   "a": "impala:double-4",
+   "b": "impala:force-neutral-4",
+   "a_md5": "670ae4b8a289c4c371b23ec821cb6b5d",
+   "b_md5": "249c1139af446ad42792998608a33ff4",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 6455,
+   "dts_mode_s": -1.7e-05,
+   "frac_common_at_mode": 0.0034
+  },
+  {
+   "a": "impala:force-neutral-3",
+   "b": "impala:double-3",
+   "a_md5": "8c4d7b3edc06ab1e504edcf7276b80a3",
+   "b_md5": "cc6e24f0df2ddbf0277cfb783e621104",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 7126,
+   "dts_mode_s": -7.3e-05,
+   "frac_common_at_mode": 0.0053
+  },
+  {
+   "a": "impala:force-neutral-4",
+   "b": "impala:double-4",
+   "a_md5": "249c1139af446ad42792998608a33ff4",
+   "b_md5": "670ae4b8a289c4c371b23ec821cb6b5d",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 6455,
+   "dts_mode_s": -3.4e-05,
+   "frac_common_at_mode": 0.0028
+  },
+  {
+   "a": "impala:fuzzing-3",
+   "b": "impala:systematic-4",
+   "a_md5": "b0669a7adfbf58d421ac601ef4ef6ded",
+   "b_md5": "ea5f27eb928e99ee35736e8292f5075f",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4514,
+   "dts_mode_s": -7.8e-05,
+   "frac_common_at_mode": 0.0029
+  },
+  {
+   "a": "impala:interval-3",
+   "b": "impala:systematic-3",
+   "a_md5": "3e934188673acee10d8248f6577602ca",
+   "b_md5": "58331e530b6777cc86b554a89f39066e",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 6175,
+   "dts_mode_s": -5.6e-05,
+   "frac_common_at_mode": 0.0034
+  },
+  {
+   "a": "impala:interval-4",
+   "b": "impala:DoS-4",
+   "a_md5": "63690dda7d0a31e79917742d27d90ba1",
+   "b_md5": "01c0d1df8aa001be91893a88dc0bbb94",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 6991,
+   "dts_mode_s": 7e-06,
+   "frac_common_at_mode": 0.0021
+  },
+  {
+   "a": "impala:rpm-3",
+   "b": "impala:triple-3",
+   "a_md5": "a1187e78cc51d7298334d63e8d209ff7",
+   "b_md5": "0d63e861c318859c1f8a87da9ea25876",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 6267,
+   "dts_mode_s": 7.6e-05,
+   "frac_common_at_mode": 0.0029
+  },
+  {
+   "a": "impala:rpm-4",
+   "b": "impala:triple-4",
+   "a_md5": "9db94017cfe41ff6671e06c6430caab4",
+   "b_md5": "cc547645c099e684d40b27a8c2214995",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 6474,
+   "dts_mode_s": 6.2e-05,
+   "frac_common_at_mode": 0.0037
+  },
+  {
+   "a": "impala:speed-3",
+   "b": "impala:standstill-3",
+   "a_md5": "00c1b639714fbf4f52b773e1dd537806",
+   "b_md5": "d0ef4a1e78ca10f21b79e58f0a333d1e",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4894,
+   "dts_mode_s": 0.000415,
+   "frac_common_at_mode": 0.0035
+  },
+  {
+   "a": "impala:speed-4",
+   "b": "impala:standstill-4",
+   "a_md5": "272e6804fcf3188b6a7e55dfc655c7ba",
+   "b_md5": "27c8a2f8cc0fe586572515b6af3925aa",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4915,
+   "dts_mode_s": -0.000295,
+   "frac_common_at_mode": 0.0031
+  },
+  {
+   "a": "impala:standstill-1",
+   "b": "impala:attack-free-1",
+   "a_md5": "ff688c85c406d8a12ad16b7aaef89e72",
+   "b_md5": "e9db0c3f3a2352a8f0c1132cd98c096f",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 15034,
+   "dts_mode_s": 0.001096,
+   "frac_common_at_mode": 0.0034
+  },
+  {
+   "a": "impala:standstill-2",
+   "b": "impala:attack-free-2",
+   "a_md5": "15f647257437b8922d0778932bff8c2d",
+   "b_md5": "971ca4776fa22c872b7753922b0ff80e",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 9980,
+   "dts_mode_s": 0.001055,
+   "frac_common_at_mode": 0.0034
+  },
+  {
+   "a": "impala:standstill-3",
+   "b": "impala:speed-3",
+   "a_md5": "d0ef4a1e78ca10f21b79e58f0a333d1e",
+   "b_md5": "00c1b639714fbf4f52b773e1dd537806",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4894,
+   "dts_mode_s": -0.000415,
+   "frac_common_at_mode": 0.0035
+  },
+  {
+   "a": "impala:standstill-4",
+   "b": "impala:speed-4",
+   "a_md5": "27c8a2f8cc0fe586572515b6af3925aa",
+   "b_md5": "272e6804fcf3188b6a7e55dfc655c7ba",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4915,
+   "dts_mode_s": 5e-05,
+   "frac_common_at_mode": 0.0028
+  },
+  {
+   "a": "impala:systematic-3",
+   "b": "impala:interval-3",
+   "a_md5": "58331e530b6777cc86b554a89f39066e",
+   "b_md5": "3e934188673acee10d8248f6577602ca",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 6175,
+   "dts_mode_s": -0.000216,
+   "frac_common_at_mode": 0.0036
+  },
+  {
+   "a": "impala:systematic-4",
+   "b": "impala:fuzzing-3",
+   "a_md5": "ea5f27eb928e99ee35736e8292f5075f",
+   "b_md5": "b0669a7adfbf58d421ac601ef4ef6ded",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4514,
+   "dts_mode_s": 1.5e-05,
+   "frac_common_at_mode": 0.0031
+  },
+  {
+   "a": "impala:triple-3",
+   "b": "impala:rpm-3",
+   "a_md5": "0d63e861c318859c1f8a87da9ea25876",
+   "b_md5": "a1187e78cc51d7298334d63e8d209ff7",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 6267,
+   "dts_mode_s": -7.6e-05,
+   "frac_common_at_mode": 0.0029
+  },
+  {
+   "a": "impala:triple-4",
+   "b": "impala:rpm-4",
+   "a_md5": "cc547645c099e684d40b27a8c2214995",
+   "b_md5": "9db94017cfe41ff6671e06c6430caab4",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 6474,
+   "dts_mode_s": -6.2e-05,
+   "frac_common_at_mode": 0.0037
+  },
+  {
+   "a": "silverado:DoS-3",
+   "b": "silverado:interval-1",
+   "a_md5": "811a51b9d57eaa26735ce7b3ea27ac46",
+   "b_md5": "49830a99718b4b75cf4be9a032a54806",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 7380,
+   "dts_mode_s": -8.6e-05,
+   "frac_common_at_mode": 0.0034
+  },
+  {
+   "a": "silverado:double-1",
+   "b": "silverado:force-neutral-1",
+   "a_md5": "c35e2fb2d3d6e9b8819d87623da51597",
+   "b_md5": "11618ae46698673bd2fafd0b57c0c9b5",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 9972,
+   "dts_mode_s": -9.7e-05,
+   "frac_common_at_mode": 0.0031
+  },
+  {
+   "a": "silverado:double-1",
+   "b": "silverado:speed-1",
+   "a_md5": "c35e2fb2d3d6e9b8819d87623da51597",
+   "b_md5": "309f87934f095c506a2b473c70cd62ac",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 9972,
+   "dts_mode_s": -7.1e-05,
+   "frac_common_at_mode": 0.0024
+  },
+  {
+   "a": "silverado:double-2",
+   "b": "silverado:force-neutral-2",
+   "a_md5": "7184ce07bbb0ed9bb3cffb0c95fe3a74",
+   "b_md5": "5ad35a167443e99cb25b42be99ae0d1b",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 7310,
+   "dts_mode_s": 1.8e-05,
+   "frac_common_at_mode": 0.0023
+  },
+  {
+   "a": "silverado:double-2",
+   "b": "silverado:speed-2",
+   "a_md5": "7184ce07bbb0ed9bb3cffb0c95fe3a74",
+   "b_md5": "5f4a026b26b6e8325eb7aa63fe2685c2",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 7310,
+   "dts_mode_s": -2.9e-05,
+   "frac_common_at_mode": 0.0022
+  },
+  {
+   "a": "silverado:double-3",
+   "b": "silverado:force-neutral-3",
+   "a_md5": "ba6b50b1b479466076e96d613a4b6b1e",
+   "b_md5": "21dc851752e082f37f89a76eb4e7942a",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 3498,
+   "dts_mode_s": 3e-05,
+   "frac_common_at_mode": 0.0046
+  },
+  {
+   "a": "silverado:double-4",
+   "b": "silverado:force-neutral-4",
+   "a_md5": "efa232e965e5146126ee9c0807ab1218",
+   "b_md5": "414c7eee83c05aea0260a2b6612cf022",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 12770,
+   "dts_mode_s": -9.4e-05,
+   "frac_common_at_mode": 0.0025
+  },
+  {
+   "a": "silverado:force-neutral-1",
+   "b": "silverado:double-1",
+   "a_md5": "11618ae46698673bd2fafd0b57c0c9b5",
+   "b_md5": "c35e2fb2d3d6e9b8819d87623da51597",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 9972,
+   "dts_mode_s": 9.7e-05,
+   "frac_common_at_mode": 0.0031
+  },
+  {
+   "a": "silverado:force-neutral-1",
+   "b": "silverado:speed-1",
+   "a_md5": "11618ae46698673bd2fafd0b57c0c9b5",
+   "b_md5": "309f87934f095c506a2b473c70cd62ac",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 9972,
+   "dts_mode_s": -0.000166,
+   "frac_common_at_mode": 0.002
+  },
+  {
+   "a": "silverado:force-neutral-2",
+   "b": "silverado:double-2",
+   "a_md5": "5ad35a167443e99cb25b42be99ae0d1b",
+   "b_md5": "7184ce07bbb0ed9bb3cffb0c95fe3a74",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 7310,
+   "dts_mode_s": -1.8e-05,
+   "frac_common_at_mode": 0.0023
+  },
+  {
+   "a": "silverado:force-neutral-2",
+   "b": "silverado:speed-2",
+   "a_md5": "5ad35a167443e99cb25b42be99ae0d1b",
+   "b_md5": "5f4a026b26b6e8325eb7aa63fe2685c2",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 7310,
+   "dts_mode_s": 8.9e-05,
+   "frac_common_at_mode": 0.0025
+  },
+  {
+   "a": "silverado:force-neutral-3",
+   "b": "silverado:double-3",
+   "a_md5": "21dc851752e082f37f89a76eb4e7942a",
+   "b_md5": "ba6b50b1b479466076e96d613a4b6b1e",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 3498,
+   "dts_mode_s": -0.000132,
+   "frac_common_at_mode": 0.0026
+  },
+  {
+   "a": "silverado:force-neutral-4",
+   "b": "silverado:double-4",
+   "a_md5": "414c7eee83c05aea0260a2b6612cf022",
+   "b_md5": "efa232e965e5146126ee9c0807ab1218",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 12770,
+   "dts_mode_s": 9.4e-05,
+   "frac_common_at_mode": 0.0025
+  },
+  {
+   "a": "silverado:fuzzing-1",
+   "b": "silverado:interval-2",
+   "a_md5": "667a2cac27eb899bcdf30acda546e949",
+   "b_md5": "57576c0e3d6bdf95ade8a1c2ff4d4553",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 7802,
+   "dts_mode_s": -5.1e-05,
+   "frac_common_at_mode": 0.0035
+  },
+  {
+   "a": "silverado:interval-1",
+   "b": "silverado:DoS-3",
+   "a_md5": "49830a99718b4b75cf4be9a032a54806",
+   "b_md5": "811a51b9d57eaa26735ce7b3ea27ac46",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 7380,
+   "dts_mode_s": 8.6e-05,
+   "frac_common_at_mode": 0.0034
+  },
+  {
+   "a": "silverado:interval-2",
+   "b": "silverado:fuzzing-1",
+   "a_md5": "57576c0e3d6bdf95ade8a1c2ff4d4553",
+   "b_md5": "667a2cac27eb899bcdf30acda546e949",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 7802,
+   "dts_mode_s": 5.1e-05,
+   "frac_common_at_mode": 0.0035
+  },
+  {
+   "a": "silverado:rpm-1",
+   "b": "silverado:triple-1",
+   "a_md5": "10e6fcfc18686af0cb75baa1cbedcd1e",
+   "b_md5": "307a393a02175e421f742c11856e01fb",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4115,
+   "dts_mode_s": 8.1e-05,
+   "frac_common_at_mode": 0.0034
+  },
+  {
+   "a": "silverado:rpm-1",
+   "b": "silverado:standstill-1",
+   "a_md5": "10e6fcfc18686af0cb75baa1cbedcd1e",
+   "b_md5": "838d84f92dc5f927776bb22c78f022bf",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4115,
+   "dts_mode_s": 0.000127,
+   "frac_common_at_mode": 0.0029
+  },
+  {
+   "a": "silverado:rpm-2",
+   "b": "silverado:triple-2",
+   "a_md5": "133690c480a87dcd94112cefd1e315ba",
+   "b_md5": "3859676bace838b8d641d60e77a96b08",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 8943,
+   "dts_mode_s": -0.000355,
+   "frac_common_at_mode": 0.0031
+  },
+  {
+   "a": "silverado:rpm-2",
+   "b": "silverado:standstill-2",
+   "a_md5": "133690c480a87dcd94112cefd1e315ba",
+   "b_md5": "82214d4110541c57465b2daaead07f6b",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 8943,
+   "dts_mode_s": -0.000117,
+   "frac_common_at_mode": 0.0025
+  },
+  {
+   "a": "silverado:rpm-3",
+   "b": "silverado:standstill-3",
+   "a_md5": "bef35c020ec5dca788e7f7b400da8602",
+   "b_md5": "3230e739c8729c23788f142e18f88154",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4905,
+   "dts_mode_s": -6.6e-05,
+   "frac_common_at_mode": 0.0041
+  },
+  {
+   "a": "silverado:rpm-3",
+   "b": "silverado:triple-3",
+   "a_md5": "bef35c020ec5dca788e7f7b400da8602",
+   "b_md5": "ca82619c42e5aef13631c93455e535a6",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4905,
+   "dts_mode_s": -0.000219,
+   "frac_common_at_mode": 0.0029
+  },
+  {
+   "a": "silverado:rpm-4",
+   "b": "silverado:standstill-4",
+   "a_md5": "96f2eec8eedb31adc396fd1a24e0945b",
+   "b_md5": "9d34378a7d004c66ba961c484f996c01",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 5052,
+   "dts_mode_s": -2.5e-05,
+   "frac_common_at_mode": 0.0026
+  },
+  {
+   "a": "silverado:rpm-4",
+   "b": "silverado:triple-4",
+   "a_md5": "96f2eec8eedb31adc396fd1a24e0945b",
+   "b_md5": "bfa3e202f4737da2a2c87897fbd9e615",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 5052,
+   "dts_mode_s": -8.2e-05,
+   "frac_common_at_mode": 0.0024
+  },
+  {
+   "a": "silverado:rpm-accessory-1",
+   "b": "silverado:speed-accessory-1",
+   "a_md5": "9b7a23f0cb7e19ed1201b23bcdbf8355",
+   "b_md5": "16e61563805201d5afc5874e374528dc",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 1234,
+   "dts_mode_s": -4.6e-05,
+   "frac_common_at_mode": 0.0049
+  },
+  {
+   "a": "silverado:rpm-accessory-2",
+   "b": "silverado:speed-accessory-2",
+   "a_md5": "895a63eb35176f052bccc0ad938fdd97",
+   "b_md5": "700e130b5fd70aaa5e94b7313b0cd566",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 1158,
+   "dts_mode_s": -9e-06,
+   "frac_common_at_mode": 0.0052
+  },
+  {
+   "a": "silverado:speed-1",
+   "b": "silverado:double-1",
+   "a_md5": "309f87934f095c506a2b473c70cd62ac",
+   "b_md5": "c35e2fb2d3d6e9b8819d87623da51597",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 9972,
+   "dts_mode_s": 7.1e-05,
+   "frac_common_at_mode": 0.0024
+  },
+  {
+   "a": "silverado:speed-1",
+   "b": "silverado:force-neutral-1",
+   "a_md5": "309f87934f095c506a2b473c70cd62ac",
+   "b_md5": "11618ae46698673bd2fafd0b57c0c9b5",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 9972,
+   "dts_mode_s": 0.000166,
+   "frac_common_at_mode": 0.002
+  },
+  {
+   "a": "silverado:speed-2",
+   "b": "silverado:double-2",
+   "a_md5": "5f4a026b26b6e8325eb7aa63fe2685c2",
+   "b_md5": "7184ce07bbb0ed9bb3cffb0c95fe3a74",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 7310,
+   "dts_mode_s": 2.9e-05,
+   "frac_common_at_mode": 0.0022
+  },
+  {
+   "a": "silverado:speed-2",
+   "b": "silverado:force-neutral-2",
+   "a_md5": "5f4a026b26b6e8325eb7aa63fe2685c2",
+   "b_md5": "5ad35a167443e99cb25b42be99ae0d1b",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 7310,
+   "dts_mode_s": -8.9e-05,
+   "frac_common_at_mode": 0.0025
+  },
+  {
+   "a": "silverado:speed-accessory-1",
+   "b": "silverado:rpm-accessory-1",
+   "a_md5": "16e61563805201d5afc5874e374528dc",
+   "b_md5": "9b7a23f0cb7e19ed1201b23bcdbf8355",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 1234,
+   "dts_mode_s": 2.5e-05,
+   "frac_common_at_mode": 0.0057
+  },
+  {
+   "a": "silverado:speed-accessory-2",
+   "b": "silverado:rpm-accessory-2",
+   "a_md5": "700e130b5fd70aaa5e94b7313b0cd566",
+   "b_md5": "895a63eb35176f052bccc0ad938fdd97",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 1158,
+   "dts_mode_s": 9e-06,
+   "frac_common_at_mode": 0.0052
+  },
+  {
+   "a": "silverado:standstill-1",
+   "b": "silverado:triple-1",
+   "a_md5": "838d84f92dc5f927776bb22c78f022bf",
+   "b_md5": "307a393a02175e421f742c11856e01fb",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4115,
+   "dts_mode_s": -9.6e-05,
+   "frac_common_at_mode": 0.0027
+  },
+  {
+   "a": "silverado:standstill-1",
+   "b": "silverado:rpm-1",
+   "a_md5": "838d84f92dc5f927776bb22c78f022bf",
+   "b_md5": "10e6fcfc18686af0cb75baa1cbedcd1e",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4115,
+   "dts_mode_s": -0.00023,
+   "frac_common_at_mode": 0.0029
+  },
+  {
+   "a": "silverado:standstill-2",
+   "b": "silverado:triple-2",
+   "a_md5": "82214d4110541c57465b2daaead07f6b",
+   "b_md5": "3859676bace838b8d641d60e77a96b08",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 8943,
+   "dts_mode_s": 5.4e-05,
+   "frac_common_at_mode": 0.0026
+  },
+  {
+   "a": "silverado:standstill-2",
+   "b": "silverado:rpm-2",
+   "a_md5": "82214d4110541c57465b2daaead07f6b",
+   "b_md5": "133690c480a87dcd94112cefd1e315ba",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 8943,
+   "dts_mode_s": 0.000117,
+   "frac_common_at_mode": 0.0025
+  },
+  {
+   "a": "silverado:standstill-3",
+   "b": "silverado:rpm-3",
+   "a_md5": "3230e739c8729c23788f142e18f88154",
+   "b_md5": "bef35c020ec5dca788e7f7b400da8602",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4905,
+   "dts_mode_s": 6.6e-05,
+   "frac_common_at_mode": 0.0041
+  },
+  {
+   "a": "silverado:standstill-3",
+   "b": "silverado:triple-3",
+   "a_md5": "3230e739c8729c23788f142e18f88154",
+   "b_md5": "ca82619c42e5aef13631c93455e535a6",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4905,
+   "dts_mode_s": 7.9e-05,
+   "frac_common_at_mode": 0.0041
+  },
+  {
+   "a": "silverado:standstill-4",
+   "b": "silverado:rpm-4",
+   "a_md5": "9d34378a7d004c66ba961c484f996c01",
+   "b_md5": "96f2eec8eedb31adc396fd1a24e0945b",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 5052,
+   "dts_mode_s": -9.4e-05,
+   "frac_common_at_mode": 0.0026
+  },
+  {
+   "a": "silverado:standstill-4",
+   "b": "silverado:triple-4",
+   "a_md5": "9d34378a7d004c66ba961c484f996c01",
+   "b_md5": "bfa3e202f4737da2a2c87897fbd9e615",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 5052,
+   "dts_mode_s": 1.6e-05,
+   "frac_common_at_mode": 0.004
+  },
+  {
+   "a": "silverado:triple-1",
+   "b": "silverado:rpm-1",
+   "a_md5": "307a393a02175e421f742c11856e01fb",
+   "b_md5": "10e6fcfc18686af0cb75baa1cbedcd1e",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4115,
+   "dts_mode_s": -0.000198,
+   "frac_common_at_mode": 0.0034
+  },
+  {
+   "a": "silverado:triple-1",
+   "b": "silverado:standstill-1",
+   "a_md5": "307a393a02175e421f742c11856e01fb",
+   "b_md5": "838d84f92dc5f927776bb22c78f022bf",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4115,
+   "dts_mode_s": 9.6e-05,
+   "frac_common_at_mode": 0.0027
+  },
+  {
+   "a": "silverado:triple-2",
+   "b": "silverado:rpm-2",
+   "a_md5": "3859676bace838b8d641d60e77a96b08",
+   "b_md5": "133690c480a87dcd94112cefd1e315ba",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 8943,
+   "dts_mode_s": 0.000355,
+   "frac_common_at_mode": 0.0031
+  },
+  {
+   "a": "silverado:triple-2",
+   "b": "silverado:standstill-2",
+   "a_md5": "3859676bace838b8d641d60e77a96b08",
+   "b_md5": "82214d4110541c57465b2daaead07f6b",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 8943,
+   "dts_mode_s": -0.000127,
+   "frac_common_at_mode": 0.002
+  },
+  {
+   "a": "silverado:triple-3",
+   "b": "silverado:rpm-3",
+   "a_md5": "ca82619c42e5aef13631c93455e535a6",
+   "b_md5": "bef35c020ec5dca788e7f7b400da8602",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4905,
+   "dts_mode_s": -3.9e-05,
+   "frac_common_at_mode": 0.0024
+  },
+  {
+   "a": "silverado:triple-3",
+   "b": "silverado:standstill-3",
+   "a_md5": "ca82619c42e5aef13631c93455e535a6",
+   "b_md5": "3230e739c8729c23788f142e18f88154",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4905,
+   "dts_mode_s": -7.9e-05,
+   "frac_common_at_mode": 0.0041
+  },
+  {
+   "a": "silverado:triple-4",
+   "b": "silverado:rpm-4",
+   "a_md5": "bfa3e202f4737da2a2c87897fbd9e615",
+   "b_md5": "96f2eec8eedb31adc396fd1a24e0945b",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 5052,
+   "dts_mode_s": -0.00019,
+   "frac_common_at_mode": 0.0036
+  },
+  {
+   "a": "silverado:triple-4",
+   "b": "silverado:standstill-4",
+   "a_md5": "bfa3e202f4737da2a2c87897fbd9e615",
+   "b_md5": "9d34378a7d004c66ba961c484f996c01",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 5052,
+   "dts_mode_s": -1.6e-05,
+   "frac_common_at_mode": 0.004
+  },
+  {
+   "a": "subaru:DoS-1",
+   "b": "subaru:fuzzing-1",
+   "a_md5": "d9679197408a9120f2ac7d1149b4f895",
+   "b_md5": "abcfdff4c1f51d70b8e0a82ff6f2c5ee",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 5007,
+   "dts_mode_s": -8.9e-05,
+   "frac_common_at_mode": 0.0026
+  },
+  {
+   "a": "subaru:DoS-4",
+   "b": "subaru:fuzzing-2",
+   "a_md5": "02bfc600878d56dc510dca80ea6e2169",
+   "b_md5": "896505dc67fc1e14763df814fbd826f9",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 5029,
+   "dts_mode_s": 3.8e-05,
+   "frac_common_at_mode": 0.0028
+  },
+  {
+   "a": "subaru:double-1",
+   "b": "subaru:systematic-4",
+   "a_md5": "e1944499ca053b76d7604e586a0cabfb",
+   "b_md5": "8ea8316803944ef551e23ae2f08e71a6",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 9780,
+   "dts_mode_s": 5.8e-05,
+   "frac_common_at_mode": 0.0026
+  },
+  {
+   "a": "subaru:double-2",
+   "b": "subaru:triple-2",
+   "a_md5": "77ad1b6e8363c55ef50f8a898828b335",
+   "b_md5": "260d117e562d8a5dd86631e51959137f",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 5232,
+   "dts_mode_s": -0.000159,
+   "frac_common_at_mode": 0.0032
+  },
+  {
+   "a": "subaru:double-3",
+   "b": "subaru:triple-3",
+   "a_md5": "9e9eb134777b34d21fcc38d1feea3765",
+   "b_md5": "27bfe8701f7462dc837258c423f8ae83",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 5351,
+   "dts_mode_s": 4.6e-05,
+   "frac_common_at_mode": 0.0041
+  },
+  {
+   "a": "subaru:double-4",
+   "b": "subaru:triple-4",
+   "a_md5": "6a813cf034515d4f4dcc13ad46c7887f",
+   "b_md5": "771cd4cf48ce6cc5ce16ae36ed5d750b",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4716,
+   "dts_mode_s": 3.7e-05,
+   "frac_common_at_mode": 0.003
+  },
+  {
+   "a": "subaru:fuzzing-1",
+   "b": "subaru:DoS-1",
+   "a_md5": "abcfdff4c1f51d70b8e0a82ff6f2c5ee",
+   "b_md5": "d9679197408a9120f2ac7d1149b4f895",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 5007,
+   "dts_mode_s": -5.4e-05,
+   "frac_common_at_mode": 0.0026
+  },
+  {
+   "a": "subaru:fuzzing-2",
+   "b": "subaru:DoS-4",
+   "a_md5": "896505dc67fc1e14763df814fbd826f9",
+   "b_md5": "02bfc600878d56dc510dca80ea6e2169",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 5029,
+   "dts_mode_s": -3.8e-05,
+   "frac_common_at_mode": 0.0028
+  },
+  {
+   "a": "subaru:fuzzing-3",
+   "b": "subaru:systematic-1",
+   "a_md5": "48ee5c59ec23d21b820d4d0189d96280",
+   "b_md5": "70938d51cc933f72b9ff7586f1d95fc4",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 3942,
+   "dts_mode_s": -0.000206,
+   "frac_common_at_mode": 0.0033
+  },
+  {
+   "a": "subaru:fuzzing-4",
+   "b": "subaru:systematic-2",
+   "a_md5": "8a2336aa8bc4fdede71d18ffe8ff34da",
+   "b_md5": "f4e46488ee54bdfa9d8267cb84a876bd",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4832,
+   "dts_mode_s": -0.000149,
+   "frac_common_at_mode": 0.0035
+  },
+  {
+   "a": "subaru:systematic-1",
+   "b": "subaru:fuzzing-3",
+   "a_md5": "70938d51cc933f72b9ff7586f1d95fc4",
+   "b_md5": "48ee5c59ec23d21b820d4d0189d96280",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 3942,
+   "dts_mode_s": -6.3e-05,
+   "frac_common_at_mode": 0.003
+  },
+  {
+   "a": "subaru:systematic-2",
+   "b": "subaru:fuzzing-4",
+   "a_md5": "f4e46488ee54bdfa9d8267cb84a876bd",
+   "b_md5": "8a2336aa8bc4fdede71d18ffe8ff34da",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4832,
+   "dts_mode_s": -0.000272,
+   "frac_common_at_mode": 0.0033
+  },
+  {
+   "a": "subaru:systematic-4",
+   "b": "subaru:double-1",
+   "a_md5": "8ea8316803944ef551e23ae2f08e71a6",
+   "b_md5": "e1944499ca053b76d7604e586a0cabfb",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 9780,
+   "dts_mode_s": -5.8e-05,
+   "frac_common_at_mode": 0.0026
+  },
+  {
+   "a": "subaru:triple-2",
+   "b": "subaru:double-2",
+   "a_md5": "260d117e562d8a5dd86631e51959137f",
+   "b_md5": "77ad1b6e8363c55ef50f8a898828b335",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 5232,
+   "dts_mode_s": 0.000159,
+   "frac_common_at_mode": 0.0032
+  },
+  {
+   "a": "subaru:triple-3",
+   "b": "subaru:double-3",
+   "a_md5": "27bfe8701f7462dc837258c423f8ae83",
+   "b_md5": "9e9eb134777b34d21fcc38d1feea3765",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 5351,
+   "dts_mode_s": -4.6e-05,
+   "frac_common_at_mode": 0.0041
+  },
+  {
+   "a": "subaru:triple-4",
+   "b": "subaru:double-4",
+   "a_md5": "771cd4cf48ce6cc5ce16ae36ed5d750b",
+   "b_md5": "6a813cf034515d4f4dcc13ad46c7887f",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4716,
+   "dts_mode_s": -3.7e-05,
+   "frac_common_at_mode": 0.003
+  },
+  {
+   "a": "traverse:DoS-3",
+   "b": "traverse:fuzzing-1",
+   "a_md5": "19bcc464d5911cfff3d609fe06a9425e",
+   "b_md5": "d1b9bc0f82c14f2c7548162e1ce8b612",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 7408,
+   "dts_mode_s": 0.000255,
+   "frac_common_at_mode": 0.0023
+  },
+  {
+   "a": "traverse:accessory-1",
+   "b": "traverse:rpm-accessory-1",
+   "a_md5": "171e7f0e7dbee0eae5665129d8ba0c96",
+   "b_md5": "bc6c04ac8ef5e24fcef2447320cd1697",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4109,
+   "dts_mode_s": -0.001068,
+   "frac_common_at_mode": 0.0034
+  },
+  {
+   "a": "traverse:accessory-1",
+   "b": "traverse:speed-accessory-1",
+   "a_md5": "171e7f0e7dbee0eae5665129d8ba0c96",
+   "b_md5": "2ad7405226bac034c86a7803890782cd",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4109,
+   "dts_mode_s": -0.001058,
+   "frac_common_at_mode": 0.0032
+  },
+  {
+   "a": "traverse:accessory-2",
+   "b": "traverse:rpm-accessory-2",
+   "a_md5": "c4c741f0455e57f11e4b692d02aec559",
+   "b_md5": "ac7866df8562e9a645d9dbfb6cfc0e25",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 2464,
+   "dts_mode_s": -0.000785,
+   "frac_common_at_mode": 0.0049
+  },
+  {
+   "a": "traverse:accessory-2",
+   "b": "traverse:speed-accessory-2",
+   "a_md5": "c4c741f0455e57f11e4b692d02aec559",
+   "b_md5": "8ff9a76291f2921095c31e9c4fdd2dbe",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 2464,
+   "dts_mode_s": -0.000208,
+   "frac_common_at_mode": 0.0037
+  },
+  {
+   "a": "traverse:fuzzing-1",
+   "b": "traverse:DoS-3",
+   "a_md5": "d1b9bc0f82c14f2c7548162e1ce8b612",
+   "b_md5": "19bcc464d5911cfff3d609fe06a9425e",
+   "same_vehicle": true,
+   "coverage_a_by_b": 0.8505,
+   "n_common": 7408,
+   "dts_mode_s": -0.000255,
+   "frac_common_at_mode": 0.0023
+  },
+  {
+   "a": "traverse:fuzzing-4",
+   "b": "traverse:interval-1",
+   "a_md5": "42b484efdc491a1f4ccc1d859bab5ae0",
+   "b_md5": "c4d7e5b3b706f423c503c6dd7b78e643",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4901,
+   "dts_mode_s": -0.000304,
+   "frac_common_at_mode": 0.0033
+  },
+  {
+   "a": "traverse:interval-1",
+   "b": "traverse:fuzzing-4",
+   "a_md5": "c4d7e5b3b706f423c503c6dd7b78e643",
+   "b_md5": "42b484efdc491a1f4ccc1d859bab5ae0",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4901,
+   "dts_mode_s": -0.000206,
+   "frac_common_at_mode": 0.0033
+  },
+  {
+   "a": "traverse:rpm-accessory-1",
+   "b": "traverse:accessory-1",
+   "a_md5": "bc6c04ac8ef5e24fcef2447320cd1697",
+   "b_md5": "171e7f0e7dbee0eae5665129d8ba0c96",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4109,
+   "dts_mode_s": 0.000346,
+   "frac_common_at_mode": 0.0034
+  },
+  {
+   "a": "traverse:rpm-accessory-1",
+   "b": "traverse:speed-accessory-1",
+   "a_md5": "bc6c04ac8ef5e24fcef2447320cd1697",
+   "b_md5": "2ad7405226bac034c86a7803890782cd",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4109,
+   "dts_mode_s": -3.6e-05,
+   "frac_common_at_mode": 0.0037
+  },
+  {
+   "a": "traverse:rpm-accessory-2",
+   "b": "traverse:accessory-2",
+   "a_md5": "ac7866df8562e9a645d9dbfb6cfc0e25",
+   "b_md5": "c4c741f0455e57f11e4b692d02aec559",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 2464,
+   "dts_mode_s": 0.000785,
+   "frac_common_at_mode": 0.0049
+  },
+  {
+   "a": "traverse:rpm-accessory-2",
+   "b": "traverse:speed-accessory-2",
+   "a_md5": "ac7866df8562e9a645d9dbfb6cfc0e25",
+   "b_md5": "8ff9a76291f2921095c31e9c4fdd2dbe",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 2464,
+   "dts_mode_s": -0.000157,
+   "frac_common_at_mode": 0.0037
+  },
+  {
+   "a": "traverse:speed-accessory-1",
+   "b": "traverse:accessory-1",
+   "a_md5": "2ad7405226bac034c86a7803890782cd",
+   "b_md5": "171e7f0e7dbee0eae5665129d8ba0c96",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4109,
+   "dts_mode_s": 0.000539,
+   "frac_common_at_mode": 0.0029
+  },
+  {
+   "a": "traverse:speed-accessory-1",
+   "b": "traverse:rpm-accessory-1",
+   "a_md5": "2ad7405226bac034c86a7803890782cd",
+   "b_md5": "bc6c04ac8ef5e24fcef2447320cd1697",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 4109,
+   "dts_mode_s": -0.000319,
+   "frac_common_at_mode": 0.0034
+  },
+  {
+   "a": "traverse:speed-accessory-2",
+   "b": "traverse:accessory-2",
+   "a_md5": "8ff9a76291f2921095c31e9c4fdd2dbe",
+   "b_md5": "c4c741f0455e57f11e4b692d02aec559",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 2464,
+   "dts_mode_s": 0.000208,
+   "frac_common_at_mode": 0.0037
+  },
+  {
+   "a": "traverse:speed-accessory-2",
+   "b": "traverse:rpm-accessory-2",
+   "a_md5": "8ff9a76291f2921095c31e9c4fdd2dbe",
+   "b_md5": "ac7866df8562e9a645d9dbfb6cfc0e25",
+   "same_vehicle": true,
+   "coverage_a_by_b": 1.0,
+   "n_common": 2464,
+   "dts_mode_s": -0.00019,
+   "frac_common_at_mode": 0.0053
+  }
+ ]
+}

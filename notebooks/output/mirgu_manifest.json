@@ -1,0 +1,499 @@
+{
+ "source": "data/raw/mirgu",
+ "files": {
+  "Attack/Masquerade_attacks/Break_and_fog_light_masquerade_attack": {
+   "n_frames": 507995,
+   "n_label1": 118,
+   "n_ids": 56,
+   "t0": 1698232894.363802,
+   "t1": 1698233160.372604,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Masquerade_attacks/Break_warning_masquerade_attack": {
+   "n_frames": 574886,
+   "n_label1": 10936,
+   "n_ids": 56,
+   "t0": 1698233215.764846,
+   "t1": 1698233518.188955,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Masquerade_attacks/Min_speedometer_masquerade_attack_1": {
+   "n_frames": 538083,
+   "n_label1": 7521,
+   "n_ids": 54,
+   "t0": 1698231124.225401,
+   "t1": 1698231407.647923,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Masquerade_attacks/Steering_angle_masquerade_attack": {
+   "n_frames": 363350,
+   "n_label1": 6281,
+   "n_ids": 56,
+   "t0": 1698233862.416588,
+   "t1": 1698234052.680682,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Masquerade_attacks/Wiper_warning_masquerade_attack": {
+   "n_frames": 233228,
+   "n_label1": 327,
+   "n_ids": 56,
+   "t0": 1698235085.714665,
+   "t1": 1698235207.821696,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Break_and_fog_light_attack": {
+   "n_frames": 508148,
+   "n_label1": 118,
+   "n_ids": 56,
+   "t0": 1698232894.363802,
+   "t1": 1698233160.372604,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Break_warning_attack": {
+   "n_frames": 588592,
+   "n_label1": 10936,
+   "n_ids": 56,
+   "t0": 1698233215.764846,
+   "t1": 1698233518.188955,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/DoS_attack": {
+   "n_frames": 341787,
+   "n_label1": 11533,
+   "n_ids": 55,
+   "t0": 1698319517.90832,
+   "t1": 1698319691.803176,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Door_open_warning_attack": {
+   "n_frames": 406609,
+   "n_label1": 9661,
+   "n_ids": 54,
+   "t0": 1698320854.755226,
+   "t1": 1698321063.827581,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Drive_mode_changing_attack": {
+   "n_frames": 238877,
+   "n_label1": 2702,
+   "n_ids": 56,
+   "t0": 1698235795.998361,
+   "t1": 1698235919.604179,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/EMS_attack": {
+   "n_frames": 325678,
+   "n_label1": 7738,
+   "n_ids": 56,
+   "t0": 1698234365.706566,
+   "t1": 1698234532.116177,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/EMS_replay_attack": {
+   "n_frames": 324147,
+   "n_label1": 6406,
+   "n_ids": 56,
+   "t0": 1698234536.265732,
+   "t1": 1698234702.645106,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/EMS_replay_long_attack": {
+   "n_frames": 2051085,
+   "n_label1": 40759,
+   "n_ids": 54,
+   "t0": 1698321117.98235,
+   "t1": 1698322176.95725,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/FCA_warning_attack": {
+   "n_frames": 581637,
+   "n_label1": 11348,
+   "n_ids": 56,
+   "t0": 1698233558.15189,
+   "t1": 1698233856.79532,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Fuzzing_random_IDs": {
+   "n_frames": 729007,
+   "n_label1": 7546,
+   "n_ids": 646,
+   "t0": 1698229877.009325,
+   "t1": 1698230254.636525,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Fuzzing_valid_IDs": {
+   "n_frames": 257413,
+   "n_label1": 1432,
+   "n_ids": 56,
+   "t0": 1698230298.207108,
+   "t1": 1698230432.223349,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Fuzzing_valid_IDs_DoS": {
+   "n_frames": 441332,
+   "n_label1": 606,
+   "n_ids": 55,
+   "t0": 1698322180.840527,
+   "t1": 1698322412.995442,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Gear_shifter_attack_1": {
+   "n_frames": 438213,
+   "n_label1": 17566,
+   "n_ids": 54,
+   "t0": 1698319751.75388,
+   "t1": 1698319973.441956,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Gear_shifter_attack_2": {
+   "n_frames": 406438,
+   "n_label1": 10829,
+   "n_ids": 54,
+   "t0": 1698320057.279252,
+   "t1": 1698320265.619804,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Max_speedometer_attack": {
+   "n_frames": 417094,
+   "n_label1": 2249,
+   "n_ids": 56,
+   "t0": 1698235495.426778,
+   "t1": 1698235711.859618,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Min_speedometer_attack_1": {
+   "n_frames": 545604,
+   "n_label1": 7521,
+   "n_ids": 54,
+   "t0": 1698231124.225401,
+   "t1": 1698231407.647923,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Min_speedometer_attack_2": {
+   "n_frames": 578618,
+   "n_label1": 7254,
+   "n_ids": 54,
+   "t0": 1698231609.570792,
+   "t1": 1698231910.496815,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Min_speedometer_attack_3": {
+   "n_frames": 279517,
+   "n_label1": 1538,
+   "n_ids": 54,
+   "t0": 1698232036.765784,
+   "t1": 1698232183.055098,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Multiple_attacks_1": {
+   "n_frames": 1672671,
+   "n_label1": 15745,
+   "n_ids": 54,
+   "t0": 1698324164.019434,
+   "t1": 1698325036.59851,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Multiple_attacks_2": {
+   "n_frames": 2093747,
+   "n_label1": 32179,
+   "n_ids": 620,
+   "t0": 1698325153.204636,
+   "t1": 1698326238.636387,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 2001
+  },
+  "Attack/Real_attacks/Parking_break_attack": {
+   "n_frames": 146664,
+   "n_label1": 1076,
+   "n_ids": 56,
+   "t0": 1698235002.313804,
+   "t1": 1698235078.557503,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Power_steering_attack": {
+   "n_frames": 361198,
+   "n_label1": 3107,
+   "n_ids": 56,
+   "t0": 1698234812.31087,
+   "t1": 1698234999.795162,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Reverse_speedometer_fuzzing_attack": {
+   "n_frames": 177130,
+   "n_label1": 1182,
+   "n_ids": 54,
+   "t0": 1698324022.414814,
+   "t1": 1698324114.957444,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Steering_angle_attack": {
+   "n_frames": 369630,
+   "n_label1": 6281,
+   "n_ids": 56,
+   "t0": 1698233862.416588,
+   "t1": 1698234052.680682,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Steering_angle_replay": {
+   "n_frames": 475808,
+   "n_label1": 10096,
+   "n_ids": 56,
+   "t0": 1698234079.929844,
+   "t1": 1698234323.770658,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Real_attacks/Wiper_warning_attack": {
+   "n_frames": 233555,
+   "n_label1": 327,
+   "n_ids": 56,
+   "t0": 1698235085.714665,
+   "t1": 1698235207.821696,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Suspension_attacks/ID_07F_suspension_attack": {
+   "n_frames": 599865,
+   "n_label1": 255900,
+   "n_ids": 56,
+   "t0": 1683206665.477632,
+   "t1": 1683206979.838107,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Suspension_attacks/ID_160_suspension_attack": {
+   "n_frames": 591000,
+   "n_label1": 162535,
+   "n_ids": 56,
+   "t0": 1683205408.034354,
+   "t1": 1683205722.552396,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Suspension_attacks/ID_371_suspension_attack": {
+   "n_frames": 591000,
+   "n_label1": 162387,
+   "n_ids": 56,
+   "t0": 1683205722.552397,
+   "t1": 1683206037.244945,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Suspension_attacks/ID_386_suspension_attack": {
+   "n_frames": 595499,
+   "n_label1": 167168,
+   "n_ids": 56,
+   "t0": 1683206037.244947,
+   "t1": 1683206351.761562,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Attack/Suspension_attacks/ID_541_suspension_attack": {
+   "n_frames": 598799,
+   "n_label1": 228319,
+   "n_ids": 56,
+   "t0": 1683206351.761563,
+   "t1": 1683206665.47763,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ],
+   "n_label1_outside_all_intervals": 0
+  },
+  "Benign/Day_3/Benign_day3_file1": {
+   "n_frames": 9807445,
+   "n_label1": 0,
+   "n_ids": 56,
+   "t0": 1684237040.838539,
+   "t1": 1684242211.721128,
+   "n_segments": 1,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ]
+  },
+  "Benign/Day_4/Benign_day4_file1": {
+   "n_frames": 9670832,
+   "n_label1": 0,
+   "n_ids": 56,
+   "t0": 1684490560.931921,
+   "t1": 1684496607.620726,
+   "n_segments": 2,
+   "n_ts_inversions": 0,
+   "interfaces": [
+    "can0"
+   ]
+  }
+ },
+ "metadata_keys_without_file": [],
+ "intervals_outside_file": []
+}

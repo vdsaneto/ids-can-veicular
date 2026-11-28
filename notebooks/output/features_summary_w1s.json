@@ -1,0 +1,405 @@
+{
+  "window_s": 1.0,
+  "captures": {
+    "road/ambient/ambient_dyno_drive_basic_long.parquet": {
+      "n_frames_in": 2991272,
+      "n_frames_dropped_partial_window": 2272,
+      "n_rows_per_id": 130484,
+      "n_windows": 1250,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    },
+    "road/ambient/ambient_dyno_drive_basic_short.parquet": {
+      "n_frames_in": 1063624,
+      "n_frames_dropped_partial_window": 1795,
+      "n_rows_per_id": 46341,
+      "n_windows": 444,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    },
+    "road/ambient/ambient_dyno_drive_benign_anomaly.parquet": {
+      "n_frames_in": 771519,
+      "n_frames_dropped_partial_window": 1362,
+      "n_rows_per_id": 36244,
+      "n_windows": 429,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    },
+    "road/ambient/ambient_dyno_drive_extended_long.parquet": {
+      "n_frames_in": 1424208,
+      "n_frames_dropped_partial_window": 1334,
+      "n_rows_per_id": 63934,
+      "n_windows": 657,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    },
+    "road/ambient/ambient_dyno_drive_extended_short.parquet": {
+      "n_frames_in": 790442,
+      "n_frames_dropped_partial_window": 626,
+      "n_rows_per_id": 35447,
+      "n_windows": 359,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    },
+    "road/ambient/ambient_dyno_drive_radio_infotainment.parquet": {
+      "n_frames_in": 932852,
+      "n_frames_dropped_partial_window": 496,
+      "n_rows_per_id": 40504,
+      "n_windows": 390,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    },
+    "road/ambient/ambient_dyno_drive_winter.parquet": {
+      "n_frames_in": 114148,
+      "n_frames_dropped_partial_window": 1762,
+      "n_rows_per_id": 4907,
+      "n_windows": 47,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    },
+    "road/ambient/ambient_dyno_exercise_all_bits.parquet": {
+      "n_frames_in": 4419422,
+      "n_frames_dropped_partial_window": 249,
+      "n_rows_per_id": 200515,
+      "n_windows": 2137,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    },
+    "road/ambient/ambient_dyno_idle_radio_infotainment.parquet": {
+      "n_frames_in": 1572318,
+      "n_frames_dropped_partial_window": 3400,
+      "n_rows_per_id": 68238,
+      "n_windows": 657,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    },
+    "road/ambient/ambient_dyno_reverse.parquet": {
+      "n_frames_in": 123047,
+      "n_frames_dropped_partial_window": 1039,
+      "n_rows_per_id": 5324,
+      "n_windows": 51,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    },
+    "road/ambient/ambient_highway_street_driving_diagnostics.parquet": {
+      "n_frames_in": 1124751,
+      "n_frames_dropped_partial_window": 2249,
+      "n_rows_per_id": 49400,
+      "n_windows": 469,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    },
+    "road/ambient/ambient_highway_street_driving_long.parquet": {
+      "n_frames_in": 8821916,
+      "n_frames_dropped_partial_window": 8244,
+      "n_rows_per_id": 387249,
+      "n_windows": 3723,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    },
+    "road/attacks/accelerator_attack_drive_1.parquet": {
+      "n_frames_in": 204760,
+      "n_frames_dropped_partial_window": 970,
+      "n_rows_per_id": 8959,
+      "n_windows": 86,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    },
+    "road/attacks/accelerator_attack_drive_2.parquet": {
+      "n_frames_in": 171936,
+      "n_frames_dropped_partial_window": 1826,
+      "n_rows_per_id": 7469,
+      "n_windows": 72,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    },
+    "road/attacks/accelerator_attack_reverse_1.parquet": {
+      "n_frames_in": 202447,
+      "n_frames_dropped_partial_window": 330,
+      "n_rows_per_id": 8903,
+      "n_windows": 86,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    },
+    "road/attacks/accelerator_attack_reverse_2.parquet": {
+      "n_frames_in": 249413,
+      "n_frames_dropped_partial_window": 909,
+      "n_rows_per_id": 10919,
+      "n_windows": 105,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    },
+    "road/attacks/correlated_signal_attack_1.parquet": {
+      "n_frames_in": 81262,
+      "n_frames_dropped_partial_window": 238,
+      "n_rows_per_id": 3444,
+      "n_windows": 33,
+      "n_windows_attack": 22,
+      "n_id_windows_attack": 22
+    },
+    "road/attacks/correlated_signal_attack_1_masquerade.parquet": {
+      "n_frames_in": 79176,
+      "n_frames_dropped_partial_window": 238,
+      "n_rows_per_id": 3444,
+      "n_windows": 33,
+      "n_windows_attack": 22,
+      "n_id_windows_attack": 22
+    },
+    "road/attacks/correlated_signal_attack_2.parquet": {
+      "n_frames_in": 69657,
+      "n_frames_dropped_partial_window": 561,
+      "n_rows_per_id": 2908,
+      "n_windows": 28,
+      "n_windows_attack": 22,
+      "n_id_windows_attack": 22
+    },
+    "road/attacks/correlated_signal_attack_2_masquerade.parquet": {
+      "n_frames_in": 67517,
+      "n_frames_dropped_partial_window": 538,
+      "n_rows_per_id": 2908,
+      "n_windows": 28,
+      "n_windows_attack": 22,
+      "n_id_windows_attack": 22
+    },
+    "road/attacks/correlated_signal_attack_3.parquet": {
+      "n_frames_in": 41829,
+      "n_frames_dropped_partial_window": 2405,
+      "n_rows_per_id": 1668,
+      "n_windows": 16,
+      "n_windows_attack": 12,
+      "n_id_windows_attack": 12
+    },
+    "road/attacks/correlated_signal_attack_3_masquerade.parquet": {
+      "n_frames_in": 40565,
+      "n_frames_dropped_partial_window": 2309,
+      "n_rows_per_id": 1668,
+      "n_windows": 16,
+      "n_windows_attack": 12,
+      "n_id_windows_attack": 12
+    },
+    "road/attacks/fuzzing_attack_1.parquet": {
+      "n_frames_in": 49342,
+      "n_frames_dropped_partial_window": 831,
+      "n_rows_per_id": 2644,
+      "n_windows": 20,
+      "n_windows_attack": 4,
+      "n_id_windows_attack": 592
+    },
+    "road/attacks/fuzzing_attack_2.parquet": {
+      "n_frames_in": 32351,
+      "n_frames_dropped_partial_window": 940,
+      "n_rows_per_id": 1633,
+      "n_windows": 13,
+      "n_windows_attack": 2,
+      "n_id_windows_attack": 288
+    },
+    "road/attacks/fuzzing_attack_3.parquet": {
+      "n_frames_in": 13238,
+      "n_frames_dropped_partial_window": 1249,
+      "n_rows_per_id": 555,
+      "n_windows": 5,
+      "n_windows_attack": 1,
+      "n_id_windows_attack": 32
+    },
+    "road/attacks/max_engine_coolant_temp_attack.parquet": {
+      "n_frames_in": 61923,
+      "n_frames_dropped_partial_window": 2091,
+      "n_rows_per_id": 2609,
+      "n_windows": 25,
+      "n_windows_attack": 6,
+      "n_id_windows_attack": 6
+    },
+    "road/attacks/max_engine_coolant_temp_attack_masquerade.parquet": {
+      "n_frames_in": 61881,
+      "n_frames_dropped_partial_window": 2091,
+      "n_rows_per_id": 2609,
+      "n_windows": 25,
+      "n_windows_attack": 6,
+      "n_id_windows_attack": 6
+    },
+    "road/attacks/max_speedometer_attack_1.parquet": {
+      "n_frames_in": 213397,
+      "n_frames_dropped_partial_window": 49,
+      "n_rows_per_id": 9185,
+      "n_windows": 88,
+      "n_windows_attack": 25,
+      "n_id_windows_attack": 25
+    },
+    "road/attacks/max_speedometer_attack_1_masquerade.parquet": {
+      "n_frames_in": 210953,
+      "n_frames_dropped_partial_window": 49,
+      "n_rows_per_id": 9185,
+      "n_windows": 88,
+      "n_windows_attack": 25,
+      "n_id_windows_attack": 25
+    },
+    "road/attacks/max_speedometer_attack_2.parquet": {
+      "n_frames_in": 145894,
+      "n_frames_dropped_partial_window": 1677,
+      "n_rows_per_id": 6165,
+      "n_windows": 59,
+      "n_windows_attack": 32,
+      "n_id_windows_attack": 32
+    },
+    "road/attacks/max_speedometer_attack_2_masquerade.parquet": {
+      "n_frames_in": 142754,
+      "n_frames_dropped_partial_window": 1677,
+      "n_rows_per_id": 6165,
+      "n_windows": 59,
+      "n_windows_attack": 32,
+      "n_id_windows_attack": 32
+    },
+    "road/attacks/max_speedometer_attack_3.parquet": {
+      "n_frames_in": 213551,
+      "n_frames_dropped_partial_window": 1844,
+      "n_rows_per_id": 8986,
+      "n_windows": 86,
+      "n_windows_attack": 62,
+      "n_id_windows_attack": 62
+    },
+    "road/attacks/max_speedometer_attack_3_masquerade.parquet": {
+      "n_frames_in": 207444,
+      "n_frames_dropped_partial_window": 1844,
+      "n_rows_per_id": 8986,
+      "n_windows": 86,
+      "n_windows_attack": 62,
+      "n_id_windows_attack": 62
+    },
+    "road/attacks/reverse_light_off_attack_1.parquet": {
+      "n_frames_in": 67902,
+      "n_frames_dropped_partial_window": 268,
+      "n_rows_per_id": 2923,
+      "n_windows": 28,
+      "n_windows_attack": 8,
+      "n_id_windows_attack": 8
+    },
+    "road/attacks/reverse_light_off_attack_1_masquerade.parquet": {
+      "n_frames_in": 67230,
+      "n_frames_dropped_partial_window": 268,
+      "n_rows_per_id": 2923,
+      "n_windows": 28,
+      "n_windows_attack": 8,
+      "n_id_windows_attack": 8
+    },
+    "road/attacks/reverse_light_off_attack_2.parquet": {
+      "n_frames_in": 99628,
+      "n_frames_dropped_partial_window": 1584,
+      "n_rows_per_id": 4175,
+      "n_windows": 40,
+      "n_windows_attack": 24,
+      "n_id_windows_attack": 24
+    },
+    "road/attacks/reverse_light_off_attack_2_masquerade.parquet": {
+      "n_frames_in": 97257,
+      "n_frames_dropped_partial_window": 1584,
+      "n_rows_per_id": 4175,
+      "n_windows": 40,
+      "n_windows_attack": 24,
+      "n_id_windows_attack": 24
+    },
+    "road/attacks/reverse_light_off_attack_3.parquet": {
+      "n_frames_in": 140855,
+      "n_frames_dropped_partial_window": 2109,
+      "n_rows_per_id": 5950,
+      "n_windows": 57,
+      "n_windows_attack": 25,
+      "n_id_windows_attack": 25
+    },
+    "road/attacks/reverse_light_off_attack_3_masquerade.parquet": {
+      "n_frames_in": 138421,
+      "n_frames_dropped_partial_window": 2109,
+      "n_rows_per_id": 5950,
+      "n_windows": 57,
+      "n_windows_attack": 25,
+      "n_id_windows_attack": 25
+    },
+    "road/attacks/reverse_light_on_attack_1.parquet": {
+      "n_frames_in": 133237,
+      "n_frames_dropped_partial_window": 2034,
+      "n_rows_per_id": 5634,
+      "n_windows": 54,
+      "n_windows_attack": 21,
+      "n_id_windows_attack": 21
+    },
+    "road/attacks/reverse_light_on_attack_1_masquerade.parquet": {
+      "n_frames_in": 131246,
+      "n_frames_dropped_partial_window": 2034,
+      "n_rows_per_id": 5634,
+      "n_windows": 54,
+      "n_windows_attack": 21,
+      "n_id_windows_attack": 21
+    },
+    "road/attacks/reverse_light_on_attack_2.parquet": {
+      "n_frames_in": 175945,
+      "n_frames_dropped_partial_window": 54,
+      "n_rows_per_id": 7479,
+      "n_windows": 72,
+      "n_windows_attack": 38,
+      "n_id_windows_attack": 38
+    },
+    "road/attacks/reverse_light_on_attack_2_masquerade.parquet": {
+      "n_frames_in": 172256,
+      "n_frames_dropped_partial_window": 54,
+      "n_rows_per_id": 7479,
+      "n_windows": 72,
+      "n_windows_attack": 38,
+      "n_id_windows_attack": 38
+    },
+    "road/attacks/reverse_light_on_attack_3.parquet": {
+      "n_frames_in": 156052,
+      "n_frames_dropped_partial_window": 610,
+      "n_rows_per_id": 6679,
+      "n_windows": 64,
+      "n_windows_attack": 24,
+      "n_id_windows_attack": 24
+    },
+    "road/attacks/reverse_light_on_attack_3_masquerade.parquet": {
+      "n_frames_in": 153701,
+      "n_frames_dropped_partial_window": 610,
+      "n_rows_per_id": 6679,
+      "n_windows": 64,
+      "n_windows_attack": 24,
+      "n_id_windows_attack": 24
+    },
+    "hcrl/DoS_dataset.parquet": {
+      "n_frames_in": 3665771,
+      "n_frames_dropped_partial_window": 2426,
+      "n_rows_per_id": 71124,
+      "n_windows": 2809,
+      "n_windows_attack": 1677,
+      "n_id_windows_attack": 1677
+    },
+    "hcrl/Fuzzy_dataset.parquet": {
+      "n_frames_in": 3838860,
+      "n_frames_dropped_partial_window": 1249,
+      "n_rows_per_id": 515998,
+      "n_windows": 2947,
+      "n_windows_attack": 1856,
+      "n_id_windows_attack": 447210
+    },
+    "hcrl/RPM_dataset.parquet": {
+      "n_frames_in": 4621702,
+      "n_frames_dropped_partial_window": 2004,
+      "n_rows_per_id": 62539,
+      "n_windows": 2433,
+      "n_windows_attack": 1340,
+      "n_id_windows_attack": 1340
+    },
+    "hcrl/gear_dataset.parquet": {
+      "n_frames_in": 4443142,
+      "n_frames_dropped_partial_window": 1620,
+      "n_rows_per_id": 62312,
+      "n_windows": 2430,
+      "n_windows_attack": 1337,
+      "n_id_windows_attack": 1337
+    },
+    "hcrl/normal_run_data.parquet": {
+      "n_frames_in": 988871,
+      "n_frames_dropped_partial_window": 849,
+      "n_rows_per_id": 13662,
+      "n_windows": 506,
+      "n_windows_attack": 0,
+      "n_id_windows_attack": 0
+    }
+  }
+}

@@ -1,0 +1,2643 @@
+{
+ "min_frame_s": 9.4e-05,
+ "n_strong_pairs": 51,
+ "n_identical_sequence": 50,
+ "pair_kinds": {
+  "attack\u00d7attack": 45,
+  "accessory\u00d7attack": 4,
+  "attack-free\u00d7attack": 2
+ },
+ "abs_dts_max_ms_over_pairs": 10.73598861694336,
+ "files_without_partner": 96,
+ "pairs": [
+  {
+   "vehicle": "impala",
+   "a": "DoS-4",
+   "b": "interval-4",
+   "a_md5": "01c0d1df8aa001be91893a88dc0bbb94",
+   "b_md5": "63690dda7d0a31e79917742d27d90ba1",
+   "len_a": 884204,
+   "len_b": 884204,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 611.2881679534912,
+   "dur_b_s": 611.2878649234772,
+   "abs_dts_p99_ms": 1.0292458534240656,
+   "abs_dts_max_ms": 4.617214202880859
+  },
+  {
+   "vehicle": "impala",
+   "a": "attack-free-1",
+   "b": "standstill-1",
+   "a_md5": "e9db0c3f3a2352a8f0c1132cd98c096f",
+   "b_md5": "ff688c85c406d8a12ad16b7aaef89e72",
+   "len_a": 1952833,
+   "len_b": 1952833,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 1350.2157139778137,
+   "dur_b_s": 1350.2150750160217,
+   "abs_dts_p99_ms": 1.1932849884033203,
+   "abs_dts_max_ms": 1.2061595916748047
+  },
+  {
+   "vehicle": "impala",
+   "a": "attack-free-2",
+   "b": "standstill-2",
+   "a_md5": "971ca4776fa22c872b7753922b0ff80e",
+   "b_md5": "15f647257437b8922d0778932bff8c2d",
+   "len_a": 1265599,
+   "len_b": 1265599,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 874.9271538257599,
+   "dur_b_s": 874.9261660575867,
+   "abs_dts_p99_ms": 1.1219978332519531,
+   "abs_dts_max_ms": 1.135110855102539
+  },
+  {
+   "vehicle": "impala",
+   "a": "double-3",
+   "b": "force-neutral-3",
+   "a_md5": "cc6e24f0df2ddbf0277cfb783e621104",
+   "b_md5": "8c4d7b3edc06ab1e504edcf7276b80a3",
+   "len_a": 901913,
+   "len_b": 901913,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 623.7027850151062,
+   "dur_b_s": 623.7024688720703,
+   "abs_dts_p99_ms": 0.9822845458984375,
+   "abs_dts_max_ms": 4.827976226806641
+  },
+  {
+   "vehicle": "impala",
+   "a": "double-4",
+   "b": "force-neutral-4",
+   "a_md5": "670ae4b8a289c4c371b23ec821cb6b5d",
+   "b_md5": "249c1139af446ad42792998608a33ff4",
+   "len_a": 839614,
+   "len_b": 839614,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 581.063266992569,
+   "dur_b_s": 581.0633671283722,
+   "abs_dts_p99_ms": 0.9899139404296875,
+   "abs_dts_max_ms": 1.4700889587402344
+  },
+  {
+   "vehicle": "impala",
+   "a": "fuzzing-3",
+   "b": "systematic-4",
+   "a_md5": "b0669a7adfbf58d421ac601ef4ef6ded",
+   "b_md5": "ea5f27eb928e99ee35736e8292f5075f",
+   "len_a": 567849,
+   "len_b": 567849,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 392.49882102012634,
+   "dur_b_s": 392.4986021518707,
+   "abs_dts_p99_ms": 1.0058879852294922,
+   "abs_dts_max_ms": 10.73598861694336
+  },
+  {
+   "vehicle": "impala",
+   "a": "interval-3",
+   "b": "systematic-3",
+   "a_md5": "3e934188673acee10d8248f6577602ca",
+   "b_md5": "58331e530b6777cc86b554a89f39066e",
+   "len_a": 782643,
+   "len_b": 782643,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 540.7932889461517,
+   "dur_b_s": 540.7935519218445,
+   "abs_dts_p99_ms": 1.0259151458740234,
+   "abs_dts_max_ms": 4.963159561157227
+  },
+  {
+   "vehicle": "impala",
+   "a": "rpm-3",
+   "b": "triple-3",
+   "a_md5": "a1187e78cc51d7298334d63e8d209ff7",
+   "b_md5": "0d63e861c318859c1f8a87da9ea25876",
+   "len_a": 805802,
+   "len_b": 805802,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 557.1527888774872,
+   "dur_b_s": 557.152144908905,
+   "abs_dts_p99_ms": 0.9729862213134766,
+   "abs_dts_max_ms": 6.539821624755859
+  },
+  {
+   "vehicle": "impala",
+   "a": "rpm-4",
+   "b": "triple-4",
+   "a_md5": "9db94017cfe41ff6671e06c6430caab4",
+   "b_md5": "cc547645c099e684d40b27a8c2214995",
+   "len_a": 823886,
+   "len_b": 823886,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 569.7675130367279,
+   "dur_b_s": 569.76757979393,
+   "abs_dts_p99_ms": 0.9942054748535156,
+   "abs_dts_max_ms": 1.501321792602539
+  },
+  {
+   "vehicle": "impala",
+   "a": "speed-3",
+   "b": "standstill-3",
+   "a_md5": "00c1b639714fbf4f52b773e1dd537806",
+   "b_md5": "d0ef4a1e78ca10f21b79e58f0a333d1e",
+   "len_a": 627709,
+   "len_b": 627709,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 434.69686794281006,
+   "dur_b_s": 434.6962411403656,
+   "abs_dts_p99_ms": 1.020193099975586,
+   "abs_dts_max_ms": 1.5940666198730469
+  },
+  {
+   "vehicle": "impala",
+   "a": "speed-4",
+   "b": "standstill-4",
+   "a_md5": "272e6804fcf3188b6a7e55dfc655c7ba",
+   "b_md5": "27c8a2f8cc0fe586572515b6af3925aa",
+   "len_a": 621230,
+   "len_b": 621230,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 429.7675619125366,
+   "dur_b_s": 429.7679319381714,
+   "abs_dts_p99_ms": 0.9760856628417969,
+   "abs_dts_max_ms": 1.4622211456298828
+  },
+  {
+   "vehicle": "silverado",
+   "a": "DoS-3",
+   "b": "interval-1",
+   "a_md5": "811a51b9d57eaa26735ce7b3ea27ac46",
+   "b_md5": "49830a99718b4b75cf4be9a032a54806",
+   "len_a": 943319,
+   "len_b": 943319,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 366.8123450279236,
+   "dur_b_s": 366.81196904182434,
+   "abs_dts_p99_ms": 0.9729862213134766,
+   "abs_dts_max_ms": 1.2919902801513672
+  },
+  {
+   "vehicle": "silverado",
+   "a": "double-1",
+   "b": "force-neutral-1",
+   "a_md5": "c35e2fb2d3d6e9b8819d87623da51597",
+   "b_md5": "11618ae46698673bd2fafd0b57c0c9b5",
+   "len_a": 1254632,
+   "len_b": 1254632,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 487.72804713249207,
+   "dur_b_s": 487.7281379699707,
+   "abs_dts_p99_ms": 0.9610652923583984,
+   "abs_dts_max_ms": 1.4421939849853516
+  },
+  {
+   "vehicle": "silverado",
+   "a": "double-1",
+   "b": "speed-1",
+   "a_md5": "c35e2fb2d3d6e9b8819d87623da51597",
+   "b_md5": "309f87934f095c506a2b473c70cd62ac",
+   "len_a": 1254632,
+   "len_b": 1254632,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 487.72804713249207,
+   "dur_b_s": 487.72738099098206,
+   "abs_dts_p99_ms": 1.0290145874023438,
+   "abs_dts_max_ms": 1.361846923828125
+  },
+  {
+   "vehicle": "silverado",
+   "a": "double-2",
+   "b": "force-neutral-2",
+   "a_md5": "7184ce07bbb0ed9bb3cffb0c95fe3a74",
+   "b_md5": "5ad35a167443e99cb25b42be99ae0d1b",
+   "len_a": 918266,
+   "len_b": 918266,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 357.0358989238739,
+   "dur_b_s": 357.0362298488617,
+   "abs_dts_p99_ms": 0.9648799896240234,
+   "abs_dts_max_ms": 8.646965026855469
+  },
+  {
+   "vehicle": "silverado",
+   "a": "double-2",
+   "b": "speed-2",
+   "a_md5": "7184ce07bbb0ed9bb3cffb0c95fe3a74",
+   "b_md5": "5f4a026b26b6e8325eb7aa63fe2685c2",
+   "len_a": 918266,
+   "len_b": 918266,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 357.0358989238739,
+   "dur_b_s": 357.0364429950714,
+   "abs_dts_p99_ms": 0.9620189666748047,
+   "abs_dts_max_ms": 1.516103744506836
+  },
+  {
+   "vehicle": "silverado",
+   "a": "double-3",
+   "b": "force-neutral-3",
+   "a_md5": "ba6b50b1b479466076e96d613a4b6b1e",
+   "b_md5": "21dc851752e082f37f89a76eb4e7942a",
+   "len_a": 449429,
+   "len_b": 449429,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 174.7071030139923,
+   "dur_b_s": 174.70668005943298,
+   "abs_dts_p99_ms": 0.9610652923583984,
+   "abs_dts_max_ms": 1.2390613555908203
+  },
+  {
+   "vehicle": "silverado",
+   "a": "double-4",
+   "b": "force-neutral-4",
+   "a_md5": "efa232e965e5146126ee9c0807ab1218",
+   "b_md5": "414c7eee83c05aea0260a2b6612cf022",
+   "len_a": 1646182,
+   "len_b": 1646182,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 639.9697368144989,
+   "dur_b_s": 639.9689679145813,
+   "abs_dts_p99_ms": 0.972747802734375,
+   "abs_dts_max_ms": 1.3420581817626953
+  },
+  {
+   "vehicle": "silverado",
+   "a": "force-neutral-1",
+   "b": "speed-1",
+   "a_md5": "11618ae46698673bd2fafd0b57c0c9b5",
+   "b_md5": "309f87934f095c506a2b473c70cd62ac",
+   "len_a": 1254632,
+   "len_b": 1254632,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 487.7281379699707,
+   "dur_b_s": 487.72738099098206,
+   "abs_dts_p99_ms": 1.0110592842101918,
+   "abs_dts_max_ms": 1.5380382537841797
+  },
+  {
+   "vehicle": "silverado",
+   "a": "force-neutral-2",
+   "b": "speed-2",
+   "a_md5": "5ad35a167443e99cb25b42be99ae0d1b",
+   "b_md5": "5f4a026b26b6e8325eb7aa63fe2685c2",
+   "len_a": 918266,
+   "len_b": 918266,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 357.0362298488617,
+   "dur_b_s": 357.0364429950714,
+   "abs_dts_p99_ms": 0.96893310546875,
+   "abs_dts_max_ms": 8.766889572143555
+  },
+  {
+   "vehicle": "silverado",
+   "a": "fuzzing-1",
+   "b": "interval-2",
+   "a_md5": "667a2cac27eb899bcdf30acda546e949",
+   "b_md5": "57576c0e3d6bdf95ade8a1c2ff4d4553",
+   "len_a": 1008513,
+   "len_b": 1008513,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 392.2755000591278,
+   "dur_b_s": 392.27513098716736,
+   "abs_dts_p99_ms": 1.004934310913086,
+   "abs_dts_max_ms": 1.2471675872802734
+  },
+  {
+   "vehicle": "silverado",
+   "a": "rpm-1",
+   "b": "triple-1",
+   "a_md5": "10e6fcfc18686af0cb75baa1cbedcd1e",
+   "b_md5": "307a393a02175e421f742c11856e01fb",
+   "len_a": 522688,
+   "len_b": 522688,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 203.2086238861084,
+   "dur_b_s": 203.20952916145325,
+   "abs_dts_p99_ms": 1.0859966278076172,
+   "abs_dts_max_ms": 1.558065414428711
+  },
+  {
+   "vehicle": "silverado",
+   "a": "rpm-1",
+   "b": "standstill-1",
+   "a_md5": "10e6fcfc18686af0cb75baa1cbedcd1e",
+   "b_md5": "838d84f92dc5f927776bb22c78f022bf",
+   "len_a": 522688,
+   "len_b": 522688,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 203.2086238861084,
+   "dur_b_s": 203.20892190933228,
+   "abs_dts_p99_ms": 1.0831356048583984,
+   "abs_dts_max_ms": 1.4870166778564453
+  },
+  {
+   "vehicle": "silverado",
+   "a": "rpm-2",
+   "b": "triple-2",
+   "a_md5": "133690c480a87dcd94112cefd1e315ba",
+   "b_md5": "3859676bace838b8d641d60e77a96b08",
+   "len_a": 1142858,
+   "len_b": 1142858,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 444.2386260032654,
+   "dur_b_s": 444.2384068965912,
+   "abs_dts_p99_ms": 0.9708404541015625,
+   "abs_dts_max_ms": 1.9190311431884766
+  },
+  {
+   "vehicle": "silverado",
+   "a": "rpm-2",
+   "b": "standstill-2",
+   "a_md5": "133690c480a87dcd94112cefd1e315ba",
+   "b_md5": "82214d4110541c57465b2daaead07f6b",
+   "len_a": 1142858,
+   "len_b": 1142858,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 444.2386260032654,
+   "dur_b_s": 444.2387640476227,
+   "abs_dts_p99_ms": 0.9758472442626953,
+   "abs_dts_max_ms": 1.4388561248779297
+  },
+  {
+   "vehicle": "silverado",
+   "a": "rpm-3",
+   "b": "standstill-3",
+   "a_md5": "bef35c020ec5dca788e7f7b400da8602",
+   "b_md5": "3230e739c8729c23788f142e18f88154",
+   "len_a": 635271,
+   "len_b": 635271,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 246.9786250591278,
+   "dur_b_s": 246.978835105896,
+   "abs_dts_p99_ms": 0.9770393371582031,
+   "abs_dts_max_ms": 6.042003631591797
+  },
+  {
+   "vehicle": "silverado",
+   "a": "rpm-3",
+   "b": "triple-3",
+   "a_md5": "bef35c020ec5dca788e7f7b400da8602",
+   "b_md5": "ca82619c42e5aef13631c93455e535a6",
+   "len_a": 635271,
+   "len_b": 635271,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 246.9786250591278,
+   "dur_b_s": 246.9789741039276,
+   "abs_dts_p99_ms": 0.9810924530029297,
+   "abs_dts_max_ms": 1.3439655303955078
+  },
+  {
+   "vehicle": "silverado",
+   "a": "rpm-4",
+   "b": "standstill-4",
+   "a_md5": "96f2eec8eedb31adc396fd1a24e0945b",
+   "b_md5": "9d34378a7d004c66ba961c484f996c01",
+   "len_a": 645587,
+   "len_b": 645587,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 251.04083395004272,
+   "dur_b_s": 251.04034280776978,
+   "abs_dts_p99_ms": 0.9691715240478516,
+   "abs_dts_max_ms": 6.002902984619141
+  },
+  {
+   "vehicle": "silverado",
+   "a": "rpm-4",
+   "b": "triple-4",
+   "a_md5": "96f2eec8eedb31adc396fd1a24e0945b",
+   "b_md5": "bfa3e202f4737da2a2c87897fbd9e615",
+   "len_a": 645587,
+   "len_b": 645587,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 251.04083395004272,
+   "dur_b_s": 251.04057908058167,
+   "abs_dts_p99_ms": 0.9582042694091797,
+   "abs_dts_max_ms": 1.3060569763183594
+  },
+  {
+   "vehicle": "silverado",
+   "a": "rpm-accessory-1",
+   "b": "speed-accessory-1",
+   "a_md5": "9b7a23f0cb7e19ed1201b23bcdbf8355",
+   "b_md5": "16e61563805201d5afc5874e374528dc",
+   "len_a": 166134,
+   "len_b": 166134,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 64.61852598190308,
+   "dur_b_s": 64.61789083480835,
+   "abs_dts_p99_ms": 0.9648799896240234,
+   "abs_dts_max_ms": 1.1990070343017578
+  },
+  {
+   "vehicle": "silverado",
+   "a": "rpm-accessory-2",
+   "b": "speed-accessory-2",
+   "a_md5": "895a63eb35176f052bccc0ad938fdd97",
+   "b_md5": "700e130b5fd70aaa5e94b7313b0cd566",
+   "len_a": 149710,
+   "len_b": 149710,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 58.224544048309326,
+   "dur_b_s": 58.22495198249817,
+   "abs_dts_p99_ms": 0.9579658508300781,
+   "abs_dts_max_ms": 1.1677742004394531
+  },
+  {
+   "vehicle": "silverado",
+   "a": "standstill-1",
+   "b": "triple-1",
+   "a_md5": "838d84f92dc5f927776bb22c78f022bf",
+   "b_md5": "307a393a02175e421f742c11856e01fb",
+   "len_a": 522688,
+   "len_b": 522688,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 203.20892190933228,
+   "dur_b_s": 203.20952916145325,
+   "abs_dts_p99_ms": 0.9601116180419922,
+   "abs_dts_max_ms": 1.27410888671875
+  },
+  {
+   "vehicle": "silverado",
+   "a": "standstill-2",
+   "b": "triple-2",
+   "a_md5": "82214d4110541c57465b2daaead07f6b",
+   "b_md5": "3859676bace838b8d641d60e77a96b08",
+   "len_a": 1142858,
+   "len_b": 1142858,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 444.2387640476227,
+   "dur_b_s": 444.2384068965912,
+   "abs_dts_p99_ms": 0.9639263153076172,
+   "abs_dts_max_ms": 1.5377998352050781
+  },
+  {
+   "vehicle": "silverado",
+   "a": "standstill-3",
+   "b": "triple-3",
+   "a_md5": "3230e739c8729c23788f142e18f88154",
+   "b_md5": "ca82619c42e5aef13631c93455e535a6",
+   "len_a": 635271,
+   "len_b": 635271,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 246.978835105896,
+   "dur_b_s": 246.9789741039276,
+   "abs_dts_p99_ms": 0.9610652923583984,
+   "abs_dts_max_ms": 5.53584098815918
+  },
+  {
+   "vehicle": "silverado",
+   "a": "standstill-4",
+   "b": "triple-4",
+   "a_md5": "9d34378a7d004c66ba961c484f996c01",
+   "b_md5": "bfa3e202f4737da2a2c87897fbd9e615",
+   "len_a": 645587,
+   "len_b": 645587,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 251.04034280776978,
+   "dur_b_s": 251.04057908058167,
+   "abs_dts_p99_ms": 0.9639263153076172,
+   "abs_dts_max_ms": 6.580829620361328
+  },
+  {
+   "vehicle": "subaru",
+   "a": "DoS-1",
+   "b": "fuzzing-1",
+   "a_md5": "d9679197408a9120f2ac7d1149b4f895",
+   "b_md5": "abcfdff4c1f51d70b8e0a82ff6f2c5ee",
+   "len_a": 631716,
+   "len_b": 631716,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 391.53028893470764,
+   "dur_b_s": 391.5298390388489,
+   "abs_dts_p99_ms": 0.9932518005371094,
+   "abs_dts_max_ms": 2.048969268798828
+  },
+  {
+   "vehicle": "subaru",
+   "a": "DoS-4",
+   "b": "fuzzing-2",
+   "a_md5": "02bfc600878d56dc510dca80ea6e2169",
+   "b_md5": "896505dc67fc1e14763df814fbd826f9",
+   "len_a": 643639,
+   "len_b": 643639,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 982.575670003891,
+   "dur_b_s": 982.5758540630341,
+   "abs_dts_p99_ms": 1.035928726196289,
+   "abs_dts_max_ms": 1.344919204711914
+  },
+  {
+   "vehicle": "subaru",
+   "a": "double-1",
+   "b": "systematic-4",
+   "a_md5": "e1944499ca053b76d7604e586a0cabfb",
+   "b_md5": "8ea8316803944ef551e23ae2f08e71a6",
+   "len_a": 1233676,
+   "len_b": 1233676,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 764.5854761600494,
+   "dur_b_s": 764.5858981609344,
+   "abs_dts_p99_ms": 0.9739398956298828,
+   "abs_dts_max_ms": 1.4939308166503906
+  },
+  {
+   "vehicle": "subaru",
+   "a": "double-2",
+   "b": "triple-2",
+   "a_md5": "77ad1b6e8363c55ef50f8a898828b335",
+   "b_md5": "260d117e562d8a5dd86631e51959137f",
+   "len_a": 690926,
+   "len_b": 690926,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 428.187381029129,
+   "dur_b_s": 428.18742394447327,
+   "abs_dts_p99_ms": 0.9691715240478516,
+   "abs_dts_max_ms": 1.2841224670410156
+  },
+  {
+   "vehicle": "subaru",
+   "a": "double-3",
+   "b": "triple-3",
+   "a_md5": "9e9eb134777b34d21fcc38d1feea3765",
+   "b_md5": "27bfe8701f7462dc837258c423f8ae83",
+   "len_a": 697212,
+   "len_b": 697212,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 432.10103392601013,
+   "dur_b_s": 432.10148215293884,
+   "abs_dts_p99_ms": 0.9860992431640625,
+   "abs_dts_max_ms": 1.2738704681396484
+  },
+  {
+   "vehicle": "subaru",
+   "a": "double-4",
+   "b": "triple-4",
+   "a_md5": "6a813cf034515d4f4dcc13ad46c7887f",
+   "b_md5": "771cd4cf48ce6cc5ce16ae36ed5d750b",
+   "len_a": 610370,
+   "len_b": 610370,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 378.2772099971771,
+   "dur_b_s": 378.2782609462738,
+   "abs_dts_p99_ms": 0.9799003601074219,
+   "abs_dts_max_ms": 1.3689994812011719
+  },
+  {
+   "vehicle": "subaru",
+   "a": "fuzzing-3",
+   "b": "systematic-1",
+   "a_md5": "48ee5c59ec23d21b820d4d0189d96280",
+   "b_md5": "70938d51cc933f72b9ff7586f1d95fc4",
+   "len_a": 509965,
+   "len_b": 509965,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 316.06025099754333,
+   "dur_b_s": 316.0603859424591,
+   "abs_dts_p99_ms": 0.9760856628417969,
+   "abs_dts_max_ms": 1.2180805206298828
+  },
+  {
+   "vehicle": "subaru",
+   "a": "fuzzing-4",
+   "b": "systematic-2",
+   "a_md5": "8a2336aa8bc4fdede71d18ffe8ff34da",
+   "b_md5": "f4e46488ee54bdfa9d8267cb84a876bd",
+   "len_a": 628052,
+   "len_b": 628052,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 389.2455859184265,
+   "dur_b_s": 389.24634408950806,
+   "abs_dts_p99_ms": 0.9801387786865234,
+   "abs_dts_max_ms": 1.222848892211914
+  },
+  {
+   "vehicle": "traverse",
+   "a": "DoS-3",
+   "b": "fuzzing-1",
+   "a_md5": "19bcc464d5911cfff3d609fe06a9425e",
+   "b_md5": "d1b9bc0f82c14f2c7548162e1ce8b612",
+   "len_a": 957582,
+   "len_b": 1122478,
+   "identical_sequence": false,
+   "frac_same_position": 1.0,
+   "dur_a_s": 478.755234003067,
+   "dur_b_s": 478.755441904068,
+   "abs_dts_p99_ms": 1.0008811950683594,
+   "abs_dts_max_ms": 10.128021240234375
+  },
+  {
+   "vehicle": "traverse",
+   "a": "accessory-1",
+   "b": "rpm-accessory-1",
+   "a_md5": "171e7f0e7dbee0eae5665129d8ba0c96",
+   "b_md5": "bc6c04ac8ef5e24fcef2447320cd1697",
+   "len_a": 529370,
+   "len_b": 529370,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 264.6984369754791,
+   "dur_b_s": 264.69746804237366,
+   "abs_dts_p99_ms": 1.0638236999511719,
+   "abs_dts_max_ms": 1.0762214660644531
+  },
+  {
+   "vehicle": "traverse",
+   "a": "accessory-1",
+   "b": "speed-accessory-1",
+   "a_md5": "171e7f0e7dbee0eae5665129d8ba0c96",
+   "b_md5": "2ad7405226bac034c86a7803890782cd",
+   "len_a": 529370,
+   "len_b": 529370,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 264.6984369754791,
+   "dur_b_s": 264.69798517227173,
+   "abs_dts_p99_ms": 1.065969467163086,
+   "abs_dts_max_ms": 1.0781288146972656
+  },
+  {
+   "vehicle": "traverse",
+   "a": "accessory-2",
+   "b": "rpm-accessory-2",
+   "a_md5": "c4c741f0455e57f11e4b692d02aec559",
+   "b_md5": "ac7866df8562e9a645d9dbfb6cfc0e25",
+   "len_a": 307057,
+   "len_b": 307057,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 153.51315903663635,
+   "dur_b_s": 153.51238894462585,
+   "abs_dts_p99_ms": 1.049041748046875,
+   "abs_dts_max_ms": 1.062154769897461
+  },
+  {
+   "vehicle": "traverse",
+   "a": "accessory-2",
+   "b": "speed-accessory-2",
+   "a_md5": "c4c741f0455e57f11e4b692d02aec559",
+   "b_md5": "8ff9a76291f2921095c31e9c4fdd2dbe",
+   "len_a": 307057,
+   "len_b": 307057,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 153.51315903663635,
+   "dur_b_s": 153.5127489566803,
+   "abs_dts_p99_ms": 1.065969467163086,
+   "abs_dts_max_ms": 1.0781288146972656
+  },
+  {
+   "vehicle": "traverse",
+   "a": "fuzzing-4",
+   "b": "interval-1",
+   "a_md5": "42b484efdc491a1f4ccc1d859bab5ae0",
+   "b_md5": "c4d7e5b3b706f423c503c6dd7b78e643",
+   "len_a": 619066,
+   "len_b": 619066,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 310.995090007782,
+   "dur_b_s": 310.9954218864441,
+   "abs_dts_p99_ms": 1.0190010070800781,
+   "abs_dts_max_ms": 8.625030517578125
+  },
+  {
+   "vehicle": "traverse",
+   "a": "rpm-accessory-1",
+   "b": "speed-accessory-1",
+   "a_md5": "bc6c04ac8ef5e24fcef2447320cd1697",
+   "b_md5": "2ad7405226bac034c86a7803890782cd",
+   "len_a": 529370,
+   "len_b": 529370,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 264.69746804237366,
+   "dur_b_s": 264.69798517227173,
+   "abs_dts_p99_ms": 0.9582042694091797,
+   "abs_dts_max_ms": 1.1799335479736328
+  },
+  {
+   "vehicle": "traverse",
+   "a": "rpm-accessory-2",
+   "b": "speed-accessory-2",
+   "a_md5": "ac7866df8562e9a645d9dbfb6cfc0e25",
+   "b_md5": "8ff9a76291f2921095c31e9c4fdd2dbe",
+   "len_a": 307057,
+   "len_b": 307057,
+   "identical_sequence": true,
+   "frac_same_position": 1.0,
+   "dur_a_s": 153.51238894462585,
+   "dur_b_s": 153.5127489566803,
+   "abs_dts_p99_ms": 0.9620189666748047,
+   "abs_dts_max_ms": 1.2288093566894531
+  }
+ ],
+ "timing_summary": [
+  {
+   "vehicle": "impala",
+   "kind": "accessory",
+   "n": 2,
+   "median_gap_us_min": 252.0084,
+   "median_gap_us_max": 252.9621,
+   "frac_lt50_min": 0.0003,
+   "frac_lt50_max": 0.0004
+  },
+  {
+   "vehicle": "impala",
+   "kind": "attack",
+   "n": 28,
+   "median_gap_us_min": 10.0136,
+   "median_gap_us_max": 17.8814,
+   "frac_lt50_min": 0.6141,
+   "frac_lt50_max": 0.6265
+  },
+  {
+   "vehicle": "impala",
+   "kind": "attack-free",
+   "n": 2,
+   "median_gap_us_min": 248.1937,
+   "median_gap_us_max": 248.909,
+   "frac_lt50_min": 0.0002,
+   "frac_lt50_max": 0.0008
+  },
+  {
+   "vehicle": "silverado",
+   "kind": "accessory",
+   "n": 2,
+   "median_gap_us_min": 236.9881,
+   "median_gap_us_max": 238.8954,
+   "frac_lt50_min": 0.0003,
+   "frac_lt50_max": 0.0003
+  },
+  {
+   "vehicle": "silverado",
+   "kind": "attack",
+   "n": 38,
+   "median_gap_us_min": 8.1062,
+   "median_gap_us_max": 10.0136,
+   "frac_lt50_min": 0.7037,
+   "frac_lt50_max": 0.7234
+  },
+  {
+   "vehicle": "silverado",
+   "kind": "attack-free",
+   "n": 2,
+   "median_gap_us_min": 228.1666,
+   "median_gap_us_max": 228.1666,
+   "frac_lt50_min": 0.0003,
+   "frac_lt50_max": 0.0005
+  },
+  {
+   "vehicle": "subaru",
+   "kind": "accessory",
+   "n": 2,
+   "median_gap_us_min": 247.9553,
+   "median_gap_us_max": 5635.0231,
+   "frac_lt50_min": 0.0062,
+   "frac_lt50_max": 0.139
+  },
+  {
+   "vehicle": "subaru",
+   "kind": "attack",
+   "n": 48,
+   "median_gap_us_min": 10.0136,
+   "median_gap_us_max": 16.2125,
+   "frac_lt50_min": 0.5892,
+   "frac_lt50_max": 0.6498
+  },
+  {
+   "vehicle": "subaru",
+   "kind": "attack-free",
+   "n": 2,
+   "median_gap_us_min": 247.9553,
+   "median_gap_us_max": 247.9553,
+   "frac_lt50_min": 0.0003,
+   "frac_lt50_max": 0.0009
+  },
+  {
+   "vehicle": "traverse",
+   "kind": "accessory",
+   "n": 2,
+   "median_gap_us_min": 243.9022,
+   "median_gap_us_max": 244.1406,
+   "frac_lt50_min": 0.0003,
+   "frac_lt50_max": 0.0004
+  },
+  {
+   "vehicle": "traverse",
+   "kind": "attack",
+   "n": 44,
+   "median_gap_us_min": 9.0599,
+   "median_gap_us_max": 10.9673,
+   "frac_lt50_min": 0.6667,
+   "frac_lt50_max": 0.6902
+  },
+  {
+   "vehicle": "traverse",
+   "kind": "attack-free",
+   "n": 2,
+   "median_gap_us_min": 237.9417,
+   "median_gap_us_max": 238.8954,
+   "frac_lt50_min": 0.0001,
+   "frac_lt50_max": 0.0001
+  }
+ ],
+ "timing_per_file": [
+  {
+   "md5": "64e10705e78c1c9560a569c101b30cd6",
+   "vehicle": "impala",
+   "file": "DoS-3",
+   "kind": "attack",
+   "median_gap_us": 13.113021850585938,
+   "frac_gap_below_min_frame": 0.6209463012197199,
+   "frac_gap_lt_50us": 0.6204501188615947
+  },
+  {
+   "md5": "01c0d1df8aa001be91893a88dc0bbb94",
+   "vehicle": "impala",
+   "file": "DoS-4",
+   "kind": "attack",
+   "median_gap_us": 16.927719116210938,
+   "frac_gap_below_min_frame": 0.6247513297285804,
+   "frac_gap_lt_50us": 0.6241066813842523
+  },
+  {
+   "md5": "8c4d7b3edc06ab1e504edcf7276b80a3",
+   "vehicle": "impala",
+   "file": "force-neutral-3",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.617502594488154,
+   "frac_gap_lt_50us": 0.6172475806952341
+  },
+  {
+   "md5": "249c1139af446ad42792998608a33ff4",
+   "vehicle": "impala",
+   "file": "force-neutral-4",
+   "kind": "attack",
+   "median_gap_us": 11.205673217773438,
+   "frac_gap_below_min_frame": 0.615619338909712,
+   "frac_gap_lt_50us": 0.6153906621264797
+  },
+  {
+   "md5": "a1187e78cc51d7298334d63e8d209ff7",
+   "vehicle": "impala",
+   "file": "rpm-3",
+   "kind": "attack",
+   "median_gap_us": 11.205673217773438,
+   "frac_gap_below_min_frame": 0.615163048941364,
+   "frac_gap_lt_50us": 0.6149272587152411
+  },
+  {
+   "md5": "9db94017cfe41ff6671e06c6430caab4",
+   "vehicle": "impala",
+   "file": "rpm-4",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6157437020943457,
+   "frac_gap_lt_50us": 0.6154875983905521
+  },
+  {
+   "md5": "d0ef4a1e78ca10f21b79e58f0a333d1e",
+   "vehicle": "impala",
+   "file": "standstill-3",
+   "kind": "attack",
+   "median_gap_us": 11.205673217773438,
+   "frac_gap_below_min_frame": 0.6188578128684038,
+   "frac_gap_lt_50us": 0.6185933586954444
+  },
+  {
+   "md5": "27c8a2f8cc0fe586572515b6af3925aa",
+   "vehicle": "impala",
+   "file": "standstill-4",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6161125768436438,
+   "frac_gap_lt_50us": 0.6158598520030456
+  },
+  {
+   "md5": "811a51b9d57eaa26735ce7b3ea27ac46",
+   "vehicle": "silverado",
+   "file": "DoS-3",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.7137434036030268,
+   "frac_gap_lt_50us": 0.7136140728789231
+  },
+  {
+   "md5": "3436d5529a75fdb9f465b258ecaea02e",
+   "vehicle": "silverado",
+   "file": "DoS-4",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.713491230458657,
+   "frac_gap_lt_50us": 0.7134194989628211
+  },
+  {
+   "md5": "21dc851752e082f37f89a76eb4e7942a",
+   "vehicle": "silverado",
+   "file": "force-neutral-3",
+   "kind": "attack",
+   "median_gap_us": 9.059906005859375,
+   "frac_gap_below_min_frame": 0.7159255765105867,
+   "frac_gap_lt_50us": 0.715754247621421
+  },
+  {
+   "md5": "414c7eee83c05aea0260a2b6612cf022",
+   "vehicle": "silverado",
+   "file": "force-neutral-4",
+   "kind": "attack",
+   "median_gap_us": 9.059906005859375,
+   "frac_gap_below_min_frame": 0.7139378962580664,
+   "frac_gap_lt_50us": 0.7136493496158685
+  },
+  {
+   "md5": "bef35c020ec5dca788e7f7b400da8602",
+   "vehicle": "silverado",
+   "file": "rpm-3",
+   "kind": "attack",
+   "median_gap_us": 8.821487426757812,
+   "frac_gap_below_min_frame": 0.7169534213798857,
+   "frac_gap_lt_50us": 0.7166716514238041
+  },
+  {
+   "md5": "96f2eec8eedb31adc396fd1a24e0945b",
+   "vehicle": "silverado",
+   "file": "rpm-4",
+   "kind": "attack",
+   "median_gap_us": 9.059906005859375,
+   "frac_gap_below_min_frame": 0.7101935295994647,
+   "frac_gap_lt_50us": 0.710007651962713
+  },
+  {
+   "md5": "3230e739c8729c23788f142e18f88154",
+   "vehicle": "silverado",
+   "file": "standstill-3",
+   "kind": "attack",
+   "median_gap_us": 9.059906005859375,
+   "frac_gap_below_min_frame": 0.7177011349504935,
+   "frac_gap_lt_50us": 0.7174823303477261
+  },
+  {
+   "md5": "9d34378a7d004c66ba961c484f996c01",
+   "vehicle": "silverado",
+   "file": "standstill-4",
+   "kind": "attack",
+   "median_gap_us": 9.298324584960938,
+   "frac_gap_below_min_frame": 0.7122149488991397,
+   "frac_gap_lt_50us": 0.7119826018532001
+  },
+  {
+   "md5": "cc6e24f0df2ddbf0277cfb783e621104",
+   "vehicle": "impala",
+   "file": "double-3",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.619964031967642,
+   "frac_gap_lt_50us": 0.6196679942167307
+  },
+  {
+   "md5": "670ae4b8a289c4c371b23ec821cb6b5d",
+   "vehicle": "impala",
+   "file": "double-4",
+   "kind": "attack",
+   "median_gap_us": 15.974044799804688,
+   "frac_gap_below_min_frame": 0.6216852287899306,
+   "frac_gap_lt_50us": 0.6211802342269593
+  },
+  {
+   "md5": "b0669a7adfbf58d421ac601ef4ef6ded",
+   "vehicle": "impala",
+   "file": "fuzzing-3",
+   "kind": "attack",
+   "median_gap_us": 14.066696166992188,
+   "frac_gap_below_min_frame": 0.6226137980586354,
+   "frac_gap_lt_50us": 0.6218917738549753
+  },
+  {
+   "md5": "cb7d02cc2491b05c267c098272c510ce",
+   "vehicle": "impala",
+   "file": "fuzzing-4",
+   "kind": "attack",
+   "median_gap_us": 15.974044799804688,
+   "frac_gap_below_min_frame": 0.6249000872632343,
+   "frac_gap_lt_50us": 0.6243158880195157
+  },
+  {
+   "md5": "3e934188673acee10d8248f6577602ca",
+   "vehicle": "impala",
+   "file": "interval-3",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.62280710720866,
+   "frac_gap_lt_50us": 0.6223829030386818
+  },
+  {
+   "md5": "63690dda7d0a31e79917742d27d90ba1",
+   "vehicle": "impala",
+   "file": "interval-4",
+   "kind": "attack",
+   "median_gap_us": 17.881393432617188,
+   "frac_gap_below_min_frame": 0.6273638519661209,
+   "frac_gap_lt_50us": 0.6264715229421298
+  },
+  {
+   "md5": "00c1b639714fbf4f52b773e1dd537806",
+   "vehicle": "impala",
+   "file": "speed-3",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6160428097140709,
+   "frac_gap_lt_50us": 0.6157608314694093
+  },
+  {
+   "md5": "272e6804fcf3188b6a7e55dfc655c7ba",
+   "vehicle": "impala",
+   "file": "speed-4",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6156908322051933,
+   "frac_gap_lt_50us": 0.6153994742679431
+  },
+  {
+   "md5": "58331e530b6777cc86b554a89f39066e",
+   "vehicle": "impala",
+   "file": "systematic-3",
+   "kind": "attack",
+   "median_gap_us": 16.927719116210938,
+   "frac_gap_below_min_frame": 0.6270184835467557,
+   "frac_gap_lt_50us": 0.6262940143769438
+  },
+  {
+   "md5": "ea5f27eb928e99ee35736e8292f5075f",
+   "vehicle": "impala",
+   "file": "systematic-4",
+   "kind": "attack",
+   "median_gap_us": 16.927719116210938,
+   "frac_gap_below_min_frame": 0.6260407714740565,
+   "frac_gap_lt_50us": 0.6255829024668573
+  },
+  {
+   "md5": "0d63e861c318859c1f8a87da9ea25876",
+   "vehicle": "impala",
+   "file": "triple-3",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.619346463953259,
+   "frac_gap_lt_50us": 0.6190945407116646
+  },
+  {
+   "md5": "cc547645c099e684d40b27a8c2214995",
+   "vehicle": "impala",
+   "file": "triple-4",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6198777742039241,
+   "frac_gap_lt_50us": 0.6195634099419215
+  },
+  {
+   "md5": "2a9adaacd796d33910d322a101b7c32d",
+   "vehicle": "traverse",
+   "file": "double-3",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6679428598303957,
+   "frac_gap_lt_50us": 0.6676660950479002
+  },
+  {
+   "md5": "ec656ee7711af4465bdc380717f1cf0d",
+   "vehicle": "traverse",
+   "file": "double-4",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6719850994638484,
+   "frac_gap_lt_50us": 0.6717489127332344
+  },
+  {
+   "md5": "2934bc2f18a7379144232f950efb90d3",
+   "vehicle": "traverse",
+   "file": "fuzzing-3",
+   "kind": "attack",
+   "median_gap_us": 9.059906005859375,
+   "frac_gap_below_min_frame": 0.6790639774824772,
+   "frac_gap_lt_50us": 0.6785427385281438
+  },
+  {
+   "md5": "42b484efdc491a1f4ccc1d859bab5ae0",
+   "vehicle": "traverse",
+   "file": "fuzzing-4",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6908353726991512,
+   "frac_gap_lt_50us": 0.6902473892079184
+  },
+  {
+   "md5": "40a2768a63d0b759d8775fd1511dd44f",
+   "vehicle": "traverse",
+   "file": "interval-3",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6747273961916841,
+   "frac_gap_lt_50us": 0.6745410771708691
+  },
+  {
+   "md5": "67f281eb2072c0e885bf06eea9970918",
+   "vehicle": "traverse",
+   "file": "interval-4",
+   "kind": "attack",
+   "median_gap_us": 10.251998901367188,
+   "frac_gap_below_min_frame": 0.6723089533843809,
+   "frac_gap_lt_50us": 0.6722191711820118
+  },
+  {
+   "md5": "694341234932d0a5d5da45a88758950f",
+   "vehicle": "traverse",
+   "file": "speed-3",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6726043272683037,
+   "frac_gap_lt_50us": 0.672364080248606
+  },
+  {
+   "md5": "60575fb24b7c2e3909bf6864ce02cb4c",
+   "vehicle": "traverse",
+   "file": "speed-4",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6713945935694926,
+   "frac_gap_lt_50us": 0.6711138152921438
+  },
+  {
+   "md5": "00d221c9fd6c8e10989b1060fbf11416",
+   "vehicle": "traverse",
+   "file": "systematic-3",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6802946498618213,
+   "frac_gap_lt_50us": 0.6796875307994654
+  },
+  {
+   "md5": "1c0b0101c053717a7a48110dcdd9eceb",
+   "vehicle": "traverse",
+   "file": "systematic-4",
+   "kind": "attack",
+   "median_gap_us": 9.059906005859375,
+   "frac_gap_below_min_frame": 0.6786961124204179,
+   "frac_gap_lt_50us": 0.6782805718081476
+  },
+  {
+   "md5": "fc9993b43e09ad72c05a3659fb70558d",
+   "vehicle": "traverse",
+   "file": "triple-3",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6706294313297237,
+   "frac_gap_lt_50us": 0.6703344065611903
+  },
+  {
+   "md5": "33714a91c8f0d1619db115faac47eee7",
+   "vehicle": "traverse",
+   "file": "triple-4",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6694020568516215,
+   "frac_gap_lt_50us": 0.6691745290173832
+  },
+  {
+   "md5": "8cda6b12fc7aa87472abaf2d97084e54",
+   "vehicle": "impala",
+   "file": "DoS-1",
+   "kind": "attack",
+   "median_gap_us": 15.020370483398438,
+   "frac_gap_below_min_frame": 0.6218144121240543,
+   "frac_gap_lt_50us": 0.621345444223673
+  },
+  {
+   "md5": "be837e567516b9400996393c24599fed",
+   "vehicle": "impala",
+   "file": "DoS-2",
+   "kind": "attack",
+   "median_gap_us": 14.066696166992188,
+   "frac_gap_below_min_frame": 0.62429057490617,
+   "frac_gap_lt_50us": 0.623799501911677
+  },
+  {
+   "md5": "7b596c953a1a964b6b076ff43ed06f81",
+   "vehicle": "impala",
+   "file": "accessory-1",
+   "kind": "accessory",
+   "median_gap_us": 252.9621124267578,
+   "frac_gap_below_min_frame": 0.0014202972513637261,
+   "frac_gap_lt_50us": 0.0002985031511340712
+  },
+  {
+   "md5": "11ecfbf83a9638609101c158a5cea74e",
+   "vehicle": "impala",
+   "file": "accessory-2",
+   "kind": "accessory",
+   "median_gap_us": 252.00843811035156,
+   "frac_gap_below_min_frame": 0.0015652289257842725,
+   "frac_gap_lt_50us": 0.0004023611080405898
+  },
+  {
+   "md5": "e9db0c3f3a2352a8f0c1132cd98c096f",
+   "vehicle": "impala",
+   "file": "attack-free-1",
+   "kind": "attack-free",
+   "median_gap_us": 248.19374084472656,
+   "frac_gap_below_min_frame": 0.0018460369350768524,
+   "frac_gap_lt_50us": 0.0007757963818700226
+  },
+  {
+   "md5": "971ca4776fa22c872b7753922b0ff80e",
+   "vehicle": "impala",
+   "file": "attack-free-2",
+   "kind": "attack-free",
+   "median_gap_us": 248.90899658203125,
+   "frac_gap_below_min_frame": 0.0009781937076386025,
+   "frac_gap_lt_50us": 0.00024573363737932585
+  },
+  {
+   "md5": "2ed5007f369bec2e30e9901662eca30c",
+   "vehicle": "impala",
+   "file": "force-neutral-1",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6179348148064558,
+   "frac_gap_lt_50us": 0.6176583433718794
+  },
+  {
+   "md5": "927ed5ed7eedaf11afd6573e45ccb748",
+   "vehicle": "impala",
+   "file": "force-neutral-2",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6177704831301253,
+   "frac_gap_lt_50us": 0.6175410223729249
+  },
+  {
+   "md5": "578ec136ef343c51b57270e70bf96043",
+   "vehicle": "impala",
+   "file": "rpm-1",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6154140912053517,
+   "frac_gap_lt_50us": 0.6151789274143682
+  },
+  {
+   "md5": "5720f173876d86a9165a4e8d46b529ae",
+   "vehicle": "impala",
+   "file": "rpm-2",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6143094866218051,
+   "frac_gap_lt_50us": 0.6140735010047635
+  },
+  {
+   "md5": "ff688c85c406d8a12ad16b7aaef89e72",
+   "vehicle": "impala",
+   "file": "standstill-1",
+   "kind": "attack",
+   "median_gap_us": 11.205673217773438,
+   "frac_gap_below_min_frame": 0.6164426842657228,
+   "frac_gap_lt_50us": 0.6162516796119687
+  },
+  {
+   "md5": "15f647257437b8922d0778932bff8c2d",
+   "vehicle": "impala",
+   "file": "standstill-2",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.61675903406927,
+   "frac_gap_lt_50us": 0.6165322637994055
+  },
+  {
+   "md5": "9e9eb134777b34d21fcc38d1feea3765",
+   "vehicle": "subaru",
+   "file": "double-3",
+   "kind": "attack",
+   "median_gap_us": 12.159347534179688,
+   "frac_gap_below_min_frame": 0.6263656195900523,
+   "frac_gap_lt_50us": 0.6259525452122815
+  },
+  {
+   "md5": "6a813cf034515d4f4dcc13ad46c7887f",
+   "vehicle": "subaru",
+   "file": "double-4",
+   "kind": "attack",
+   "median_gap_us": 11.205673217773438,
+   "frac_gap_below_min_frame": 0.6172512037800085,
+   "frac_gap_lt_50us": 0.6168809359584121
+  },
+  {
+   "md5": "48ee5c59ec23d21b820d4d0189d96280",
+   "vehicle": "subaru",
+   "file": "fuzzing-3",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6288973339294538,
+   "frac_gap_lt_50us": 0.6287032025790056
+  },
+  {
+   "md5": "8a2336aa8bc4fdede71d18ffe8ff34da",
+   "vehicle": "subaru",
+   "file": "fuzzing-4",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6197458486651561,
+   "frac_gap_lt_50us": 0.6195324901958599
+  },
+  {
+   "md5": "8ad9bac4e6833ce4d961562d16503390",
+   "vehicle": "subaru",
+   "file": "interval-3",
+   "kind": "attack",
+   "median_gap_us": 11.205673217773438,
+   "frac_gap_below_min_frame": 0.623777647687648,
+   "frac_gap_lt_50us": 0.6236223879457354
+  },
+  {
+   "md5": "3afcedd4d9096a902911f301807f0a1c",
+   "vehicle": "subaru",
+   "file": "interval-4",
+   "kind": "attack",
+   "median_gap_us": 12.159347534179688,
+   "frac_gap_below_min_frame": 0.6230038921828962,
+   "frac_gap_lt_50us": 0.6225232941249093
+  },
+  {
+   "md5": "6519c2a54e7acdeff43a22df7de94076",
+   "vehicle": "subaru",
+   "file": "speed-3",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6313931105059313,
+   "frac_gap_lt_50us": 0.6311264820611457
+  },
+  {
+   "md5": "db33e20cd924f45d72ac99de06e1d145",
+   "vehicle": "subaru",
+   "file": "speed-4",
+   "kind": "attack",
+   "median_gap_us": 11.205673217773438,
+   "frac_gap_below_min_frame": 0.619241348403304,
+   "frac_gap_lt_50us": 0.6191159480472492
+  },
+  {
+   "md5": "509e04af5b3412872382e19a85c6dda3",
+   "vehicle": "subaru",
+   "file": "systematic-3",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6238005139871085,
+   "frac_gap_lt_50us": 0.6235981490084116
+  },
+  {
+   "md5": "8ea8316803944ef551e23ae2f08e71a6",
+   "vehicle": "subaru",
+   "file": "systematic-4",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6205167487385251,
+   "frac_gap_lt_50us": 0.6203124810018846
+  },
+  {
+   "md5": "27bfe8701f7462dc837258c423f8ae83",
+   "vehicle": "subaru",
+   "file": "triple-3",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6261863338358116,
+   "frac_gap_lt_50us": 0.62574744230943
+  },
+  {
+   "md5": "771cd4cf48ce6cc5ce16ae36ed5d750b",
+   "vehicle": "subaru",
+   "file": "triple-4",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6175723210058178,
+   "frac_gap_lt_50us": 0.6172479270736226
+  },
+  {
+   "md5": "19bcc464d5911cfff3d609fe06a9425e",
+   "vehicle": "traverse",
+   "file": "DoS-3",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6789535297797262,
+   "frac_gap_lt_50us": 0.6781274899982351
+  },
+  {
+   "md5": "02e46670d1521f8bcbd06f2461c3c0f8",
+   "vehicle": "traverse",
+   "file": "DoS-4",
+   "kind": "attack",
+   "median_gap_us": 9.059906005859375,
+   "frac_gap_below_min_frame": 0.6804554401884307,
+   "frac_gap_lt_50us": 0.6799500097729709
+  },
+  {
+   "md5": "494ad59bf745e35b7ccad3298e1b57b2",
+   "vehicle": "traverse",
+   "file": "force-neutral-3",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6737887839953786,
+   "frac_gap_lt_50us": 0.6735374766269896
+  },
+  {
+   "md5": "48c7c0082dd309dca9de0cf1b40a501c",
+   "vehicle": "traverse",
+   "file": "force-neutral-4",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6704659261598286,
+   "frac_gap_lt_50us": 0.6702442483258431
+  },
+  {
+   "md5": "fb855870a62f1f1efcaa72cc536deaf7",
+   "vehicle": "traverse",
+   "file": "rpm-3",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.670550809451104,
+   "frac_gap_lt_50us": 0.6701617307623311
+  },
+  {
+   "md5": "02ec5f6d20773724a761c93c6ada5ae2",
+   "vehicle": "traverse",
+   "file": "rpm-4",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6732645505914334,
+   "frac_gap_lt_50us": 0.6729014689598471
+  },
+  {
+   "md5": "6424810c72c642e32e1170c1de224598",
+   "vehicle": "traverse",
+   "file": "standstill-3",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6668918672966461,
+   "frac_gap_lt_50us": 0.6666734615132609
+  },
+  {
+   "md5": "84de87cbba27adef5469e4339cc1abeb",
+   "vehicle": "traverse",
+   "file": "standstill-4",
+   "kind": "attack",
+   "median_gap_us": 10.251998901367188,
+   "frac_gap_below_min_frame": 0.6687075538336267,
+   "frac_gap_lt_50us": 0.6685043015460975
+  },
+  {
+   "md5": "619c676132a17bc773ff12397b745484",
+   "vehicle": "subaru",
+   "file": "DoS-3",
+   "kind": "attack",
+   "median_gap_us": 14.066696166992188,
+   "frac_gap_below_min_frame": 0.6313917188131507,
+   "frac_gap_lt_50us": 0.6310328488007471
+  },
+  {
+   "md5": "02bfc600878d56dc510dca80ea6e2169",
+   "vehicle": "subaru",
+   "file": "DoS-4",
+   "kind": "attack",
+   "median_gap_us": 16.21246337890625,
+   "frac_gap_below_min_frame": 0.628687243450511,
+   "frac_gap_lt_50us": 0.6282351259558945
+  },
+  {
+   "md5": "b153603479d09f5243df180539dd3d39",
+   "vehicle": "subaru",
+   "file": "force-neutral-3",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6189055954220984,
+   "frac_gap_lt_50us": 0.6186692545642021
+  },
+  {
+   "md5": "f8a36c9f4192ea4b34961a5053001d85",
+   "vehicle": "subaru",
+   "file": "force-neutral-4",
+   "kind": "attack",
+   "median_gap_us": 12.159347534179688,
+   "frac_gap_below_min_frame": 0.6332580132036264,
+   "frac_gap_lt_50us": 0.6329373471376818
+  },
+  {
+   "md5": "59361a3b2eb57a85b962cc3ba9cecbd3",
+   "vehicle": "subaru",
+   "file": "rpm-3",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6231529704199401,
+   "frac_gap_lt_50us": 0.6229497009761289
+  },
+  {
+   "md5": "52f8575c52adab4c74a9826d27693e7d",
+   "vehicle": "subaru",
+   "file": "rpm-4",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6185397100356574,
+   "frac_gap_lt_50us": 0.6183574502952763
+  },
+  {
+   "md5": "b48ca2b26797b7779e32672b15815d5d",
+   "vehicle": "subaru",
+   "file": "standstill-3",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6271559841488007,
+   "frac_gap_lt_50us": 0.6268719567389208
+  },
+  {
+   "md5": "9e2d8049a090e489908bae913d57144a",
+   "vehicle": "subaru",
+   "file": "standstill-4",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6167595040103464,
+   "frac_gap_lt_50us": 0.6165552996698697
+  },
+  {
+   "md5": "171e7f0e7dbee0eae5665129d8ba0c96",
+   "vehicle": "traverse",
+   "file": "accessory-1",
+   "kind": "accessory",
+   "median_gap_us": 244.140625,
+   "frac_gap_below_min_frame": 0.0029601280014507837,
+   "frac_gap_lt_50us": 0.00036458500592214505
+  },
+  {
+   "md5": "c4c741f0455e57f11e4b692d02aec559",
+   "vehicle": "traverse",
+   "file": "accessory-2",
+   "kind": "accessory",
+   "median_gap_us": 243.90220642089844,
+   "frac_gap_below_min_frame": 0.0027161169298108487,
+   "frac_gap_lt_50us": 0.00028659267364910634
+  },
+  {
+   "md5": "bd11417ebbef86a69e3ce8bf50be426a",
+   "vehicle": "traverse",
+   "file": "attack-free-1",
+   "kind": "attack-free",
+   "median_gap_us": 238.89541625976562,
+   "frac_gap_below_min_frame": 0.001829467126938257,
+   "frac_gap_lt_50us": 0.00012143973553124262
+  },
+  {
+   "md5": "5254221eab5d891657db83fc5593fc5b",
+   "vehicle": "traverse",
+   "file": "attack-free-2",
+   "kind": "attack-free",
+   "median_gap_us": 237.94174194335938,
+   "frac_gap_below_min_frame": 0.0020855293533465166,
+   "frac_gap_lt_50us": 8.363024975825631e-05
+  },
+  {
+   "md5": "c34e656ef7ecb8f43f46348cf44e33dc",
+   "vehicle": "traverse",
+   "file": "double-1",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6724122078729269,
+   "frac_gap_lt_50us": 0.6721906243506499
+  },
+  {
+   "md5": "9ace13535ea2c6140aa38cdc3c4996d6",
+   "vehicle": "traverse",
+   "file": "double-2",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6701915877560009,
+   "frac_gap_lt_50us": 0.6699691697863907
+  },
+  {
+   "md5": "d1b9bc0f82c14f2c7548162e1ce8b612",
+   "vehicle": "traverse",
+   "file": "fuzzing-1",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6792085717569268,
+   "frac_gap_lt_50us": 0.6786410768327547
+  },
+  {
+   "md5": "9519a6851197dc11300567de23d20b78",
+   "vehicle": "traverse",
+   "file": "fuzzing-2",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6900534151705972,
+   "frac_gap_lt_50us": 0.6894577133486276
+  },
+  {
+   "md5": "c4d7e5b3b706f423c503c6dd7b78e643",
+   "vehicle": "traverse",
+   "file": "interval-1",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6897030198767496,
+   "frac_gap_lt_50us": 0.6892168027589994
+  },
+  {
+   "md5": "f8df71fc5dc5ceb73e2ad7b0951004da",
+   "vehicle": "traverse",
+   "file": "interval-2",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6768427867801,
+   "frac_gap_lt_50us": 0.6764488763569034
+  },
+  {
+   "md5": "9236fb6121487d624dbffc2597e6e33c",
+   "vehicle": "traverse",
+   "file": "speed-1",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6699310827121973,
+   "frac_gap_lt_50us": 0.6696997551592534
+  },
+  {
+   "md5": "8da52e81baea556cd203fd2e347ac15d",
+   "vehicle": "traverse",
+   "file": "speed-2",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6702437104905733,
+   "frac_gap_lt_50us": 0.669949686850195
+  },
+  {
+   "md5": "0a9ea95d076c632e668c1e0eca1207db",
+   "vehicle": "traverse",
+   "file": "systematic-1",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6789290693915275,
+   "frac_gap_lt_50us": 0.678466948434838
+  },
+  {
+   "md5": "d33b6bd30a4280ecc660f11acbafacf6",
+   "vehicle": "traverse",
+   "file": "systematic-2",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.677105322304143,
+   "frac_gap_lt_50us": 0.6765632643347891
+  },
+  {
+   "md5": "ef7542aba7a0752865c11fbc2f02d250",
+   "vehicle": "traverse",
+   "file": "triple-1",
+   "kind": "attack",
+   "median_gap_us": 9.775161743164062,
+   "frac_gap_below_min_frame": 0.6715995440946655,
+   "frac_gap_lt_50us": 0.6713486132498345
+  },
+  {
+   "md5": "b4f4e9a187775c2bd27781cf66232c80",
+   "vehicle": "traverse",
+   "file": "triple-2",
+   "kind": "attack",
+   "median_gap_us": 9.775161743164062,
+   "frac_gap_below_min_frame": 0.6719821024183331,
+   "frac_gap_lt_50us": 0.6717129086764033
+  },
+  {
+   "md5": "4094da1606344ae624c352ac3b1168a1",
+   "vehicle": "silverado",
+   "file": "DoS-1",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.7038956936287531,
+   "frac_gap_lt_50us": 0.7036755168172006
+  },
+  {
+   "md5": "60eb9bcaf4c3960f49dde1121f7e08e6",
+   "vehicle": "silverado",
+   "file": "DoS-2",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.7088675172739697,
+   "frac_gap_lt_50us": 0.7087321353308556
+  },
+  {
+   "md5": "c35e2fb2d3d6e9b8819d87623da51597",
+   "vehicle": "silverado",
+   "file": "double-1",
+   "kind": "attack",
+   "median_gap_us": 9.059906005859375,
+   "frac_gap_below_min_frame": 0.7096301621751734,
+   "frac_gap_lt_50us": 0.7094388708711964
+  },
+  {
+   "md5": "7184ce07bbb0ed9bb3cffb0c95fe3a74",
+   "vehicle": "silverado",
+   "file": "double-2",
+   "kind": "attack",
+   "median_gap_us": 8.106231689453125,
+   "frac_gap_below_min_frame": 0.7079688325265583,
+   "frac_gap_lt_50us": 0.7077815227630369
+  },
+  {
+   "md5": "11618ae46698673bd2fafd0b57c0c9b5",
+   "vehicle": "silverado",
+   "file": "force-neutral-1",
+   "kind": "attack",
+   "median_gap_us": 8.106231689453125,
+   "frac_gap_below_min_frame": 0.7085748718149002,
+   "frac_gap_lt_50us": 0.7083827834638232
+  },
+  {
+   "md5": "5ad35a167443e99cb25b42be99ae0d1b",
+   "vehicle": "silverado",
+   "file": "force-neutral-2",
+   "kind": "attack",
+   "median_gap_us": 9.059906005859375,
+   "frac_gap_below_min_frame": 0.7105933472363642,
+   "frac_gap_lt_50us": 0.7103842572677822
+  },
+  {
+   "md5": "667a2cac27eb899bcdf30acda546e949",
+   "vehicle": "silverado",
+   "file": "fuzzing-1",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.715293422388628,
+   "frac_gap_lt_50us": 0.7152131060413758
+  },
+  {
+   "md5": "6630bac031b63c78d3a21523aedb7af8",
+   "vehicle": "silverado",
+   "file": "fuzzing-2",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.7167675468462333,
+   "frac_gap_lt_50us": 0.7166994527250259
+  },
+  {
+   "md5": "307a393a02175e421f742c11856e01fb",
+   "vehicle": "silverado",
+   "file": "triple-1",
+   "kind": "attack",
+   "median_gap_us": 9.775161743164062,
+   "frac_gap_below_min_frame": 0.708833393598846,
+   "frac_gap_lt_50us": 0.7086191162206062
+  },
+  {
+   "md5": "3859676bace838b8d641d60e77a96b08",
+   "vehicle": "silverado",
+   "file": "triple-2",
+   "kind": "attack",
+   "median_gap_us": 8.106231689453125,
+   "frac_gap_below_min_frame": 0.7084595885574486,
+   "frac_gap_lt_50us": 0.7082679635334954
+  },
+  {
+   "md5": "d9679197408a9120f2ac7d1149b4f895",
+   "vehicle": "subaru",
+   "file": "DoS-1",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6177421780391474,
+   "frac_gap_lt_50us": 0.6173955027187893
+  },
+  {
+   "md5": "739b85551abdffa5bf1a86d90686a8c3",
+   "vehicle": "subaru",
+   "file": "DoS-2",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.615819109882556,
+   "frac_gap_lt_50us": 0.6156216635221505
+  },
+  {
+   "md5": "e1944499ca053b76d7604e586a0cabfb",
+   "vehicle": "subaru",
+   "file": "double-1",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.621072810910491,
+   "frac_gap_lt_50us": 0.6207323646827568
+  },
+  {
+   "md5": "77ad1b6e8363c55ef50f8a898828b335",
+   "vehicle": "subaru",
+   "file": "double-2",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6258783514853277,
+   "frac_gap_lt_50us": 0.6255657271049679
+  },
+  {
+   "md5": "8126df265a576bcae189c258eee611dd",
+   "vehicle": "subaru",
+   "file": "force-neutral-1",
+   "kind": "attack",
+   "median_gap_us": 11.205673217773438,
+   "frac_gap_below_min_frame": 0.6268341104611804,
+   "frac_gap_lt_50us": 0.6266002114599101
+  },
+  {
+   "md5": "19116eeca5381a2dc0013c3904cafffd",
+   "vehicle": "subaru",
+   "file": "force-neutral-2",
+   "kind": "attack",
+   "median_gap_us": 11.205673217773438,
+   "frac_gap_below_min_frame": 0.6215288683894877,
+   "frac_gap_lt_50us": 0.6213728743172624
+  },
+  {
+   "md5": "abcfdff4c1f51d70b8e0a82ff6f2c5ee",
+   "vehicle": "subaru",
+   "file": "fuzzing-1",
+   "kind": "attack",
+   "median_gap_us": 15.020370483398438,
+   "frac_gap_below_min_frame": 0.6211281986338776,
+   "frac_gap_lt_50us": 0.6207720253595371
+  },
+  {
+   "md5": "896505dc67fc1e14763df814fbd826f9",
+   "vehicle": "subaru",
+   "file": "fuzzing-2",
+   "kind": "attack",
+   "median_gap_us": 12.159347534179688,
+   "frac_gap_below_min_frame": 0.6223933328983062,
+   "frac_gap_lt_50us": 0.6220717235464656
+  },
+  {
+   "md5": "d4679523cbda31c1a103e3e76202e1a7",
+   "vehicle": "subaru",
+   "file": "triple-1",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6202308598542731,
+   "frac_gap_lt_50us": 0.6198727483228782
+  },
+  {
+   "md5": "260d117e562d8a5dd86631e51959137f",
+   "vehicle": "subaru",
+   "file": "triple-2",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6263617614068097,
+   "frac_gap_lt_50us": 0.6259941382928682
+  },
+  {
+   "md5": "49830a99718b4b75cf4be9a032a54806",
+   "vehicle": "silverado",
+   "file": "interval-1",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.7147642682531236,
+   "frac_gap_lt_50us": 0.7146837015725344
+  },
+  {
+   "md5": "57576c0e3d6bdf95ade8a1c2ff4d4553",
+   "vehicle": "silverado",
+   "file": "interval-2",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.715723759360325,
+   "frac_gap_lt_50us": 0.7156444345729154
+  },
+  {
+   "md5": "10e6fcfc18686af0cb75baa1cbedcd1e",
+   "vehicle": "silverado",
+   "file": "rpm-1",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.7094475278704081,
+   "frac_gap_lt_50us": 0.7092064658198883
+  },
+  {
+   "md5": "133690c480a87dcd94112cefd1e315ba",
+   "vehicle": "silverado",
+   "file": "rpm-2",
+   "kind": "attack",
+   "median_gap_us": 9.059906005859375,
+   "frac_gap_below_min_frame": 0.7130279641284956,
+   "frac_gap_lt_50us": 0.712709464088683
+  },
+  {
+   "md5": "9b7a23f0cb7e19ed1201b23bcdbf8355",
+   "vehicle": "silverado",
+   "file": "rpm-accessory-1",
+   "kind": "attack",
+   "median_gap_us": 9.059906005859375,
+   "frac_gap_below_min_frame": 0.7235407775697784,
+   "frac_gap_lt_50us": 0.7234083535480609
+  },
+  {
+   "md5": "895a63eb35176f052bccc0ad938fdd97",
+   "vehicle": "silverado",
+   "file": "rpm-accessory-2",
+   "kind": "attack",
+   "median_gap_us": 9.059906005859375,
+   "frac_gap_below_min_frame": 0.7104248909551196,
+   "frac_gap_lt_50us": 0.7103180169528887
+  },
+  {
+   "md5": "309f87934f095c506a2b473c70cd62ac",
+   "vehicle": "silverado",
+   "file": "speed-1",
+   "kind": "attack",
+   "median_gap_us": 9.059906005859375,
+   "frac_gap_below_min_frame": 0.709716243261963,
+   "frac_gap_lt_50us": 0.709483505508791
+  },
+  {
+   "md5": "5f4a026b26b6e8325eb7aa63fe2685c2",
+   "vehicle": "silverado",
+   "file": "speed-2",
+   "kind": "attack",
+   "median_gap_us": 9.059906005859375,
+   "frac_gap_below_min_frame": 0.7103886133087943,
+   "frac_gap_lt_50us": 0.7101980365145137
+  },
+  {
+   "md5": "16e61563805201d5afc5874e374528dc",
+   "vehicle": "silverado",
+   "file": "speed-accessory-1",
+   "kind": "attack",
+   "median_gap_us": 8.106231689453125,
+   "frac_gap_below_min_frame": 0.7202241577531255,
+   "frac_gap_lt_50us": 0.720007463899406
+  },
+  {
+   "md5": "700e130b5fd70aaa5e94b7313b0cd566",
+   "vehicle": "silverado",
+   "file": "speed-accessory-2",
+   "kind": "attack",
+   "median_gap_us": 8.106231689453125,
+   "frac_gap_below_min_frame": 0.7095231415612956,
+   "frac_gap_lt_50us": 0.709316073181973
+  },
+  {
+   "md5": "838d84f92dc5f927776bb22c78f022bf",
+   "vehicle": "silverado",
+   "file": "standstill-1",
+   "kind": "attack",
+   "median_gap_us": 8.106231689453125,
+   "frac_gap_below_min_frame": 0.7069737720662653,
+   "frac_gap_lt_50us": 0.706793932123814
+  },
+  {
+   "md5": "82214d4110541c57465b2daaead07f6b",
+   "vehicle": "silverado",
+   "file": "standstill-2",
+   "kind": "attack",
+   "median_gap_us": 8.821487426757812,
+   "frac_gap_below_min_frame": 0.7105333388166674,
+   "frac_gap_lt_50us": 0.7103478387934798
+  },
+  {
+   "md5": "a13f99ec22c2ca425b82f74e10e6adea",
+   "vehicle": "silverado",
+   "file": "systematic-1",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.7162070001327883,
+   "frac_gap_lt_50us": 0.7161128880672347
+  },
+  {
+   "md5": "46c3ab48a02b9c17d58a3bf9eeaaa795",
+   "vehicle": "silverado",
+   "file": "systematic-2",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.7187283804198964,
+   "frac_gap_lt_50us": 0.7186542561452554
+  },
+  {
+   "md5": "e9ba54afe092ddac10dab5b92c0f7f1a",
+   "vehicle": "subaru",
+   "file": "interval-1",
+   "kind": "attack",
+   "median_gap_us": 12.874603271484375,
+   "frac_gap_below_min_frame": 0.6235092472719339,
+   "frac_gap_lt_50us": 0.6232100842751307
+  },
+  {
+   "md5": "10d6aa8ddf11b49ecb56e9bf7fa7b869",
+   "vehicle": "subaru",
+   "file": "interval-2",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.619851091347176,
+   "frac_gap_lt_50us": 0.6196916412727659
+  },
+  {
+   "md5": "bb51ad4beff596ae15457f148f91eb1b",
+   "vehicle": "subaru",
+   "file": "rpm-1",
+   "kind": "attack",
+   "median_gap_us": 15.974044799804688,
+   "frac_gap_below_min_frame": 0.6279840478646757,
+   "frac_gap_lt_50us": 0.627415510123073
+  },
+  {
+   "md5": "07f527f10c08e3bdde56bc17b9726997",
+   "vehicle": "subaru",
+   "file": "rpm-2",
+   "kind": "attack",
+   "median_gap_us": 12.874603271484375,
+   "frac_gap_below_min_frame": 0.6225029372044136,
+   "frac_gap_lt_50us": 0.622139408765777
+  },
+  {
+   "md5": "6e69fb15ed0ed22388d2e7d97f517c60",
+   "vehicle": "subaru",
+   "file": "rpm-accessory-1",
+   "kind": "attack",
+   "median_gap_us": 15.2587890625,
+   "frac_gap_below_min_frame": 0.5896332160538033,
+   "frac_gap_lt_50us": 0.5892284459943332
+  },
+  {
+   "md5": "02e1ef09a51d1f2b5f87d2a1497b2ab9",
+   "vehicle": "subaru",
+   "file": "rpm-accessory-2",
+   "kind": "attack",
+   "median_gap_us": 12.159347534179688,
+   "frac_gap_below_min_frame": 0.6323091955270872,
+   "frac_gap_lt_50us": 0.6319400716534578
+  },
+  {
+   "md5": "43ae1ad5b6836e8ad805bcb8875c89ac",
+   "vehicle": "subaru",
+   "file": "speed-1",
+   "kind": "attack",
+   "median_gap_us": 11.205673217773438,
+   "frac_gap_below_min_frame": 0.6312647897884783,
+   "frac_gap_lt_50us": 0.6310927881598379
+  },
+  {
+   "md5": "95df51d65c541a7f90d7dea4f106673f",
+   "vehicle": "subaru",
+   "file": "speed-2",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6249551514200181,
+   "frac_gap_lt_50us": 0.6248107950532016
+  },
+  {
+   "md5": "0c5e6532d5c7fb2bafeac56858990240",
+   "vehicle": "subaru",
+   "file": "speed-accessory-1",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6405548520778175,
+   "frac_gap_lt_50us": 0.6402709028817006
+  },
+  {
+   "md5": "b4febd227fd6aaaf4379af644251abea",
+   "vehicle": "subaru",
+   "file": "speed-accessory-2",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6293356813213505,
+   "frac_gap_lt_50us": 0.6291231479232451
+  },
+  {
+   "md5": "e696eebc7e0245dcc06ac5c9cec2b31f",
+   "vehicle": "subaru",
+   "file": "standstill-1",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.630531700220564,
+   "frac_gap_lt_50us": 0.6303037616567111
+  },
+  {
+   "md5": "7b2c9a32bb7c89bb29ceb13cf2c38deb",
+   "vehicle": "subaru",
+   "file": "standstill-2",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6176490086688803,
+   "frac_gap_lt_50us": 0.6172849494081228
+  },
+  {
+   "md5": "70938d51cc933f72b9ff7586f1d95fc4",
+   "vehicle": "subaru",
+   "file": "systematic-1",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.628393376787381,
+   "frac_gap_lt_50us": 0.6282776823462048
+  },
+  {
+   "md5": "f4e46488ee54bdfa9d8267cb84a876bd",
+   "vehicle": "subaru",
+   "file": "systematic-2",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6177380499354351,
+   "frac_gap_lt_50us": 0.6175613126959435
+  },
+  {
+   "md5": "c6ea9128961f908148433a5736ecf48b",
+   "vehicle": "silverado",
+   "file": "accessory-3",
+   "kind": "accessory",
+   "median_gap_us": 238.89541625976562,
+   "frac_gap_below_min_frame": 0.004700515302070443,
+   "frac_gap_lt_50us": 0.0003416877528027631
+  },
+  {
+   "md5": "54ad827a8d06f1481ff544010c86a9f6",
+   "vehicle": "silverado",
+   "file": "accessory-4",
+   "kind": "accessory",
+   "median_gap_us": 236.98806762695312,
+   "frac_gap_below_min_frame": 0.004901082359687478,
+   "frac_gap_lt_50us": 0.0003337574367428858
+  },
+  {
+   "md5": "fdb53f73d2950bae632852ef2fc0c50a",
+   "vehicle": "silverado",
+   "file": "attack-free-3",
+   "kind": "attack-free",
+   "median_gap_us": 228.1665802001953,
+   "frac_gap_below_min_frame": 0.005130677137197848,
+   "frac_gap_lt_50us": 0.00032720409939993104
+  },
+  {
+   "md5": "f78cc06e3ada2d6fa5ea7b07e901a56c",
+   "vehicle": "silverado",
+   "file": "attack-free-4",
+   "kind": "attack-free",
+   "median_gap_us": 228.1665802001953,
+   "frac_gap_below_min_frame": 0.005882012344582936,
+   "frac_gap_lt_50us": 0.00046243934826160633
+  },
+  {
+   "md5": "ba6b50b1b479466076e96d613a4b6b1e",
+   "vehicle": "silverado",
+   "file": "double-3",
+   "kind": "attack",
+   "median_gap_us": 8.106231689453125,
+   "frac_gap_below_min_frame": 0.7145794209528556,
+   "frac_gap_lt_50us": 0.7143747163060602
+  },
+  {
+   "md5": "efa232e965e5146126ee9c0807ab1218",
+   "vehicle": "silverado",
+   "file": "double-4",
+   "kind": "attack",
+   "median_gap_us": 8.821487426757812,
+   "frac_gap_below_min_frame": 0.7099772139272655,
+   "frac_gap_lt_50us": 0.7098253472734772
+  },
+  {
+   "md5": "11e9735281fb5229dc2b14df2f9034f9",
+   "vehicle": "silverado",
+   "file": "fuzzing-3",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.7187948693404805,
+   "frac_gap_lt_50us": 0.718712822546459
+  },
+  {
+   "md5": "7d518d68c858c5d6f4b1e14aaff3509c",
+   "vehicle": "silverado",
+   "file": "fuzzing-4",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.714572404323487,
+   "frac_gap_lt_50us": 0.7145045040513829
+  },
+  {
+   "md5": "ca82619c42e5aef13631c93455e535a6",
+   "vehicle": "silverado",
+   "file": "triple-3",
+   "kind": "attack",
+   "median_gap_us": 8.106231689453125,
+   "frac_gap_below_min_frame": 0.7163599729248981,
+   "frac_gap_lt_50us": 0.7162183008799408
+  },
+  {
+   "md5": "bfa3e202f4737da2a2c87897fbd9e615",
+   "vehicle": "silverado",
+   "file": "triple-4",
+   "kind": "attack",
+   "median_gap_us": 8.106231689453125,
+   "frac_gap_below_min_frame": 0.7094670578358266,
+   "frac_gap_lt_50us": 0.7093353945097942
+  },
+  {
+   "md5": "ec35ec1dcfa89aba78b69a6fde82aea1",
+   "vehicle": "traverse",
+   "file": "rpm-1",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6694576641068869,
+   "frac_gap_lt_50us": 0.6691976200966381
+  },
+  {
+   "md5": "dea0c78f8d72befc578ecbd08f3175ce",
+   "vehicle": "traverse",
+   "file": "rpm-2",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6718072911131019,
+   "frac_gap_lt_50us": 0.6714697114630307
+  },
+  {
+   "md5": "bc6c04ac8ef5e24fcef2447320cd1697",
+   "vehicle": "traverse",
+   "file": "rpm-accessory-1",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6675834814656695,
+   "frac_gap_lt_50us": 0.6671338895930816
+  },
+  {
+   "md5": "ac7866df8562e9a645d9dbfb6cfc0e25",
+   "vehicle": "traverse",
+   "file": "rpm-accessory-2",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6694088374759002,
+   "frac_gap_lt_50us": 0.6691320150070346
+  },
+  {
+   "md5": "2ad7405226bac034c86a7803890782cd",
+   "vehicle": "traverse",
+   "file": "speed-accessory-1",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6675475896775217,
+   "frac_gap_lt_50us": 0.6672434539990064
+  },
+  {
+   "md5": "8ff9a76291f2921095c31e9c4fdd2dbe",
+   "vehicle": "traverse",
+   "file": "speed-accessory-2",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6684285602626231,
+   "frac_gap_lt_50us": 0.6679628471679433
+  },
+  {
+   "md5": "d385edf4e44354c0eaf5078920913781",
+   "vehicle": "traverse",
+   "file": "standstill-1",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.679454377745872,
+   "frac_gap_lt_50us": 0.6792316443684888
+  },
+  {
+   "md5": "0cf781f73260570adaa9019a855f9df1",
+   "vehicle": "traverse",
+   "file": "standstill-2",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.671565096209666,
+   "frac_gap_lt_50us": 0.6713732134987861
+  },
+  {
+   "md5": "3f15a721e1333478277434348bcde6dc",
+   "vehicle": "traverse",
+   "file": "DoS-1",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.688247168624161,
+   "frac_gap_lt_50us": 0.6873715394295302
+  },
+  {
+   "md5": "ad8c594d03e0ff0bdf4d9b89309ea9a5",
+   "vehicle": "traverse",
+   "file": "DoS-2",
+   "kind": "attack",
+   "median_gap_us": 9.059906005859375,
+   "frac_gap_below_min_frame": 0.6758091953487289,
+   "frac_gap_lt_50us": 0.6754492940497182
+  },
+  {
+   "md5": "eb25cf2f137c3c891894471321c7cc3b",
+   "vehicle": "traverse",
+   "file": "force-neutral-1",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6695207906756969,
+   "frac_gap_lt_50us": 0.6692904394392818
+  },
+  {
+   "md5": "a8ef9a8c2a9762672ad38f3cb9594789",
+   "vehicle": "traverse",
+   "file": "force-neutral-2",
+   "kind": "attack",
+   "median_gap_us": 10.013580322265625,
+   "frac_gap_below_min_frame": 0.6831937120903557,
+   "frac_gap_lt_50us": 0.6829955636771943
+  },
+  {
+   "md5": "ca84d7d0ccc58528a1ba5f13fc9cde86",
+   "vehicle": "subaru",
+   "file": "accessory-3",
+   "kind": "accessory",
+   "median_gap_us": 5635.02311706543,
+   "frac_gap_below_min_frame": 0.16011253516723975,
+   "frac_gap_lt_50us": 0.13901219130978432
+  },
+  {
+   "md5": "25fe1a495f3f0c4ec8a282d6901f7c17",
+   "vehicle": "subaru",
+   "file": "accessory-4",
+   "kind": "accessory",
+   "median_gap_us": 247.955322265625,
+   "frac_gap_below_min_frame": 0.0108749194801258,
+   "frac_gap_lt_50us": 0.006233185555681861
+  },
+  {
+   "md5": "cb59108eab79c0e66e8662dee94346db",
+   "vehicle": "subaru",
+   "file": "attack-free-3",
+   "kind": "attack-free",
+   "median_gap_us": 247.955322265625,
+   "frac_gap_below_min_frame": 0.003663843450010594,
+   "frac_gap_lt_50us": 0.0008953164302516991
+  },
+  {
+   "md5": "ad5a84a6f1b03f61b4bd106e82c22ad5",
+   "vehicle": "subaru",
+   "file": "attack-free-4",
+   "kind": "attack-free",
+   "median_gap_us": 247.955322265625,
+   "frac_gap_below_min_frame": 0.0025207583107645605,
+   "frac_gap_lt_50us": 0.00033629951489539
+  },
+  {
+   "md5": "0626d2a12ce39a05020aa5f18ad817aa",
+   "vehicle": "subaru",
+   "file": "rpm-accessory-3",
+   "kind": "attack",
+   "median_gap_us": 11.920928955078125,
+   "frac_gap_below_min_frame": 0.6035850887709082,
+   "frac_gap_lt_50us": 0.6033757683012693
+  },
+  {
+   "md5": "b5bc254fd81ebb9de035b8cfb28631d1",
+   "vehicle": "subaru",
+   "file": "rpm-accessory-4",
+   "kind": "attack",
+   "median_gap_us": 11.205673217773438,
+   "frac_gap_below_min_frame": 0.6252901554093365,
+   "frac_gap_lt_50us": 0.6249902531774642
+  },
+  {
+   "md5": "e8e5d62a116f17bb5f6a654b28f501bb",
+   "vehicle": "subaru",
+   "file": "speed-accessory-3",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.650086718283739,
+   "frac_gap_lt_50us": 0.6498223576958972
+  },
+  {
+   "md5": "25e6e76fb5973aa8e55bc210dfbcece7",
+   "vehicle": "subaru",
+   "file": "speed-accessory-4",
+   "kind": "attack",
+   "median_gap_us": 10.967254638671875,
+   "frac_gap_below_min_frame": 0.6342498873938007,
+   "frac_gap_lt_50us": 0.6339263063613443
+  }
+ ],
+ "feature_effect": [
+  {
+   "vehicle": "impala",
+   "attack_free": "attack-free-1",
+   "attack_file": "standstill-1",
+   "n_pairs": 67751,
+   "n_frames_frac_identical": 0.969210786556656,
+   "n_frames_rel_diff_median": 0.0,
+   "n_frames_rel_diff_p99": 0.01818181818181818,
+   "freq_hz_frac_identical": 0.969210786556656,
+   "freq_hz_rel_diff_median": 0.0,
+   "freq_hz_rel_diff_p99": 0.01818181818181818,
+   "mean_iat_frac_identical": 0.00044279789228203275,
+   "mean_iat_rel_diff_median": 0.00031517989333475975,
+   "mean_iat_rel_diff_p99": 0.0010126425294001587,
+   "std_iat_frac_identical": 0.0,
+   "std_iat_rel_diff_median": 0.33275324018965224,
+   "std_iat_rel_diff_p99": 6.183817231696112,
+   "min_iat_frac_identical": 0.000590397189709377,
+   "min_iat_rel_diff_median": 0.0032630576812668513,
+   "min_iat_rel_diff_p99": 0.09585381289488346,
+   "payload_entropy_bits_frac_identical": 0.9721775324349456,
+   "payload_entropy_bits_rel_diff_median": 0.0,
+   "payload_entropy_bits_rel_diff_p99": 0.0021609383327407536
+  },
+  {
+   "vehicle": "impala",
+   "attack_free": "attack-free-2",
+   "attack_file": "standstill-2",
+   "n_pairs": 43859,
+   "n_frames_frac_identical": 0.9717731822430972,
+   "n_frames_rel_diff_median": 0.0,
+   "n_frames_rel_diff_p99": 0.01818181818181818,
+   "freq_hz_frac_identical": 0.9717731822430972,
+   "freq_hz_rel_diff_median": 0.0,
+   "freq_hz_rel_diff_p99": 0.01818181818181818,
+   "mean_iat_frac_identical": 0.0006612097859048314,
+   "mean_iat_rel_diff_median": 0.0003117825931397975,
+   "mean_iat_rel_diff_p99": 0.0010119934043452182,
+   "std_iat_frac_identical": 0.0,
+   "std_iat_rel_diff_median": 0.2808766164761108,
+   "std_iat_rel_diff_p99": 3.100699306032118,
+   "min_iat_frac_identical": 0.0005928087735698488,
+   "min_iat_rel_diff_median": 0.0031481718230631553,
+   "min_iat_rel_diff_p99": 0.09405247092011444,
+   "payload_entropy_bits_frac_identical": 0.9751248318475113,
+   "payload_entropy_bits_rel_diff_median": 0.0,
+   "payload_entropy_bits_rel_diff_p99": 0.0015500394168320019
+  }
+ ],
+ "leak_per_set_summary": [
+  {
+   "set": "set_01",
+   "subset": "test_01_known_vehicle_known_attack",
+   "n_with_train_base": 0,
+   "n_files": 8
+  },
+  {
+   "set": "set_01",
+   "subset": "test_02_unknown_vehicle_known_attack",
+   "n_with_train_base": 0,
+   "n_files": 8
+  },
+  {
+   "set": "set_01",
+   "subset": "test_03_known_vehicle_unknown_attack",
+   "n_with_train_base": 0,
+   "n_files": 12
+  },
+  {
+   "set": "set_01",
+   "subset": "test_04_unknown_vehicle_unknown_attack",
+   "n_with_train_base": 0,
+   "n_files": 12
+  },
+  {
+   "set": "set_02",
+   "subset": "test_01_known_vehicle_known_attack",
+   "n_with_train_base": 1,
+   "n_files": 12
+  },
+  {
+   "set": "set_02",
+   "subset": "test_02_unknown_vehicle_known_attack",
+   "n_with_train_base": 0,
+   "n_files": 12
+  },
+  {
+   "set": "set_02",
+   "subset": "test_03_known_vehicle_unknown_attack",
+   "n_with_train_base": 1,
+   "n_files": 8
+  },
+  {
+   "set": "set_02",
+   "subset": "test_04_unknown_vehicle_unknown_attack",
+   "n_with_train_base": 0,
+   "n_files": 8
+  },
+  {
+   "set": "set_03",
+   "subset": "test_01_known_vehicle_known_attack",
+   "n_with_train_base": 0,
+   "n_files": 10
+  },
+  {
+   "set": "set_03",
+   "subset": "test_02_unknown_vehicle_known_attack",
+   "n_with_train_base": 0,
+   "n_files": 10
+  },
+  {
+   "set": "set_03",
+   "subset": "test_03_known_vehicle_unknown_attack",
+   "n_with_train_base": 1,
+   "n_files": 14
+  },
+  {
+   "set": "set_03",
+   "subset": "test_04_unknown_vehicle_unknown_attack",
+   "n_with_train_base": 0,
+   "n_files": 14
+  },
+  {
+   "set": "set_04",
+   "subset": "test_01_known_vehicle_known_attack",
+   "n_with_train_base": 0,
+   "n_files": 14
+  },
+  {
+   "set": "set_04",
+   "subset": "test_02_unknown_vehicle_known_attack",
+   "n_with_train_base": 0,
+   "n_files": 14
+  },
+  {
+   "set": "set_04",
+   "subset": "test_03_known_vehicle_unknown_attack",
+   "n_with_train_base": 1,
+   "n_files": 10
+  },
+  {
+   "set": "set_04",
+   "subset": "test_04_unknown_vehicle_unknown_attack",
+   "n_with_train_base": 0,
+   "n_files": 10
+  }
+ ],
+ "leak_per_set": [
+  {
+   "set": "set_02",
+   "subset": "test_01_known_vehicle_known_attack",
+   "file": "fuzzing-4",
+   "vehicle": "traverse",
+   "train_partner": [
+    "interval-1"
+   ]
+  },
+  {
+   "set": "set_02",
+   "subset": "test_03_known_vehicle_unknown_attack",
+   "file": "DoS-3",
+   "vehicle": "traverse",
+   "train_partner": [
+    "fuzzing-1"
+   ]
+  },
+  {
+   "set": "set_03",
+   "subset": "test_03_known_vehicle_unknown_attack",
+   "file": "interval-1",
+   "vehicle": "silverado",
+   "train_partner": [
+    "DoS-3"
+   ]
+  },
+  {
+   "set": "set_04",
+   "subset": "test_03_known_vehicle_unknown_attack",
+   "file": "double-1",
+   "vehicle": "subaru",
+   "train_partner": [
+    "systematic-4"
+   ]
+  }
+ ]
+}

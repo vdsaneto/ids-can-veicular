@@ -1,0 +1,55 @@
+
+== DoS_dataset.csv ==  n=3,665,771 span=2832.7s
+  gap mediano=245us p99=5.702ms max=22.358s
+  gaps negativos (ts fora de ordem): 0
+  gaps >  0.01s:  11071  (tempo somado 146.4s = 5.2% do span)
+  gaps >   0.1s:      5  (tempo somado 23.1s = 0.8% do span)
+  gaps >   0.5s:      1  (tempo somado 22.4s = 0.8% do span)
+  gaps >   1.0s:      1  (tempo somado 22.4s = 0.8% do span)
+  gaps >   5.0s:      1  (tempo somado 22.4s = 0.8% do span)
+  gaps >  60.0s:      0  (tempo somado 0.0s = 0.0% do span)
+  5 maiores gaps (s): [22.358  0.245  0.216  0.165  0.121]
+
+== Fuzzy_dataset.csv ==  n=3,838,860 span=5487.2s
+  gap mediano=244us p99=5.789ms max=2539.482s
+  gaps negativos (ts fora de ordem): 0
+  gaps >  0.01s:   8516  (tempo somado 2,635.0s = 48.0% do span)
+  gaps >   0.1s:      5  (tempo somado 2,541.2s = 46.3% do span)
+  gaps >   0.5s:      3  (tempo somado 2,540.8s = 46.3% do span)
+  gaps >   1.0s:      1  (tempo somado 2,539.5s = 46.3% do span)
+  gaps >   5.0s:      1  (tempo somado 2,539.5s = 46.3% do span)
+  gaps >  60.0s:      1  (tempo somado 2,539.5s = 46.3% do span)
+  5 maiores gaps (s): [2.539482e+03 7.120000e-01 5.840000e-01 2.350000e-01 2.100000e-01]
+
+== gear_dataset.csv ==  n=4,443,142 span=8019.0s
+  gap mediano=243us p99=5.207ms max=5588.126s
+  gaps negativos (ts fora de ordem): 0
+  gaps >  0.01s:   1216  (tempo somado 5,602.3s = 69.9% do span)
+  gaps >   0.1s:      5  (tempo somado 5,588.9s = 69.7% do span)
+  gaps >   0.5s:      1  (tempo somado 5,588.1s = 69.7% do span)
+  gaps >   1.0s:      1  (tempo somado 5,588.1s = 69.7% do span)
+  gaps >   5.0s:      1  (tempo somado 5,588.1s = 69.7% do span)
+  gaps >  60.0s:      1  (tempo somado 5,588.1s = 69.7% do span)
+  5 maiores gaps (s): [5.588126e+03 3.170000e-01 1.690000e-01 1.650000e-01 1.080000e-01]
+
+== RPM_dataset.csv ==  n=4,621,702 span=10179.0s
+  gap mediano=243us p99=4.788ms max=7744.935s
+  gaps negativos (ts fora de ordem): 0
+  gaps >  0.01s:    709  (tempo somado 7,754.2s = 76.2% do span)
+  gaps >   0.1s:      8  (tempo somado 7,746.5s = 76.1% do span)
+  gaps >   0.5s:      2  (tempo somado 7,745.6s = 76.1% do span)
+  gaps >   1.0s:      1  (tempo somado 7,744.9s = 76.1% do span)
+  gaps >   5.0s:      1  (tempo somado 7,744.9s = 76.1% do span)
+  gaps >  60.0s:      1  (tempo somado 7,744.9s = 76.1% do span)
+  5 maiores gaps (s): [7.744935e+03 6.760000e-01 1.970000e-01 1.710000e-01 1.590000e-01]
+
+== normal_run_data.txt ==  n=988,871 span=506.4s
+  gap mediano=240us p99=3.736ms max=0.006s
+  gaps negativos (ts fora de ordem): 0
+  gaps >  0.01s:      0  (tempo somado 0.0s = 0.0% do span)
+  gaps >   0.1s:      0  (tempo somado 0.0s = 0.0% do span)
+  gaps >   0.5s:      0  (tempo somado 0.0s = 0.0% do span)
+  gaps >   1.0s:      0  (tempo somado 0.0s = 0.0% do span)
+  gaps >   5.0s:      0  (tempo somado 0.0s = 0.0% do span)
+  gaps >  60.0s:      0  (tempo somado 0.0s = 0.0% do span)
+  5 maiores gaps (s): [0.006 0.006 0.006 0.006 0.006]

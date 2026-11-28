@@ -1,0 +1,37 @@
+% Gerado por scripts/e7_tabelas_latex.py a partir de ec_final_v2.json. Não editar.
+\providecommand{\fx}[3]{\begin{tabular}[t]{@{}c@{}}#1\\[-3pt]{\tiny[#2--#3]}\end{tabular}}
+\begin{tabular}{lrrccccccc}
+\hline
+ & & & \multicolumn{6}{c}{\textit{recall}} & \texttt{FP\_other} \\
+\textbf{Tipo} & \textbf{n} & \textbf{ID desc.} & Unilateral & Bilateral & RF & Fusão & OU 2$\times$ & OU =  & Fusão \\
+\hline
+\multicolumn{10}{l}{\textit{Silverado}} \\
+\quad \textit{DoS} & 215 & 17\,\% & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 0,010 \\ % src: targets.ctt_silverado.rf.range.units.type:DoS.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{fuzzing} & 44.709 & 95\,\% & 0,965 & 0,953 & 0,997 & 0,999 & 0,999 & 0,999 & 0,002 \\ % src: targets.ctt_silverado.rf.range.units.type:fuzzing.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{systematic} & 748 & 92\,\% & 0,936 & 0,932 & 0,999 & \fx{0,998}{0,998}{0,999} & 0,999 & 0,998 & \fx{0,001}{0,000}{0,001} \\ % src: targets.ctt_silverado.rf.range.units.type:systematic.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{interval} & 403 & 0\,\% & 1,000 & 0,946 & 1,000 & 1,000 & 1,000 & 1,000 & \fx{0,004}{0,003}{0,004} \\ % src: targets.ctt_silverado.rf.range.units.type:interval.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{double} & 36 & 0\,\% & 1,000 & 0,938 & 1,000 & 1,000 & 1,000 & 1,000 & 0,011 \\ % src: targets.ctt_silverado.rf.range.units.type:double.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{triple} & 57 & 0\,\% & 1,000 & 0,972 & 1,000 & 1,000 & 1,000 & 1,000 & 0,004 \\ % src: targets.ctt_silverado.rf.range.units.type:triple.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{force-neutral} & 30 & 0\,\% & 1,000 & 0,938 & 1,000 & 1,000 & 1,000 & 1,000 & 0,010 \\ % src: targets.ctt_silverado.rf.range.units.type:force-neutral.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{rpm} & 50 & 0\,\% & 0,750 & 0,714 & 1,000 & \fx{0,995}{0,990}{1,000} & 1,000 & \fx{0,990}{0,962}{1,000} & 0,004 \\ % src: targets.ctt_silverado.rf.range.units.type:rpm.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{speed} & 19 & 0\,\% & 1,000 & 0,955 & 1,000 & 1,000 & 1,000 & 1,000 & 0,007 \\ % src: targets.ctt_silverado.rf.range.units.type:speed.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{standstill} & 49 & 0\,\% & 1,000 & 0,972 & 1,000 & 1,000 & 1,000 & 1,000 & 0,005 \\ % src: targets.ctt_silverado.rf.range.units.type:standstill.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{rpm-accessory} & 58 & 0\,\% & 0,000 & 0,000 & \fx{0,847}{0,812}{0,933} & \fx{0,264}{0,018}{0,457} & \fx{0,847}{0,812}{0,933} & \fx{0,054}{0,000}{0,232} & 0,000 \\ % src: targets.ctt_silverado.rf.range.units.type:rpm-accessory.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{speed-accessory} & 26 & 0\,\% & 0,964 & 0,929 & 1,000 & 1,000 & 1,000 & 1,000 & 0,000 \\ % src: targets.ctt_silverado.rf.range.units.type:speed-accessory.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad média dos arquivos & 46.400 & 93\,\% & 0,912 & 0,881 & \fx{0,992}{0,990}{0,996} & \fx{0,961}{0,947}{0,971} & \fx{0,992}{0,990}{0,996} & \fx{0,947}{0,945}{0,959} & 0,006 \\ % src: targets.ctt_silverado.rf.range.units._all.operating.q0.999.recall (+ stat4_*, hyb_*)
+\multicolumn{10}{l}{\textit{Forester}} \\
+\quad \textit{DoS} & 56 & 21\,\% & 0,991 & 0,983 & 1,000 & 1,000 & 1,000 & 1,000 & 0,000 \\ % src: targets.ctt_subaru.rf.range.units.type:DoS.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{fuzzing} & 31.607 & 97\,\% & 0,977 & 0,977 & 0,994 & 0,996 & 0,996 & 0,996 & \fx{0,003}{0,002}{0,003} \\ % src: targets.ctt_subaru.rf.range.units.type:fuzzing.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{systematic} & 23.814 & 97\,\% & 0,973 & 0,973 & 0,998 & 0,998 & \fx{0,998}{0,998}{0,999} & 0,998 & 0,004 \\ % src: targets.ctt_subaru.rf.range.units.type:systematic.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{interval} & 740 & 0\,\% & 1,000 & 0,916 & 1,000 & 1,000 & 1,000 & 1,000 & 0,000 \\ % src: targets.ctt_subaru.rf.range.units.type:interval.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{double} & 121 & 0\,\% & 1,000 & 0,903 & 1,000 & 1,000 & 1,000 & 1,000 & 0,001 \\ % src: targets.ctt_subaru.rf.range.units.type:double.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{triple} & 363 & 0\,\% & 0,989 & 0,489 & 1,000 & 1,000 & 1,000 & 1,000 & 0,000 \\ % src: targets.ctt_subaru.rf.range.units.type:triple.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{force-neutral} & 48 & 0\,\% & 1,000 & 0,923 & 1,000 & 1,000 & 1,000 & 1,000 & 0,000 \\ % src: targets.ctt_subaru.rf.range.units.type:force-neutral.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{rpm} & 89 & 0\,\% & 0,926 & 0,549 & 1,000 & 1,000 & 1,000 & 1,000 & 0,001 \\ % src: targets.ctt_subaru.rf.range.units.type:rpm.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{speed} & 60 & 0\,\% & 0,995 & 0,831 & 1,000 & 1,000 & 1,000 & 1,000 & 0,000 \\ % src: targets.ctt_subaru.rf.range.units.type:speed.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{standstill} & 38 & 0\,\% & 1,000 & 0,722 & 1,000 & 1,000 & 1,000 & 1,000 & 0,000 \\ % src: targets.ctt_subaru.rf.range.units.type:standstill.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{rpm-accessory} & 48 & 0\,\% & 1,000 & 0,569 & 1,000 & 1,000 & 1,000 & 1,000 & 0,000 \\ % src: targets.ctt_subaru.rf.range.units.type:rpm-accessory.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{speed-accessory} & 27 & 0\,\% & 1,000 & 0,875 & 1,000 & 1,000 & 1,000 & 1,000 & \fx{0,001}{0,000}{0,001} \\ % src: targets.ctt_subaru.rf.range.units.type:speed-accessory.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad média dos arquivos & 57.011 & 95\,\% & 0,988 & 0,809 & 0,999 & \fx{0,999}{0,999}{1,000} & \fx{0,999}{0,999}{1,000} & \fx{0,999}{0,999}{1,000} & 0,001 \\ % src: targets.ctt_subaru.rf.range.units._all.operating.q0.999.recall (+ stat4_*, hyb_*)
+\hline
+\end{tabular}

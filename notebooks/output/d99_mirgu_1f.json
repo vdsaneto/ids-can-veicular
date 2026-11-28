@@ -1,0 +1,266 @@
+{
+  "q": 0.999,
+  "seeds": [
+    42,
+    7,
+    2026,
+    1,
+    2,
+    3
+  ],
+  "groups": {
+    "0x07F": [
+      "Break_and_fog_light_attack"
+    ],
+    "fuzzing": [
+      "Fuzzing_random_IDs",
+      "Fuzzing_valid_IDs",
+      "Fuzzing_valid_IDs_DoS"
+    ],
+    "outros": [
+      "Break_warning_attack",
+      "DoS_attack",
+      "Door_open_warning_attack",
+      "Drive_mode_changing_attack",
+      "EMS_attack",
+      "EMS_replay_attack",
+      "EMS_replay_long_attack",
+      "FCA_warning_attack",
+      "Gear_shifter_attack_1",
+      "Gear_shifter_attack_2",
+      "Max_speedometer_attack",
+      "Min_speedometer_attack_1",
+      "Min_speedometer_attack_2",
+      "Min_speedometer_attack_3",
+      "Multiple_attacks_1",
+      "Parking_break_attack",
+      "Power_steering_attack",
+      "Reverse_speedometer_fuzzing_attack",
+      "Steering_angle_attack",
+      "Steering_angle_replay",
+      "Wiper_warning_attack"
+    ]
+  },
+  "stat": {
+    "stat4_uni": {
+      "0x07F": {
+        "k": 0,
+        "n": 118,
+        "recall": 0.0
+      },
+      "fuzzing": {
+        "k": 0,
+        "n": 97,
+        "recall": 0.0
+      },
+      "outros": {
+        "k": 0,
+        "n": 4,
+        "recall": 0.0
+      },
+      "_all": {
+        "k": 0,
+        "n": 219,
+        "recall": 0.0
+      }
+    },
+    "stat4_rate_cal_left": {
+      "0x07F": {
+        "k": 118,
+        "n": 118,
+        "recall": 1.0
+      },
+      "fuzzing": {
+        "k": 13,
+        "n": 97,
+        "recall": 0.13402061855670103
+      },
+      "outros": {
+        "k": 1,
+        "n": 4,
+        "recall": 0.25
+      },
+      "_all": {
+        "k": 132,
+        "n": 219,
+        "recall": 0.6027397260273972
+      }
+    },
+    "stat4_rate_cal": {
+      "0x07F": {
+        "k": 118,
+        "n": 118,
+        "recall": 1.0
+      },
+      "fuzzing": {
+        "k": 13,
+        "n": 97,
+        "recall": 0.13402061855670103
+      },
+      "outros": {
+        "k": 1,
+        "n": 4,
+        "recall": 0.25
+      },
+      "_all": {
+        "k": 132,
+        "n": 219,
+        "recall": 0.6027397260273972
+      }
+    }
+  },
+  "rf_road": {
+    "0x07F": {
+      "n": 118,
+      "recall": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "k_per_seed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "fuzzing": {
+      "n": 97,
+      "recall": [
+        0.8969072164948454,
+        1.0,
+        1.0
+      ],
+      "k_per_seed": [
+        97,
+        97,
+        87,
+        97,
+        97,
+        97
+      ]
+    },
+    "outros": {
+      "n": 4,
+      "recall": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "k_per_seed": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "_all": {
+      "n": 219,
+      "recall": [
+        0.410958904109589,
+        0.45662100456621,
+        0.45662100456621
+      ],
+      "k_per_seed": [
+        100,
+        100,
+        90,
+        100,
+        100,
+        100
+      ]
+    }
+  },
+  "rf_ctt": {
+    "0x07F": {
+      "n": 118,
+      "recall": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "k_per_seed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "fuzzing": {
+      "n": 97,
+      "recall": [
+        0.32989690721649484,
+        0.38659793814432986,
+        0.5051546391752577
+      ],
+      "k_per_seed": [
+        49,
+        38,
+        37,
+        35,
+        32,
+        43
+      ]
+    },
+    "outros": {
+      "n": 4,
+      "recall": [
+        0.5,
+        0.75,
+        0.75
+      ],
+      "k_per_seed": [
+        3,
+        3,
+        3,
+        2,
+        3,
+        3
+      ]
+    },
+    "_all": {
+      "n": 219,
+      "recall": [
+        0.1598173515981735,
+        0.18493150684931506,
+        0.2374429223744292
+      ],
+      "k_per_seed": [
+        52,
+        41,
+        40,
+        37,
+        35,
+        46
+      ]
+    }
+  },
+  "check": {
+    "rf_road_frozen": [
+      0.410958904109589,
+      0.45662100456621,
+      0.45662100456621
+    ],
+    "rf_ctt_frozen": [
+      0.1598173515981735,
+      0.18493150684931506,
+      0.2374429223744292
+    ],
+    "rf_road_here": [
+      0.410958904109589,
+      0.45662100456621,
+      0.45662100456621
+    ],
+    "rf_ctt_here": [
+      0.1598173515981735,
+      0.18493150684931506,
+      0.2374429223744292
+    ]
+  }
+}

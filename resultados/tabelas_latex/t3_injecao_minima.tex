@@ -1,0 +1,18 @@
+% Gerado por scripts/e7_tabelas_latex.py a partir de ec_final_v2.json. Não editar.
+\providecommand{\fx}[3]{\begin{tabular}[t]{@{}c@{}}#1\\[-3pt]{\tiny[#2--#3]}\end{tabular}}
+\begin{tabular}{lccccccccc}
+\hline
+ & & \multicolumn{2}{c}{Unilateral} & \multicolumn{2}{c}{Calibrado$^{a}$} & \multicolumn{2}{c}{RF} & \multicolumn{2}{c}{Fusão} \\
+\textbf{Unidade} & $n$ (1q / 2q) & 1q & 2q & 1q & 2q & 1q & 2q & 1q & 2q \\
+\hline
+ctt Impala & 134 / 11 & 0,127 & 1,000 & 0,993 & 1,000 & \fx{1,000}{0,993}{1,000} & 1,000 & \fx{1,000}{0,993}{1,000} & 1,000 \\ % src: targets.ctt_impala.rf.range.units._all_noleak.operating.q0.999.recall_min_injection_1f (+ _2f; n_pos_min_injection_1f/_2f)
+ctt Traverse & 3.553 / 572 & 0,075 & 0,161 & 0,939 & 1,000 & \fx{0,982}{0,972}{0,985} & 1,000 & \fx{0,985}{0,981}{0,990} & 1,000 \\ % src: targets.ctt_traverse.rf.range.units._all_noleak.operating.q0.999.recall_min_injection_1f (+ _2f; n_pos_min_injection_1f/_2f)
+ctt Silverado & 1.759 / 364 & 0,107 & 1,000 & 0,137 & 0,236 & \fx{0,973}{0,972}{0,977} & \fx{0,964}{0,964}{0,967} & \fx{0,947}{0,939}{0,956} & 1,000 \\ % src: targets.ctt_silverado.rf.range.units._all.operating.q0.999.recall_min_injection_1f (+ _2f; n_pos_min_injection_1f/_2f)
+ctt Forester & 1.146 / 109 & 0,005 & 0,055 & 0,057 & 1,000 & \fx{0,995}{0,995}{0,997} & 0,991 & 0,995 & 0,991 \\ % src: targets.ctt_subaru.rf.range.units._all.operating.q0.999.recall_min_injection_1f (+ _2f; n_pos_min_injection_1f/_2f)
+HCRL & 63 / 8 & 0,683 & 1,000 & 0,952 & 1,000 & \fx{1,000}{0,984}{1,000} & 1,000 & \fx{1,000}{0,984}{1,000} & 1,000 \\ % src: targets.hcrl.rf.range.units._all.operating.q0.999.recall_min_injection_1f (+ _2f; n_pos_min_injection_1f/_2f)
+ROAD fabricação & 13 / 2 & 0,000 & 0,000 & 0,000 & 0,500 & 0,923 & 0,500 & 0,923 & 0,500 \\ % src: targets.road.rf.range.units._fabricacao.operating.q0.999.recall_min_injection_1f (+ _2f; n_pos_min_injection_1f/_2f)
+CAN-MIRGU, RF do ROAD & 219 / 30 & 0,000 & 0,000 & 0,603 & 0,033 & \fx{0,457}{0,411}{0,457} & \fx{0,883}{0,867}{0,967} & \fx{0,457}{0,411}{0,457} & 0,867 \\ % src: targets.mirgu.rf.range.units.real.operating.q0.999.recall_min_injection_1f (+ _2f; n_pos_min_injection_1f/_2f)
+CAN-MIRGU, RF do ctt & 219 / 30 & --- & --- & --- & --- & \fx{0,185}{0,160}{0,237} & 0,967 & \fx{0,171}{0,151}{0,224} & 0,967 \\ % src: targets.mirgu_from_ctt.rf.range.units.real.operating.q0.999.recall_min_injection_1f (+ _2f; n_pos_min_injection_1f/_2f)
+ROAD $\to$ HCRL & 63 / 8 & --- & --- & --- & --- & \fx{0,754}{0,603}{0,778} & \fx{0,750}{0,625}{0,750} & \fx{0,968}{0,968}{0,984} & 1,000 \\ % src: targets.hcrl_from_road.rf.range.units._all.operating.q0.999.recall_min_injection_1f (+ _2f; n_pos_min_injection_1f/_2f)
+\hline
+\end{tabular}

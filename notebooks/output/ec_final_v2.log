@@ -1,0 +1,474 @@
+ROAD/HCRL/MIRGU prontos 4s
+  rf_road semente 42 40s
+  rf_hcrl semente 42 52s
+  rf_road semente 7 87s
+  rf_hcrl semente 7 100s
+  rf_road semente 2026 136s
+  rf_hcrl semente 2026 147s
+  rf_road semente 1 184s
+  rf_hcrl semente 1 197s
+  rf_road semente 2 235s
+  rf_hcrl semente 2 247s
+  rf_road semente 3 284s
+  rf_hcrl semente 3 296s
+  road            stat4_uni           correlated_signal                  rec=1.000 fpo=0.001 mininj=  -  
+  road            stat4_uni           _fabricacao                        rec=0.966 fpo=0.002 mininj=0.000
+  road            stat4_uni           correlated_signal_masquerade       rec=0.000 fpo=0.001 mininj=0.000
+  road            stat4_uni           _masquerade                        rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_uni           fuzzing                            rec=0.977 fpo=0.010 mininj=0.000
+  road            stat4_uni           max_engine_coolant_temp            rec=0.667 fpo=0.000 mininj=0.000
+  road            stat4_uni           max_engine_coolant_temp_masquerade rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_uni           max_speedometer                    rec=1.000 fpo=0.000 mininj=  -  
+  road            stat4_uni           max_speedometer_masquerade         rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_uni           reverse_light_off                  rec=1.000 fpo=0.000 mininj=  -  
+  road            stat4_uni           reverse_light_off_masquerade       rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_uni           reverse_light_on                   rec=1.000 fpo=0.000 mininj=  -  
+  road            stat4_uni           reverse_light_on_masquerade        rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_bi            correlated_signal                  rec=0.936 fpo=0.000 mininj=  -  
+  road            stat4_bi            _fabricacao                        rec=0.875 fpo=0.000 mininj=0.000
+  road            stat4_bi            correlated_signal_masquerade       rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_bi            _masquerade                        rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_bi            fuzzing                            rec=0.977 fpo=0.000 mininj=0.000
+  road            stat4_bi            max_engine_coolant_temp            rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_bi            max_engine_coolant_temp_masquerade rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_bi            max_speedometer                    rec=0.968 fpo=0.000 mininj=  -  
+  road            stat4_bi            max_speedometer_masquerade         rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_bi            reverse_light_off                  rec=0.980 fpo=0.000 mininj=  -  
+  road            stat4_bi            reverse_light_off_masquerade       rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_bi            reverse_light_on                   rec=0.953 fpo=0.000 mininj=  -  
+  road            stat4_bi            reverse_light_on_masquerade        rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_rate_cal      correlated_signal                  rec=1.000 fpo=0.000 mininj=  -  
+  road            stat4_rate_cal      _fabricacao                        rec=0.905 fpo=0.000 mininj=0.067
+  road            stat4_rate_cal      correlated_signal_masquerade       rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_rate_cal      _masquerade                        rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_rate_cal      fuzzing                            rec=0.979 fpo=0.000 mininj=0.077
+  road            stat4_rate_cal      max_engine_coolant_temp            rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_rate_cal      max_engine_coolant_temp_masquerade rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_rate_cal      max_speedometer                    rec=1.000 fpo=0.000 mininj=  -  
+  road            stat4_rate_cal      max_speedometer_masquerade         rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_rate_cal      reverse_light_off                  rec=1.000 fpo=0.000 mininj=  -  
+  road            stat4_rate_cal      reverse_light_off_masquerade       rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_rate_cal      reverse_light_on                   rec=1.000 fpo=0.000 mininj=  -  
+  road            stat4_rate_cal      reverse_light_on_masquerade        rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_rate_cal_left correlated_signal                  rec=1.000 fpo=0.001 mininj=  -  
+  road            stat4_rate_cal_left _fabricacao                        rec=0.966 fpo=0.001 mininj=0.067
+  road            stat4_rate_cal_left correlated_signal_masquerade       rec=0.000 fpo=0.001 mininj=0.000
+  road            stat4_rate_cal_left _masquerade                        rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_rate_cal_left fuzzing                            rec=0.979 fpo=0.005 mininj=0.077
+  road            stat4_rate_cal_left max_engine_coolant_temp            rec=0.667 fpo=0.000 mininj=0.000
+  road            stat4_rate_cal_left max_engine_coolant_temp_masquerade rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_rate_cal_left max_speedometer                    rec=1.000 fpo=0.000 mininj=  -  
+  road            stat4_rate_cal_left max_speedometer_masquerade         rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_rate_cal_left reverse_light_off                  rec=1.000 fpo=0.000 mininj=  -  
+  road            stat4_rate_cal_left reverse_light_off_masquerade       rec=0.000 fpo=0.000 mininj=0.000
+  road            stat4_rate_cal_left reverse_light_on                   rec=1.000 fpo=0.000 mininj=  -  
+  road            stat4_rate_cal_left reverse_light_on_masquerade        rec=0.000 fpo=0.000 mininj=0.000
+  road            rf                  correlated_signal                  rec=1.000–1.000 fpo=0.000–0.001 mininj=  -  
+  road            rf                  _fabricacao                        rec=0.909–0.909 fpo=0.001–0.003 mininj=0.867–0.867
+  road            rf                  correlated_signal_masquerade       rec=0.958–1.000 fpo=0.000–0.001 mininj=1.000–1.000
+  road            rf                  _masquerade                        rec=0.350–0.366 fpo=0.002–0.002 mininj=0.600–0.800
+  road            rf                  fuzzing                            rec=1.000–1.000 fpo=0.000–0.007 mininj=1.000–1.000
+  road            rf                  max_engine_coolant_temp            rec=0.000–0.000 fpo=0.005–0.005 mininj=0.000–0.000
+  road            rf                  max_engine_coolant_temp_masquerade rec=0.000–0.000 fpo=0.005–0.005 mininj=0.000–0.000
+  road            rf                  max_speedometer                    rec=1.000–1.000 fpo=0.001–0.002 mininj=  -  
+  road            rf                  max_speedometer_masquerade         rec=0.072–0.112 fpo=0.001–0.002 mininj=1.000–1.000
+  road            rf                  reverse_light_off                  rec=1.000–1.000 fpo=0.002–0.003 mininj=  -  
+  road            rf                  reverse_light_off_masquerade       rec=0.430–0.489 fpo=0.002–0.003 mininj=0.500–1.000
+  road            rf                  reverse_light_on                   rec=1.000–1.000 fpo=0.001–0.002 mininj=  -  
+  road            rf                  reverse_light_on_masquerade        rec=0.055–0.076 fpo=0.001–0.002 mininj=0.500–1.000
+  road            hyb_maxcal_uni4     correlated_signal                  rec=1.000–1.000 fpo=0.001–0.002 mininj=  -  
+  road            hyb_maxcal_uni4     _fabricacao                        rec=0.970–0.970 fpo=0.002–0.002 mininj=0.867–0.867
+  road            hyb_maxcal_uni4     correlated_signal_masquerade       rec=0.833–1.000 fpo=0.001–0.002 mininj=1.000–1.000
+  road            hyb_maxcal_uni4     _masquerade                        rec=0.288–0.337 fpo=0.002–0.002 mininj=0.600–0.700
+  road            hyb_maxcal_uni4     fuzzing                            rec=1.000–1.000 fpo=0.003–0.005 mininj=1.000–1.000
+  road            hyb_maxcal_uni4     max_engine_coolant_temp            rec=0.667–0.667 fpo=0.003–0.005 mininj=0.000–0.000
+  road            hyb_maxcal_uni4     max_engine_coolant_temp_masquerade rec=0.000–0.000 fpo=0.003–0.005 mininj=0.000–0.000
+  road            hyb_maxcal_uni4     max_speedometer                    rec=1.000–1.000 fpo=0.001–0.001 mininj=  -  
+  road            hyb_maxcal_uni4     max_speedometer_masquerade         rec=0.056–0.088 fpo=0.001–0.001 mininj=1.000–1.000
+  road            hyb_maxcal_uni4     reverse_light_off                  rec=1.000–1.000 fpo=0.002–0.002 mininj=  -  
+  road            hyb_maxcal_uni4     reverse_light_off_masquerade       rec=0.307–0.367 fpo=0.002–0.002 mininj=0.500–1.000
+  road            hyb_maxcal_uni4     reverse_light_on                   rec=1.000–1.000 fpo=0.000–0.001 mininj=  -  
+  road            hyb_maxcal_uni4     reverse_light_on_masquerade        rec=0.055–0.076 fpo=0.000–0.001 mininj=0.500–1.000
+  road            hyb_maxcal_ratecal  correlated_signal                  rec=1.000–1.000 fpo=0.000–0.001 mininj=  -  
+  road            hyb_maxcal_ratecal  _fabricacao                        rec=0.909–0.970 fpo=0.001–0.003 mininj=0.867–0.867
+  road            hyb_maxcal_ratecal  correlated_signal_masquerade       rec=0.958–1.000 fpo=0.000–0.001 mininj=1.000–1.000
+  road            hyb_maxcal_ratecal  _masquerade                        rec=0.350–0.368 fpo=0.002–0.002 mininj=0.600–0.800
+  road            hyb_maxcal_ratecal  fuzzing                            rec=1.000–1.000 fpo=0.000–0.007 mininj=1.000–1.000
+  road            hyb_maxcal_ratecal  max_engine_coolant_temp            rec=0.000–0.667 fpo=0.005–0.005 mininj=0.000–0.000
+  road            hyb_maxcal_ratecal  max_engine_coolant_temp_masquerade rec=0.000–0.000 fpo=0.005–0.005 mininj=0.000–0.000
+  road            hyb_maxcal_ratecal  max_speedometer                    rec=1.000–1.000 fpo=0.001–0.002 mininj=  -  
+  road            hyb_maxcal_ratecal  max_speedometer_masquerade         rec=0.072–0.112 fpo=0.001–0.002 mininj=1.000–1.000
+  road            hyb_maxcal_ratecal  reverse_light_off                  rec=1.000–1.000 fpo=0.002–0.003 mininj=  -  
+  road            hyb_maxcal_ratecal  reverse_light_off_masquerade       rec=0.430–0.491 fpo=0.002–0.003 mininj=0.500–1.000
+  road            hyb_maxcal_ratecal  reverse_light_on                   rec=1.000–1.000 fpo=0.001–0.002 mininj=  -  
+  road            hyb_maxcal_ratecal  reverse_light_on_masquerade        rec=0.055–0.076 fpo=0.001–0.002 mininj=0.500–1.000
+  road            hyb_or_uni4         correlated_signal                  rec=1.000–1.000 fpo=0.001–0.002 mininj=  -  
+  road            hyb_or_uni4         _fabricacao                        rec=0.970–0.970 fpo=0.003–0.005 mininj=0.867–0.867
+  road            hyb_or_uni4         correlated_signal_masquerade       rec=0.958–1.000 fpo=0.001–0.002 mininj=1.000–1.000
+  road            hyb_or_uni4         _masquerade                        rec=0.350–0.366 fpo=0.002–0.002 mininj=0.600–0.800
+  road            hyb_or_uni4         fuzzing                            rec=1.000–1.000 fpo=0.010–0.017 mininj=1.000–1.000
+  road            hyb_or_uni4         max_engine_coolant_temp            rec=0.667–0.667 fpo=0.005–0.005 mininj=0.000–0.000
+  road            hyb_or_uni4         max_engine_coolant_temp_masquerade rec=0.000–0.000 fpo=0.005–0.005 mininj=0.000–0.000
+  road            hyb_or_uni4         max_speedometer                    rec=1.000–1.000 fpo=0.001–0.002 mininj=  -  
+  road            hyb_or_uni4         max_speedometer_masquerade         rec=0.072–0.112 fpo=0.001–0.002 mininj=1.000–1.000
+  road            hyb_or_uni4         reverse_light_off                  rec=1.000–1.000 fpo=0.002–0.003 mininj=  -  
+  road            hyb_or_uni4         reverse_light_off_masquerade       rec=0.430–0.489 fpo=0.002–0.003 mininj=0.500–1.000
+  road            hyb_or_uni4         reverse_light_on                   rec=1.000–1.000 fpo=0.001–0.002 mininj=  -  
+  road            hyb_or_uni4         reverse_light_on_masquerade        rec=0.055–0.076 fpo=0.001–0.002 mininj=0.500–1.000
+  road            hyb_or_uni4_eq      correlated_signal                  rec=1.000–1.000 fpo=0.001–0.002 mininj=  -  
+  road            hyb_or_uni4_eq      _fabricacao                        rec=0.970–0.970 fpo=0.002–0.002 mininj=0.867–0.867
+  road            hyb_or_uni4_eq      correlated_signal_masquerade       rec=0.833–1.000 fpo=0.001–0.002 mininj=1.000–1.000
+  road            hyb_or_uni4_eq      _masquerade                        rec=0.282–0.326 fpo=0.001–0.002 mininj=0.600–0.700
+  road            hyb_or_uni4_eq      fuzzing                            rec=1.000–1.000 fpo=0.003–0.003 mininj=1.000–1.000
+  road            hyb_or_uni4_eq      max_engine_coolant_temp            rec=0.667–0.667 fpo=0.003–0.005 mininj=0.000–0.000
+  road            hyb_or_uni4_eq      max_engine_coolant_temp_masquerade rec=0.000–0.000 fpo=0.003–0.005 mininj=0.000–0.000
+  road            hyb_or_uni4_eq      max_speedometer                    rec=1.000–1.000 fpo=0.001–0.001 mininj=  -  
+  road            hyb_or_uni4_eq      max_speedometer_masquerade         rec=0.048–0.088 fpo=0.001–0.001 mininj=1.000–1.000
+  road            hyb_or_uni4_eq      reverse_light_off                  rec=1.000–1.000 fpo=0.002–0.002 mininj=  -  
+  road            hyb_or_uni4_eq      reverse_light_off_masquerade       rec=0.266–0.327 fpo=0.002–0.002 mininj=0.500–0.500
+  road            hyb_or_uni4_eq      reverse_light_on                   rec=1.000–1.000 fpo=0.000–0.001 mininj=  -  
+  road            hyb_or_uni4_eq      reverse_light_on_masquerade        rec=0.055–0.076 fpo=0.000–0.001 mininj=0.500–1.000
+avaliado road 302s
+  hcrl            stat4_uni           DoS_dataset                        rec=1.000 fpo=0.000 mininj=  -  
+  hcrl            stat4_uni           Fuzzy_dataset                      rec=0.989 fpo=0.009 mininj=0.725
+  hcrl            stat4_uni           gear_dataset                       rec=0.994 fpo=0.000 mininj=0.000
+  hcrl            stat4_uni           RPM_dataset                        rec=1.000 fpo=0.000 mininj=1.000
+  hcrl            stat4_uni           _all                               rec=0.996 fpo=0.002 mininj=0.718
+  hcrl            stat4_bi            DoS_dataset                        rec=1.000 fpo=0.893 mininj=  -  
+  hcrl            stat4_bi            Fuzzy_dataset                      rec=0.999 fpo=0.896 mininj=0.725
+  hcrl            stat4_bi            gear_dataset                       rec=0.998 fpo=0.776 mininj=0.000
+  hcrl            stat4_bi            RPM_dataset                        rec=1.000 fpo=0.707 mininj=1.000
+  hcrl            stat4_bi            _all                               rec=0.999 fpo=0.818 mininj=0.718
+  hcrl            stat4_rate_cal      DoS_dataset                        rec=1.000 fpo=0.047 mininj=  -  
+  hcrl            stat4_rate_cal      Fuzzy_dataset                      rec=0.991 fpo=0.080 mininj=0.942
+  hcrl            stat4_rate_cal      gear_dataset                       rec=0.996 fpo=0.040 mininj=1.000
+  hcrl            stat4_rate_cal      RPM_dataset                        rec=1.000 fpo=0.039 mininj=1.000
+  hcrl            stat4_rate_cal      _all                               rec=0.997 fpo=0.052 mininj=0.944
+  hcrl            stat4_rate_cal_left DoS_dataset                        rec=1.000 fpo=0.047 mininj=  -  
+  hcrl            stat4_rate_cal_left Fuzzy_dataset                      rec=0.991 fpo=0.080 mininj=0.957
+  hcrl            stat4_rate_cal_left gear_dataset                       rec=0.996 fpo=0.040 mininj=1.000
+  hcrl            stat4_rate_cal_left RPM_dataset                        rec=1.000 fpo=0.039 mininj=1.000
+  hcrl            stat4_rate_cal_left _all                               rec=0.997 fpo=0.052 mininj=0.958
+  hcrl            rf                  DoS_dataset                        rec=1.000–1.000 fpo=0.001–0.002 mininj=  -  
+  hcrl            rf                  Fuzzy_dataset                      rec=1.000–1.000 fpo=0.015–0.017 mininj=0.986–1.000
+  hcrl            rf                  gear_dataset                       rec=1.000–1.000 fpo=0.000–0.001 mininj=1.000–1.000
+  hcrl            rf                  RPM_dataset                        rec=1.000–1.000 fpo=0.000–0.000 mininj=1.000–1.000
+  hcrl            rf                  _all                               rec=1.000–1.000 fpo=0.004–0.005 mininj=0.986–1.000
+  hcrl            hyb_maxcal_uni4     DoS_dataset                        rec=1.000–1.000 fpo=0.001–0.002 mininj=  -  
+  hcrl            hyb_maxcal_uni4     Fuzzy_dataset                      rec=1.000–1.000 fpo=0.017–0.019 mininj=0.986–1.000
+  hcrl            hyb_maxcal_uni4     gear_dataset                       rec=1.000–1.000 fpo=0.000–0.001 mininj=1.000–1.000
+  hcrl            hyb_maxcal_uni4     RPM_dataset                        rec=1.000–1.000 fpo=0.000–0.000 mininj=1.000–1.000
+  hcrl            hyb_maxcal_uni4     _all                               rec=1.000–1.000 fpo=0.005–0.005 mininj=0.986–1.000
+  hcrl            hyb_maxcal_ratecal  DoS_dataset                        rec=1.000–1.000 fpo=0.047–0.048 mininj=  -  
+  hcrl            hyb_maxcal_ratecal  Fuzzy_dataset                      rec=1.000–1.000 fpo=0.087–0.088 mininj=1.000–1.000
+  hcrl            hyb_maxcal_ratecal  gear_dataset                       rec=1.000–1.000 fpo=0.040–0.041 mininj=1.000–1.000
+  hcrl            hyb_maxcal_ratecal  RPM_dataset                        rec=1.000–1.000 fpo=0.040–0.040 mininj=1.000–1.000
+  hcrl            hyb_maxcal_ratecal  _all                               rec=1.000–1.000 fpo=0.054–0.054 mininj=1.000–1.000
+  hcrl            hyb_or_uni4         DoS_dataset                        rec=1.000–1.000 fpo=0.001–0.002 mininj=  -  
+  hcrl            hyb_or_uni4         Fuzzy_dataset                      rec=1.000–1.000 fpo=0.017–0.019 mininj=0.986–1.000
+  hcrl            hyb_or_uni4         gear_dataset                       rec=1.000–1.000 fpo=0.000–0.001 mininj=1.000–1.000
+  hcrl            hyb_or_uni4         RPM_dataset                        rec=1.000–1.000 fpo=0.000–0.000 mininj=1.000–1.000
+  hcrl            hyb_or_uni4         _all                               rec=1.000–1.000 fpo=0.005–0.005 mininj=0.986–1.000
+  hcrl            hyb_or_uni4_eq      DoS_dataset                        rec=1.000–1.000 fpo=0.001–0.001 mininj=  -  
+  hcrl            hyb_or_uni4_eq      Fuzzy_dataset                      rec=1.000–1.000 fpo=0.016–0.018 mininj=0.986–1.000
+  hcrl            hyb_or_uni4_eq      gear_dataset                       rec=1.000–1.000 fpo=0.000–0.001 mininj=1.000–1.000
+  hcrl            hyb_or_uni4_eq      RPM_dataset                        rec=1.000–1.000 fpo=0.000–0.000 mininj=1.000–1.000
+  hcrl            hyb_or_uni4_eq      _all                               rec=1.000–1.000 fpo=0.004–0.005 mininj=0.986–1.000
+avaliado hcrl 308s
+  road_from_hcrl  rf                  correlated_signal                  rec=0.023–0.890 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  rf                  _fabricacao                        rec=0.731–0.889 fpo=0.001–0.001 mininj=0.867–0.867
+  road_from_hcrl  rf                  correlated_signal_masquerade       rec=0.000–0.000 fpo=0.000–0.000 mininj=0.000–0.000
+  road_from_hcrl  rf                  _masquerade                        rec=0.013–0.013 fpo=0.000–0.000 mininj=0.400–0.400
+  road_from_hcrl  rf                  fuzzing                            rec=1.000–1.000 fpo=0.003–0.005 mininj=1.000–1.000
+  road_from_hcrl  rf                  max_engine_coolant_temp            rec=0.000–0.000 fpo=0.000–0.000 mininj=0.000–0.000
+  road_from_hcrl  rf                  max_engine_coolant_temp_masquerade rec=0.000–0.000 fpo=0.000–0.000 mininj=0.000–0.000
+  road_from_hcrl  rf                  max_speedometer                    rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  rf                  max_speedometer_masquerade         rec=0.024–0.024 fpo=0.000–0.000 mininj=1.000–1.000
+  road_from_hcrl  rf                  reverse_light_off                  rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  rf                  reverse_light_off_masquerade       rec=0.021–0.021 fpo=0.000–0.000 mininj=0.500–0.500
+  road_from_hcrl  rf                  reverse_light_on                   rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  rf                  reverse_light_on_masquerade        rec=0.013–0.013 fpo=0.000–0.000 mininj=0.500–0.500
+  road_from_hcrl  hyb_maxcal_uni4     correlated_signal                  rec=1.000–1.000 fpo=0.001–0.001 mininj=  -  
+  road_from_hcrl  hyb_maxcal_uni4     _fabricacao                        rec=0.970–0.970 fpo=0.002–0.002 mininj=0.867–0.867
+  road_from_hcrl  hyb_maxcal_uni4     correlated_signal_masquerade       rec=0.000–0.000 fpo=0.001–0.001 mininj=0.000–0.000
+  road_from_hcrl  hyb_maxcal_uni4     _masquerade                        rec=0.005–0.013 fpo=0.000–0.000 mininj=0.200–0.400
+  road_from_hcrl  hyb_maxcal_uni4     fuzzing                            rec=1.000–1.000 fpo=0.008–0.010 mininj=1.000–1.000
+  road_from_hcrl  hyb_maxcal_uni4     max_engine_coolant_temp            rec=0.667–0.667 fpo=0.000–0.000 mininj=0.000–0.000
+  road_from_hcrl  hyb_maxcal_uni4     max_engine_coolant_temp_masquerade rec=0.000–0.000 fpo=0.000–0.000 mininj=0.000–0.000
+  road_from_hcrl  hyb_maxcal_uni4     max_speedometer                    rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  hyb_maxcal_uni4     max_speedometer_masquerade         rec=0.024–0.024 fpo=0.000–0.000 mininj=1.000–1.000
+  road_from_hcrl  hyb_maxcal_uni4     reverse_light_off                  rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  hyb_maxcal_uni4     reverse_light_off_masquerade       rec=0.000–0.021 fpo=0.000–0.000 mininj=0.000–0.500
+  road_from_hcrl  hyb_maxcal_uni4     reverse_light_on                   rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  hyb_maxcal_uni4     reverse_light_on_masquerade        rec=0.000–0.013 fpo=0.000–0.000 mininj=0.000–0.500
+  road_from_hcrl  hyb_maxcal_ratecal  correlated_signal                  rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  hyb_maxcal_ratecal  _fabricacao                        rec=0.909–0.909 fpo=0.001–0.001 mininj=0.867–0.867
+  road_from_hcrl  hyb_maxcal_ratecal  correlated_signal_masquerade       rec=0.000–0.000 fpo=0.000–0.000 mininj=0.000–0.000
+  road_from_hcrl  hyb_maxcal_ratecal  _masquerade                        rec=0.013–0.013 fpo=0.000–0.000 mininj=0.400–0.400
+  road_from_hcrl  hyb_maxcal_ratecal  fuzzing                            rec=1.000–1.000 fpo=0.003–0.005 mininj=1.000–1.000
+  road_from_hcrl  hyb_maxcal_ratecal  max_engine_coolant_temp            rec=0.000–0.000 fpo=0.000–0.000 mininj=0.000–0.000
+  road_from_hcrl  hyb_maxcal_ratecal  max_engine_coolant_temp_masquerade rec=0.000–0.000 fpo=0.000–0.000 mininj=0.000–0.000
+  road_from_hcrl  hyb_maxcal_ratecal  max_speedometer                    rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  hyb_maxcal_ratecal  max_speedometer_masquerade         rec=0.024–0.024 fpo=0.000–0.000 mininj=1.000–1.000
+  road_from_hcrl  hyb_maxcal_ratecal  reverse_light_off                  rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  hyb_maxcal_ratecal  reverse_light_off_masquerade       rec=0.021–0.021 fpo=0.000–0.000 mininj=0.500–0.500
+  road_from_hcrl  hyb_maxcal_ratecal  reverse_light_on                   rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  hyb_maxcal_ratecal  reverse_light_on_masquerade        rec=0.013–0.013 fpo=0.000–0.000 mininj=0.500–0.500
+  road_from_hcrl  hyb_or_uni4         correlated_signal                  rec=1.000–1.000 fpo=0.001–0.001 mininj=  -  
+  road_from_hcrl  hyb_or_uni4         _fabricacao                        rec=0.970–0.970 fpo=0.002–0.002 mininj=0.867–0.867
+  road_from_hcrl  hyb_or_uni4         correlated_signal_masquerade       rec=0.000–0.000 fpo=0.001–0.001 mininj=0.000–0.000
+  road_from_hcrl  hyb_or_uni4         _masquerade                        rec=0.013–0.013 fpo=0.000–0.000 mininj=0.400–0.400
+  road_from_hcrl  hyb_or_uni4         fuzzing                            rec=1.000–1.000 fpo=0.010–0.010 mininj=1.000–1.000
+  road_from_hcrl  hyb_or_uni4         max_engine_coolant_temp            rec=0.667–0.667 fpo=0.000–0.000 mininj=0.000–0.000
+  road_from_hcrl  hyb_or_uni4         max_engine_coolant_temp_masquerade rec=0.000–0.000 fpo=0.000–0.000 mininj=0.000–0.000
+  road_from_hcrl  hyb_or_uni4         max_speedometer                    rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  hyb_or_uni4         max_speedometer_masquerade         rec=0.024–0.024 fpo=0.000–0.000 mininj=1.000–1.000
+  road_from_hcrl  hyb_or_uni4         reverse_light_off                  rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  hyb_or_uni4         reverse_light_off_masquerade       rec=0.021–0.021 fpo=0.000–0.000 mininj=0.500–0.500
+  road_from_hcrl  hyb_or_uni4         reverse_light_on                   rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  hyb_or_uni4         reverse_light_on_masquerade        rec=0.013–0.013 fpo=0.000–0.000 mininj=0.500–0.500
+  road_from_hcrl  hyb_or_uni4_eq      correlated_signal                  rec=1.000–1.000 fpo=0.001–0.001 mininj=  -  
+  road_from_hcrl  hyb_or_uni4_eq      _fabricacao                        rec=0.970–0.970 fpo=0.001–0.001 mininj=0.867–0.867
+  road_from_hcrl  hyb_or_uni4_eq      correlated_signal_masquerade       rec=0.000–0.000 fpo=0.001–0.001 mininj=0.000–0.000
+  road_from_hcrl  hyb_or_uni4_eq      _masquerade                        rec=0.002–0.010 fpo=0.000–0.000 mininj=0.100–0.300
+  road_from_hcrl  hyb_or_uni4_eq      fuzzing                            rec=1.000–1.000 fpo=0.003–0.005 mininj=1.000–1.000
+  road_from_hcrl  hyb_or_uni4_eq      max_engine_coolant_temp            rec=0.667–0.667 fpo=0.000–0.000 mininj=0.000–0.000
+  road_from_hcrl  hyb_or_uni4_eq      max_engine_coolant_temp_masquerade rec=0.000–0.000 fpo=0.000–0.000 mininj=0.000–0.000
+  road_from_hcrl  hyb_or_uni4_eq      max_speedometer                    rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  hyb_or_uni4_eq      max_speedometer_masquerade         rec=0.008–0.024 fpo=0.000–0.000 mininj=0.500–1.000
+  road_from_hcrl  hyb_or_uni4_eq      reverse_light_off                  rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  hyb_or_uni4_eq      reverse_light_off_masquerade       rec=0.000–0.021 fpo=0.000–0.000 mininj=0.000–0.500
+  road_from_hcrl  hyb_or_uni4_eq      reverse_light_on                   rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  road_from_hcrl  hyb_or_uni4_eq      reverse_light_on_masquerade        rec=0.000–0.000 fpo=0.000–0.000 mininj=0.000–0.000
+avaliado road_from_hcrl 313s
+  hcrl_from_road  rf                  DoS_dataset                        rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  hcrl_from_road  rf                  Fuzzy_dataset                      rec=0.988–0.988 fpo=0.009–0.010 mininj=0.594–0.768
+  hcrl_from_road  rf                  gear_dataset                       rec=0.996–0.996 fpo=0.000–0.000 mininj=1.000–1.000
+  hcrl_from_road  rf                  RPM_dataset                        rec=1.000–1.000 fpo=0.000–0.000 mininj=1.000–1.000
+  hcrl_from_road  rf                  _all                               rec=0.996–0.996 fpo=0.002–0.003 mininj=0.606–0.775
+  hcrl_from_road  hyb_maxcal_uni4     DoS_dataset                        rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  hcrl_from_road  hyb_maxcal_uni4     Fuzzy_dataset                      rec=0.989–0.990 fpo=0.011–0.012 mininj=0.971–0.986
+  hcrl_from_road  hyb_maxcal_uni4     gear_dataset                       rec=0.996–0.996 fpo=0.000–0.000 mininj=1.000–1.000
+  hcrl_from_road  hyb_maxcal_uni4     RPM_dataset                        rec=1.000–1.000 fpo=0.000–0.000 mininj=1.000–1.000
+  hcrl_from_road  hyb_maxcal_uni4     _all                               rec=0.996–0.996 fpo=0.003–0.003 mininj=0.972–0.986
+  hcrl_from_road  hyb_maxcal_ratecal  DoS_dataset                        rec=1.000–1.000 fpo=0.047–0.047 mininj=  -  
+  hcrl_from_road  hyb_maxcal_ratecal  Fuzzy_dataset                      rec=0.991–0.991 fpo=0.081–0.082 mininj=0.986–1.000
+  hcrl_from_road  hyb_maxcal_ratecal  gear_dataset                       rec=0.996–0.996 fpo=0.040–0.040 mininj=1.000–1.000
+  hcrl_from_road  hyb_maxcal_ratecal  RPM_dataset                        rec=1.000–1.000 fpo=0.039–0.039 mininj=1.000–1.000
+  hcrl_from_road  hyb_maxcal_ratecal  _all                               rec=0.997–0.997 fpo=0.052–0.052 mininj=0.986–1.000
+  hcrl_from_road  hyb_or_uni4         DoS_dataset                        rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  hcrl_from_road  hyb_or_uni4         Fuzzy_dataset                      rec=0.989–0.989 fpo=0.010–0.012 mininj=0.971–0.986
+  hcrl_from_road  hyb_or_uni4         gear_dataset                       rec=0.996–0.996 fpo=0.000–0.000 mininj=1.000–1.000
+  hcrl_from_road  hyb_or_uni4         RPM_dataset                        rec=1.000–1.000 fpo=0.000–0.000 mininj=1.000–1.000
+  hcrl_from_road  hyb_or_uni4         _all                               rec=0.996–0.996 fpo=0.003–0.003 mininj=0.972–0.986
+  hcrl_from_road  hyb_or_uni4_eq      DoS_dataset                        rec=1.000–1.000 fpo=0.000–0.000 mininj=  -  
+  hcrl_from_road  hyb_or_uni4_eq      Fuzzy_dataset                      rec=0.989–0.989 fpo=0.010–0.012 mininj=0.971–0.986
+  hcrl_from_road  hyb_or_uni4_eq      gear_dataset                       rec=0.996–0.996 fpo=0.000–0.000 mininj=1.000–1.000
+  hcrl_from_road  hyb_or_uni4_eq      RPM_dataset                        rec=1.000–1.000 fpo=0.000–0.000 mininj=1.000–1.000
+  hcrl_from_road  hyb_or_uni4_eq      _all                               rec=0.996–0.996 fpo=0.003–0.003 mininj=0.972–0.986
+avaliado hcrl_from_road 317s
+  mirgu           stat4_uni           suspension                         rec=0.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_uni           masquerade                         rec=0.000 fpo=0.000 mininj=0.000
+  mirgu           stat4_uni           real                               rec=0.831 fpo=0.000 mininj=0.000
+  mirgu           stat4_uni           Attack/Suspension_attacks/ID_07F_suspension_attack rec=0.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_uni           Attack/Suspension_attacks/ID_160_suspension_attack rec=0.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_uni           Attack/Suspension_attacks/ID_371_suspension_attack rec=0.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_uni           Attack/Suspension_attacks/ID_386_suspension_attack rec=0.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_uni           Attack/Suspension_attacks/ID_541_suspension_attack rec=0.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_bi            suspension                         rec=0.800 fpo=0.000 mininj=  -  
+  mirgu           stat4_bi            masquerade                         rec=0.004 fpo=0.004 mininj=0.000
+  mirgu           stat4_bi            real                               rec=0.824 fpo=0.009 mininj=0.000
+  mirgu           stat4_bi            Attack/Suspension_attacks/ID_07F_suspension_attack rec=0.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_bi            Attack/Suspension_attacks/ID_160_suspension_attack rec=1.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_bi            Attack/Suspension_attacks/ID_371_suspension_attack rec=1.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_bi            Attack/Suspension_attacks/ID_386_suspension_attack rec=1.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_bi            Attack/Suspension_attacks/ID_541_suspension_attack rec=1.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_rate_cal      suspension                         rec=0.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_rate_cal      masquerade                         rec=0.000 fpo=0.000 mininj=0.000
+  mirgu           stat4_rate_cal      real                               rec=0.922 fpo=0.000 mininj=0.534
+  mirgu           stat4_rate_cal      Attack/Suspension_attacks/ID_07F_suspension_attack rec=0.000 fpo=0.001 mininj=  -  
+  mirgu           stat4_rate_cal      Attack/Suspension_attacks/ID_160_suspension_attack rec=0.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_rate_cal      Attack/Suspension_attacks/ID_371_suspension_attack rec=0.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_rate_cal      Attack/Suspension_attacks/ID_386_suspension_attack rec=0.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_rate_cal      Attack/Suspension_attacks/ID_541_suspension_attack rec=0.000 fpo=0.001 mininj=  -  
+  mirgu           stat4_rate_cal_left suspension                         rec=0.000 fpo=0.001 mininj=  -  
+  mirgu           stat4_rate_cal_left masquerade                         rec=0.000 fpo=0.000 mininj=0.000
+  mirgu           stat4_rate_cal_left real                               rec=0.922 fpo=0.000 mininj=0.534
+  mirgu           stat4_rate_cal_left Attack/Suspension_attacks/ID_07F_suspension_attack rec=0.000 fpo=0.001 mininj=  -  
+  mirgu           stat4_rate_cal_left Attack/Suspension_attacks/ID_160_suspension_attack rec=0.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_rate_cal_left Attack/Suspension_attacks/ID_371_suspension_attack rec=0.000 fpo=0.000 mininj=  -  
+  mirgu           stat4_rate_cal_left Attack/Suspension_attacks/ID_386_suspension_attack rec=0.000 fpo=0.001 mininj=  -  
+  mirgu           stat4_rate_cal_left Attack/Suspension_attacks/ID_541_suspension_attack rec=0.000 fpo=0.001 mininj=  -  
+  mirgu           rf                  suspension                         rec=0.000–0.000 fpo=0.001–0.001 mininj=  -  
+  mirgu           rf                  masquerade                         rec=0.003–0.003 fpo=0.001–0.002 mininj=0.500–0.500
+  mirgu           rf                  real                               rec=0.846–0.853 fpo=0.001–0.001 mininj=0.466–0.518
+  mirgu           rf                  Attack/Suspension_attacks/ID_07F_suspension_attack rec=0.000–0.000 fpo=0.000–0.001 mininj=  -  
+  mirgu           rf                  Attack/Suspension_attacks/ID_160_suspension_attack rec=0.000–0.000 fpo=0.000–0.001 mininj=  -  
+  mirgu           rf                  Attack/Suspension_attacks/ID_371_suspension_attack rec=0.000–0.000 fpo=0.001–0.001 mininj=  -  
+  mirgu           rf                  Attack/Suspension_attacks/ID_386_suspension_attack rec=0.000–0.000 fpo=0.001–0.001 mininj=  -  
+  mirgu           rf                  Attack/Suspension_attacks/ID_541_suspension_attack rec=0.000–0.000 fpo=0.000–0.001 mininj=  -  
+  mirgu           hyb_maxcal_uni4     suspension                         rec=0.000–0.000 fpo=0.000–0.001 mininj=  -  
+  mirgu           hyb_maxcal_uni4     masquerade                         rec=0.003–0.003 fpo=0.001–0.001 mininj=0.500–0.500
+  mirgu           hyb_maxcal_uni4     real                               rec=0.887–0.890 fpo=0.001–0.001 mininj=0.466–0.506
+  mirgu           hyb_maxcal_uni4     Attack/Suspension_attacks/ID_07F_suspension_attack rec=0.000–0.000 fpo=0.000–0.001 mininj=  -  
+  mirgu           hyb_maxcal_uni4     Attack/Suspension_attacks/ID_160_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu           hyb_maxcal_uni4     Attack/Suspension_attacks/ID_371_suspension_attack rec=0.000–0.000 fpo=0.001–0.001 mininj=  -  
+  mirgu           hyb_maxcal_uni4     Attack/Suspension_attacks/ID_386_suspension_attack rec=0.000–0.000 fpo=0.000–0.001 mininj=  -  
+  mirgu           hyb_maxcal_uni4     Attack/Suspension_attacks/ID_541_suspension_attack rec=0.000–0.000 fpo=0.000–0.001 mininj=  -  
+  mirgu           hyb_maxcal_ratecal  suspension                         rec=0.000–0.000 fpo=0.001–0.001 mininj=  -  
+  mirgu           hyb_maxcal_ratecal  masquerade                         rec=0.003–0.003 fpo=0.001–0.001 mininj=0.500–0.500
+  mirgu           hyb_maxcal_ratecal  real                               rec=0.985–0.988 fpo=0.001–0.001 mininj=0.916–0.980
+  mirgu           hyb_maxcal_ratecal  Attack/Suspension_attacks/ID_07F_suspension_attack rec=0.000–0.000 fpo=0.001–0.001 mininj=  -  
+  mirgu           hyb_maxcal_ratecal  Attack/Suspension_attacks/ID_160_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu           hyb_maxcal_ratecal  Attack/Suspension_attacks/ID_371_suspension_attack rec=0.000–0.000 fpo=0.001–0.001 mininj=  -  
+  mirgu           hyb_maxcal_ratecal  Attack/Suspension_attacks/ID_386_suspension_attack rec=0.000–0.000 fpo=0.000–0.001 mininj=  -  
+  mirgu           hyb_maxcal_ratecal  Attack/Suspension_attacks/ID_541_suspension_attack rec=0.000–0.000 fpo=0.000–0.001 mininj=  -  
+  mirgu           hyb_or_uni4         suspension                         rec=0.000–0.000 fpo=0.001–0.001 mininj=  -  
+  mirgu           hyb_or_uni4         masquerade                         rec=0.003–0.003 fpo=0.001–0.002 mininj=0.500–0.500
+  mirgu           hyb_or_uni4         real                               rec=0.887–0.892 fpo=0.001–0.001 mininj=0.466–0.518
+  mirgu           hyb_or_uni4         Attack/Suspension_attacks/ID_07F_suspension_attack rec=0.000–0.000 fpo=0.000–0.001 mininj=  -  
+  mirgu           hyb_or_uni4         Attack/Suspension_attacks/ID_160_suspension_attack rec=0.000–0.000 fpo=0.000–0.001 mininj=  -  
+  mirgu           hyb_or_uni4         Attack/Suspension_attacks/ID_371_suspension_attack rec=0.000–0.000 fpo=0.001–0.001 mininj=  -  
+  mirgu           hyb_or_uni4         Attack/Suspension_attacks/ID_386_suspension_attack rec=0.000–0.000 fpo=0.001–0.001 mininj=  -  
+  mirgu           hyb_or_uni4         Attack/Suspension_attacks/ID_541_suspension_attack rec=0.000–0.000 fpo=0.000–0.001 mininj=  -  
+  mirgu           hyb_or_uni4_eq      suspension                         rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu           hyb_or_uni4_eq      masquerade                         rec=0.003–0.003 fpo=0.001–0.001 mininj=0.500–0.500
+  mirgu           hyb_or_uni4_eq      real                               rec=0.885–0.888 fpo=0.001–0.001 mininj=0.442–0.506
+  mirgu           hyb_or_uni4_eq      Attack/Suspension_attacks/ID_07F_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu           hyb_or_uni4_eq      Attack/Suspension_attacks/ID_160_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu           hyb_or_uni4_eq      Attack/Suspension_attacks/ID_371_suspension_attack rec=0.000–0.000 fpo=0.001–0.001 mininj=  -  
+  mirgu           hyb_or_uni4_eq      Attack/Suspension_attacks/ID_386_suspension_attack rec=0.000–0.000 fpo=0.000–0.001 mininj=  -  
+  mirgu           hyb_or_uni4_eq      Attack/Suspension_attacks/ID_541_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+avaliado mirgu 326s
+perfis ctt 327s
+treino ctt 329s
+  ctt impala semente 42 434s
+  ctt impala semente 7 534s
+  ctt impala semente 2026 632s
+  ctt impala semente 1 733s
+  ctt impala semente 2 832s
+  ctt impala semente 3 931s
+  ctt_impala      stat4_uni           _all                               rec=0.996 fpo=0.001 mininj=0.193
+  ctt_impala      stat4_uni           _all_noleak                        rec=0.995 fpo=0.002 mininj=0.193
+  ctt_impala      stat4_bi            _all                               rec=0.996 fpo=0.001 mininj=0.193
+  ctt_impala      stat4_bi            _all_noleak                        rec=0.995 fpo=0.002 mininj=0.193
+  ctt_impala      stat4_rate_cal      _all                               rec=1.000 fpo=0.002 mininj=0.972
+  ctt_impala      stat4_rate_cal      _all_noleak                        rec=1.000 fpo=0.002 mininj=0.972
+  ctt_impala      stat4_rate_cal_left _all                               rec=1.000 fpo=0.004 mininj=0.993
+  ctt_impala      stat4_rate_cal_left _all_noleak                        rec=1.000 fpo=0.004 mininj=0.993
+  ctt_impala      rf                  _all                               rec=1.000–1.000 fpo=0.000–0.001 mininj=0.993–1.000
+  ctt_impala      rf                  _all_noleak                        rec=1.000–1.000 fpo=0.000–0.001 mininj=0.993–1.000
+  ctt_impala      hyb_maxcal_uni4     _all                               rec=1.000–1.000 fpo=0.002–0.002 mininj=0.993–1.000
+  ctt_impala      hyb_maxcal_uni4     _all_noleak                        rec=1.000–1.000 fpo=0.002–0.002 mininj=0.993–1.000
+  ctt_impala      hyb_maxcal_ratecal  _all                               rec=1.000–1.000 fpo=0.002–0.002 mininj=0.993–1.000
+  ctt_impala      hyb_maxcal_ratecal  _all_noleak                        rec=1.000–1.000 fpo=0.002–0.003 mininj=0.993–1.000
+  ctt_impala      hyb_or_uni4         _all                               rec=1.000–1.000 fpo=0.002–0.002 mininj=0.993–1.000
+  ctt_impala      hyb_or_uni4         _all_noleak                        rec=1.000–1.000 fpo=0.002–0.002 mininj=0.993–1.000
+  ctt_impala      hyb_or_uni4_eq      _all                               rec=1.000–1.000 fpo=0.001–0.002 mininj=0.993–1.000
+  ctt_impala      hyb_or_uni4_eq      _all_noleak                        rec=1.000–1.000 fpo=0.002–0.002 mininj=0.993–1.000
+avaliado ctt_impala 943s
+  ctt traverse semente 42 1013s
+  ctt traverse semente 7 1080s
+  ctt traverse semente 2026 1146s
+  ctt traverse semente 1 1226s
+  ctt traverse semente 2 1298s
+  ctt traverse semente 3 1369s
+  ctt_traverse    stat4_uni           _all                               rec=0.719 fpo=0.002 mininj=0.086
+  ctt_traverse    stat4_uni           _all_noleak                        rec=0.766 fpo=0.002 mininj=0.087
+  ctt_traverse    stat4_bi            _all                               rec=0.719 fpo=0.002 mininj=0.086
+  ctt_traverse    stat4_bi            _all_noleak                        rec=0.766 fpo=0.003 mininj=0.087
+  ctt_traverse    stat4_rate_cal      _all                               rec=0.999 fpo=0.005 mininj=0.931
+  ctt_traverse    stat4_rate_cal      _all_noleak                        rec=0.999 fpo=0.006 mininj=0.930
+  ctt_traverse    stat4_rate_cal_left _all                               rec=1.000 fpo=0.007 mininj=0.948
+  ctt_traverse    stat4_rate_cal_left _all_noleak                        rec=1.000 fpo=0.008 mininj=0.947
+  ctt_traverse    rf                  _all                               rec=1.000–1.000 fpo=0.002–0.003 mininj=0.976–0.987
+  ctt_traverse    rf                  _all_noleak                        rec=1.000–1.000 fpo=0.002–0.003 mininj=0.976–0.987
+  ctt_traverse    hyb_maxcal_uni4     _all                               rec=1.000–1.000 fpo=0.005–0.005 mininj=0.984–0.991
+  ctt_traverse    hyb_maxcal_uni4     _all_noleak                        rec=1.000–1.000 fpo=0.005–0.006 mininj=0.984–0.991
+  ctt_traverse    hyb_maxcal_ratecal  _all                               rec=1.000–1.000 fpo=0.006–0.006 mininj=0.984–0.991
+  ctt_traverse    hyb_maxcal_ratecal  _all_noleak                        rec=1.000–1.000 fpo=0.006–0.007 mininj=0.984–0.991
+  ctt_traverse    hyb_or_uni4         _all                               rec=1.000–1.000 fpo=0.004–0.005 mininj=0.976–0.987
+  ctt_traverse    hyb_or_uni4         _all_noleak                        rec=1.000–1.000 fpo=0.005–0.006 mininj=0.976–0.987
+  ctt_traverse    hyb_or_uni4_eq      _all                               rec=1.000–1.000 fpo=0.004–0.005 mininj=0.976–0.987
+  ctt_traverse    hyb_or_uni4_eq      _all_noleak                        rec=1.000–1.000 fpo=0.004–0.005 mininj=0.976–0.987
+avaliado ctt_traverse 1394s
+  ctt silverado semente 42 1489s
+  ctt silverado semente 7 1583s
+  ctt silverado semente 2026 1668s
+  ctt silverado semente 1 1755s
+  ctt silverado semente 2 1838s
+  ctt silverado semente 3 1920s
+  ctt_silverado   stat4_uni           _all                               rec=0.912 fpo=0.004 mininj=0.260
+  ctt_silverado   stat4_bi            _all                               rec=0.881 fpo=0.000 mininj=0.000
+  ctt_silverado   stat4_rate_cal      _all                               rec=0.910 fpo=0.003 mininj=0.147
+  ctt_silverado   stat4_rate_cal_left _all                               rec=0.910 fpo=0.003 mininj=0.154
+  ctt_silverado   rf                  _all                               rec=0.990–0.996 fpo=0.004–0.004 mininj=0.971–0.975
+  ctt_silverado   hyb_maxcal_uni4     _all                               rec=0.947–0.971 fpo=0.006–0.006 mininj=0.949–0.963
+  ctt_silverado   hyb_maxcal_ratecal  _all                               rec=0.945–0.959 fpo=0.006–0.006 mininj=0.939–0.947
+  ctt_silverado   hyb_or_uni4         _all                               rec=0.990–0.996 fpo=0.006–0.006 mininj=0.976–0.981
+  ctt_silverado   hyb_or_uni4_eq      _all                               rec=0.945–0.959 fpo=0.005–0.006 mininj=0.946–0.955
+avaliado ctt_silverado 1934s
+  ctt subaru semente 42 2018s
+  ctt subaru semente 7 2103s
+  ctt subaru semente 2026 2189s
+  ctt subaru semente 1 2274s
+  ctt subaru semente 2 2358s
+  ctt subaru semente 3 2441s
+  ctt_subaru      stat4_uni           _all                               rec=0.988 fpo=0.000 mininj=0.010
+  ctt_subaru      stat4_bi            _all                               rec=0.809 fpo=0.000 mininj=0.004
+  ctt_subaru      stat4_rate_cal      _all                               rec=0.988 fpo=0.001 mininj=0.134
+  ctt_subaru      stat4_rate_cal_left _all                               rec=0.988 fpo=0.001 mininj=0.139
+  ctt_subaru      rf                  _all                               rec=0.999–0.999 fpo=0.001–0.001 mininj=0.994–0.997
+  ctt_subaru      hyb_maxcal_uni4     _all                               rec=0.999–1.000 fpo=0.001–0.001 mininj=0.994–0.994
+  ctt_subaru      hyb_maxcal_ratecal  _all                               rec=0.999–0.999 fpo=0.001–0.001 mininj=0.995–0.995
+  ctt_subaru      hyb_or_uni4         _all                               rec=0.999–1.000 fpo=0.001–0.001 mininj=0.994–0.997
+  ctt_subaru      hyb_or_uni4_eq      _all                               rec=0.999–1.000 fpo=0.001–0.001 mininj=0.994–0.994
+avaliado ctt_subaru 2452s
+  rf_ctt4 semente 42 2581s
+  rf_ctt4 semente 7 2724s
+  rf_ctt4 semente 2026 2848s
+  rf_ctt4 semente 1 2976s
+  rf_ctt4 semente 2 3097s
+  rf_ctt4 semente 3 3217s
+  mirgu_from_ctt  rf                  suspension                         rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  rf                  masquerade                         rec=0.000–0.000 fpo=0.000–0.000 mininj=0.000–0.000
+  mirgu_from_ctt  rf                  real                               rec=0.884–0.888 fpo=0.000–0.000 mininj=0.257–0.325
+  mirgu_from_ctt  rf                  Attack/Suspension_attacks/ID_07F_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  rf                  Attack/Suspension_attacks/ID_160_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  rf                  Attack/Suspension_attacks/ID_371_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  rf                  Attack/Suspension_attacks/ID_386_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  rf                  Attack/Suspension_attacks/ID_541_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_maxcal_uni4     suspension                         rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_maxcal_uni4     masquerade                         rec=0.000–0.000 fpo=0.000–0.000 mininj=0.000–0.000
+  mirgu_from_ctt  hyb_maxcal_uni4     real                               rec=0.882–0.888 fpo=0.000–0.000 mininj=0.249–0.313
+  mirgu_from_ctt  hyb_maxcal_uni4     Attack/Suspension_attacks/ID_07F_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_maxcal_uni4     Attack/Suspension_attacks/ID_160_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_maxcal_uni4     Attack/Suspension_attacks/ID_371_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_maxcal_uni4     Attack/Suspension_attacks/ID_386_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_maxcal_uni4     Attack/Suspension_attacks/ID_541_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_maxcal_ratecal  suspension                         rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_maxcal_ratecal  masquerade                         rec=0.000–0.000 fpo=0.000–0.000 mininj=0.000–0.000
+  mirgu_from_ctt  hyb_maxcal_ratecal  real                               rec=0.980–0.981 fpo=0.000–0.000 mininj=0.703–0.727
+  mirgu_from_ctt  hyb_maxcal_ratecal  Attack/Suspension_attacks/ID_07F_suspension_attack rec=0.000–0.000 fpo=0.001–0.001 mininj=  -  
+  mirgu_from_ctt  hyb_maxcal_ratecal  Attack/Suspension_attacks/ID_160_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_maxcal_ratecal  Attack/Suspension_attacks/ID_371_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_maxcal_ratecal  Attack/Suspension_attacks/ID_386_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_maxcal_ratecal  Attack/Suspension_attacks/ID_541_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_or_uni4         suspension                         rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_or_uni4         masquerade                         rec=0.000–0.000 fpo=0.000–0.000 mininj=0.000–0.000
+  mirgu_from_ctt  hyb_or_uni4         real                               rec=0.884–0.888 fpo=0.000–0.000 mininj=0.257–0.325
+  mirgu_from_ctt  hyb_or_uni4         Attack/Suspension_attacks/ID_07F_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_or_uni4         Attack/Suspension_attacks/ID_160_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_or_uni4         Attack/Suspension_attacks/ID_371_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_or_uni4         Attack/Suspension_attacks/ID_386_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_or_uni4         Attack/Suspension_attacks/ID_541_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_or_uni4_eq      suspension                         rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_or_uni4_eq      masquerade                         rec=0.000–0.000 fpo=0.000–0.000 mininj=0.000–0.000
+  mirgu_from_ctt  hyb_or_uni4_eq      real                               rec=0.882–0.884 fpo=0.000–0.000 mininj=0.201–0.241
+  mirgu_from_ctt  hyb_or_uni4_eq      Attack/Suspension_attacks/ID_07F_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_or_uni4_eq      Attack/Suspension_attacks/ID_160_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_or_uni4_eq      Attack/Suspension_attacks/ID_371_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_or_uni4_eq      Attack/Suspension_attacks/ID_386_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+  mirgu_from_ctt  hyb_or_uni4_eq      Attack/Suspension_attacks/ID_541_suspension_attack rec=0.000–0.000 fpo=0.000–0.000 mininj=  -  
+avaliado mirgu_from_ctt 3226s
+Salvo em notebooks/output/ec_final_v2.json (3227s)

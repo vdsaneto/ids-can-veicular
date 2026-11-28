@@ -1,0 +1,18 @@
+% Gerado por scripts/e7_tabelas_latex.py a partir de e5_fase2.json. Não editar.
+\providecommand{\fx}[3]{\begin{tabular}[t]{@{}c@{}}#1\\[-3pt]{\tiny[#2--#3]}\end{tabular}}
+\begin{tabular}{llcccc}
+\hline
+\textbf{Condição} & \textbf{Medida} & RF & Unilateral & Fusão & OU 2$\times$ \\
+\hline
+DoS, \textit{fuzzing}, 0x0D0, 0x354 & detectadas & 10/10 & 10/10 & 10/10 & 10/10 \\ % src: results.basic_short_0_150.<det>|q0.999|k1.{dos,fuzzing,spoof_0d0,spoof_354}.detected
+0x2A3 (10\,Hz, fora do treino) & detectadas & 4/10 & 10/10 & 10/10 & 10/10 \\ % src: results.basic_short_0_150.<det>|q0.999|k1.spoof_2a3
+ & latência mediana (ms) & 3027 & 237 & 237 & 237 \\ % src: results.basic_short_0_150.<det>|q0.999|k1.spoof_2a3
+ & sustentação & 0,01 & 1,00 & 1,00 & 1,00 \\ % src: results.basic_short_0_150.<det>|q0.999|k1.spoof_2a3
+\hline
+0x354 + 2 quadros/s & detectadas & 10/10 & 3/10 & 10/10 & 10/10 \\ % src: results.basic_short_0_150.<det>|q0.999|k1.spoof_354_low
+ & latência mediana (ms) & 43 & 1643 & 86 & 43 \\ % src: results.basic_short_0_150.<det>|q0.999|k1.spoof_354_low
+ & sustentação & 0,83 & 0,03 & 0,34 & 0,84 \\ % src: results.basic_short_0_150.<det>|q0.999|k1.spoof_354_low
+\hline
+Fundo$^{d}$ & alertas/s & 0,37 & 0,51 & 0,67 & 0,85 \\ % src: results.basic_short_0_150.<det>|q0.999|k1.*.bg_alerts_per_s.mean (média das 6 condições)
+\hline
+\end{tabular}

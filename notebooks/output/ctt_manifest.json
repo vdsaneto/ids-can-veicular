@@ -1,0 +1,48 @@
+{
+ "source": "data/raw/ctt/v1/extracted/can-train-and-test",
+ "n_csv": 236,
+ "n_distinct_csv": 174,
+ "n_lines_total": 193241081,
+ "ts_inversions_total": 7028,
+ "ts_inversions_involving_attack": 6931,
+ "ts_inversion_max_s": 0.00789499282836914,
+ "fields_with_whitespace_stripped": 1,
+ "md5_with_conflicting_vehicle": [],
+ "vehicle_readme_vs_content_mismatch": [
+  {
+   "set": "set_01",
+   "subset": "test_04_unknown_vehicle_unknown_attack",
+   "vehicle_readme": "silverado",
+   "vehicle": "traverse",
+   "n": 12
+  }
+ ],
+ "fingerprint_min_jaccard_best": 0.2407,
+ "fingerprint_max_jaccard_second": 0.7937,
+ "per_vehicle": {
+  "impala": {
+   "n_files": 32,
+   "n_frames": 24991085,
+   "n_attack": 133662,
+   "hours": 4.826
+  },
+  "silverado": {
+   "n_files": 42,
+   "n_frames": 32611728,
+   "n_attack": 350839,
+   "hours": 3.485
+  },
+  "subaru": {
+   "n_files": 52,
+   "n_frames": 29297418,
+   "n_attack": 354558,
+   "hours": 5.37
+  },
+  "traverse": {
+   "n_files": 48,
+   "n_frames": 53262045,
+   "n_attack": 321245,
+   "hours": 7.583
+  }
+ }
+}

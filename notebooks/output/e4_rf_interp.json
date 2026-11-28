@@ -1,0 +1,562 @@
+{
+ "params": {
+  "q": 0.999,
+  "n_perm": 5,
+  "seed": 42,
+  "freq_band_frames": 2.5,
+  "road_features": "w1s_abs"
+ },
+ "road": {
+  "theta_rf": 0.02,
+  "theta_stat4_uni": 2750000.0,
+  "theta_stat4_uni_frames": 2.75,
+  "n_pos": 503,
+  "n_other": 50904,
+  "impurity_importance": {
+   "z_freq_hz": 0.11243319259665618,
+   "z_mean_iat": 0.1767765265558077,
+   "z_min_iat": 0.31911512989530566,
+   "z_payload_entropy_bits": 0.15515534199485997,
+   "z_mean_ham_bits": 0.16438873104996238,
+   "z_frac_changing_bytes": 0.0721310779074083
+  },
+  "auc_other": 0.845377210257237,
+  "permutation_auc_drop": {
+   "z_freq_hz": {
+    "mean": 0.0023338985417996174,
+    "max": 0.0031433862642157306
+   },
+   "z_mean_iat": {
+    "mean": 0.009043171428758878,
+    "max": 0.011696343235573226
+   },
+   "z_min_iat": {
+    "mean": 0.029679552732325188,
+    "max": 0.034169159957745276
+   },
+   "z_payload_entropy_bits": {
+    "mean": 0.05453188069445967,
+    "max": 0.06399394377097467
+   },
+   "z_mean_ham_bits": {
+    "mean": 0.022507025269411306,
+    "max": 0.02649389299906979
+   },
+   "z_frac_changing_bytes": {
+    "mean": 0.006638684317167876,
+    "max": 0.01037990585482862
+   }
+  },
+  "pos_counts": {
+   "both": 239,
+   "rf_only": 84,
+   "stat_only": 4,
+   "neither": 176
+  },
+  "rf_only": {
+   "median_z": {
+    "z_freq_hz": 0.0,
+    "z_mean_iat": -1.1123775150895434,
+    "z_min_iat": -3.3964866234730646,
+    "z_payload_entropy_bits": -0.26270734606703455,
+    "z_mean_ham_bits": -0.4195003504061759,
+    "z_frac_changing_bytes": 0.0
+   },
+   "freq_frames_hist": {
+    "0": 63,
+    "1": 20,
+    "2": 1
+   },
+   "still_alert_if_zeroed": {
+    "z_freq_hz": 0.9761904761904762,
+    "z_mean_iat": 0.7738095238095238,
+    "z_min_iat": 0.2857142857142857,
+    "z_payload_entropy_bits": 0.2857142857142857,
+    "z_mean_ham_bits": 0.5714285714285714,
+    "z_frac_changing_bytes": 0.8809523809523809
+   },
+   "alert_with_only_this_feature": {
+    "z_freq_hz": 0.0,
+    "z_mean_iat": 0.0,
+    "z_min_iat": 0.0,
+    "z_payload_entropy_bits": 0.0,
+    "z_mean_ham_bits": 0.011904761904761904,
+    "z_frac_changing_bytes": 0.05952380952380952
+   },
+   "by_unit": {
+    "correlated_signal_masquerade": 34,
+    "reverse_light_off_masquerade": 24,
+    "fuzzing": 13,
+    "max_speedometer_masquerade": 9,
+    "reverse_light_on_masquerade": 4
+   }
+  },
+  "calibration_same_freq_band": {
+   "n": 1366,
+   "rf_alert_rate": 0.008784773060029283,
+   "median_z": {
+    "z_freq_hz": 1000000.0,
+    "z_mean_iat": -26.937025853777016,
+    "z_min_iat": -4.080287045484573,
+    "z_payload_entropy_bits": 0.7772353564215531,
+    "z_mean_ham_bits": 1.852915774359923,
+    "z_frac_changing_bytes": 1.3489815189531904
+   }
+  },
+  "attacked_same_freq_band": {
+   "n": 25,
+   "rf_alert_rate": 0.84,
+   "median_z": {
+    "z_freq_hz": 1000000.0,
+    "z_mean_iat": -167.30690050508326,
+    "z_min_iat": -50.02420044177154,
+    "z_payload_entropy_bits": 0.1697438936788869,
+    "z_mean_ham_bits": 1.5346134714367887,
+    "z_frac_changing_bytes": 125000.0
+   }
+  }
+ },
+ "elapsed_s": 327.9974875450134,
+ "ctt_lovo": {
+  "impala": {
+   "theta_rf": 0.005,
+   "theta_stat4_uni": 1323523.2152129167,
+   "theta_stat4_uni_frames": 1.3235232152129166,
+   "n_pos": 866,
+   "n_other": 46123,
+   "impurity_importance": {
+    "z_freq_hz": 0.28737847204179445,
+    "z_mean_iat": 0.40442065779718417,
+    "z_min_iat": 0.22898123440258097,
+    "z_payload_entropy_bits": 0.04950025511441833,
+    "z_mean_ham_bits": 0.0047666912910500564,
+    "z_frac_changing_bytes": 0.02495268935297202
+   },
+   "auc_other": 0.9994119299138827,
+   "permutation_auc_drop": {
+    "z_freq_hz": {
+     "mean": 0.004611952606493141,
+     "max": 0.005002025660976073
+    },
+    "z_mean_iat": {
+     "mean": 0.010657918461725414,
+     "max": 0.011349935424702084
+    },
+    "z_min_iat": {
+     "mean": 0.00040869481488368107,
+     "max": 0.000851310876294753
+    },
+    "z_payload_entropy_bits": {
+     "mean": 0.0012938618441631577,
+     "max": 0.002329597748444434
+    },
+    "z_mean_ham_bits": {
+     "mean": 2.4199776288513773e-05,
+     "max": 2.979281376302989e-05
+    },
+    "z_frac_changing_bytes": {
+     "mean": 0.0005123287420186973,
+     "max": 0.0006303683708673846
+    }
+   },
+   "pos_counts": {
+    "both": 734,
+    "rf_only": 130,
+    "stat_only": 0,
+    "neither": 2
+   },
+   "rf_only": {
+    "median_z": {
+     "z_freq_hz": 1000000.0,
+     "z_mean_iat": -99.95906678869434,
+     "z_min_iat": -64.74592539285028,
+     "z_payload_entropy_bits": 13.522685846911912,
+     "z_mean_ham_bits": 0.0,
+     "z_frac_changing_bytes": 0.0
+    },
+    "freq_frames_hist": {
+     "0": 14,
+     "1": 116
+    },
+    "still_alert_if_zeroed": {
+     "z_freq_hz": 0.9692307692307692,
+     "z_mean_iat": 0.9461538461538461,
+     "z_min_iat": 0.9769230769230769,
+     "z_payload_entropy_bits": 0.9538461538461539,
+     "z_mean_ham_bits": 1.0,
+     "z_frac_changing_bytes": 1.0
+    },
+    "alert_with_only_this_feature": {
+     "z_freq_hz": 0.0,
+     "z_mean_iat": 0.5846153846153846,
+     "z_min_iat": 0.0,
+     "z_payload_entropy_bits": 0.007692307692307693,
+     "z_mean_ham_bits": 0.015384615384615385,
+     "z_frac_changing_bytes": 0.0
+    },
+    "by_unit": {
+     "fuzzing": 104,
+     "systematic": 25,
+     "interval": 1
+    }
+   },
+   "calibration_same_freq_band": {
+    "n": 1320,
+    "rf_alert_rate": 0.0022727272727272726,
+    "median_z": {
+     "z_freq_hz": 1000000.0,
+     "z_mean_iat": -0.01618970645916913,
+     "z_min_iat": -0.07479738992920298,
+     "z_payload_entropy_bits": 0.0,
+     "z_mean_ham_bits": 0.0,
+     "z_frac_changing_bytes": 0.0
+    }
+   },
+   "attacked_same_freq_band": {
+    "n": 145,
+    "rf_alert_rate": 0.993103448275862,
+    "median_z": {
+     "z_freq_hz": 1000000.0,
+     "z_mean_iat": -114.61396982172269,
+     "z_min_iat": -86.74325883957613,
+     "z_payload_entropy_bits": 25298.383699222883,
+     "z_mean_ham_bits": 0.0011833171218889173,
+     "z_frac_changing_bytes": 0.0
+    }
+   }
+  },
+  "traverse": {
+   "theta_rf": 0.03,
+   "theta_stat4_uni": 2155639.0622295663,
+   "theta_stat4_uni_frames": 2.1556390622295662,
+   "n_pos": 5249,
+   "n_other": 66119,
+   "impurity_importance": {
+    "z_freq_hz": 0.2682583073795008,
+    "z_mean_iat": 0.39750904675985166,
+    "z_min_iat": 0.24818818898566927,
+    "z_payload_entropy_bits": 0.02380432863871886,
+    "z_mean_ham_bits": 0.005603999629395431,
+    "z_frac_changing_bytes": 0.05663612860686405
+   },
+   "auc_other": 0.9954750412186119,
+   "permutation_auc_drop": {
+    "z_freq_hz": {
+     "mean": 0.025326284710666093,
+     "max": 0.025551321038893904
+    },
+    "z_mean_iat": {
+     "mean": 0.07338175548787892,
+     "max": 0.07541192513953066
+    },
+    "z_min_iat": {
+     "mean": 0.005043400001194609,
+     "max": 0.0053281602439099185
+    },
+    "z_payload_entropy_bits": {
+     "mean": 0.002593959405089685,
+     "max": 0.002911642038949891
+    },
+    "z_mean_ham_bits": {
+     "mean": -0.0007748823281677586,
+     "max": -0.0004126709068935641
+    },
+    "z_frac_changing_bytes": {
+     "mean": 0.00499108002301778,
+     "max": 0.005084636549494093
+    }
+   },
+   "pos_counts": {
+    "both": 1202,
+    "rf_only": 3933,
+    "stat_only": 0,
+    "neither": 114
+   },
+   "rf_only": {
+    "median_z": {
+     "z_freq_hz": 1000000.0,
+     "z_mean_iat": -129.0494426707924,
+     "z_min_iat": -110.70577226956748,
+     "z_payload_entropy_bits": 507.5396291822745,
+     "z_mean_ham_bits": 0.7511007177309303,
+     "z_frac_changing_bytes": 0.0
+    },
+    "freq_frames_hist": {
+     "0": 170,
+     "1": 3239,
+     "2": 524
+    },
+    "still_alert_if_zeroed": {
+     "z_freq_hz": 0.9036359013475719,
+     "z_mean_iat": 0.467581998474447,
+     "z_min_iat": 0.9832189168573608,
+     "z_payload_entropy_bits": 0.969997457411645,
+     "z_mean_ham_bits": 0.9997457411645054,
+     "z_frac_changing_bytes": 0.9855072463768116
+    },
+    "alert_with_only_this_feature": {
+     "z_freq_hz": 0.13323162979913553,
+     "z_mean_iat": 0.7564200355962369,
+     "z_min_iat": 0.0,
+     "z_payload_entropy_bits": 0.0,
+     "z_mean_ham_bits": 0.0,
+     "z_frac_changing_bytes": 0.0
+    },
+    "by_unit": {
+     "fuzzing": 2635,
+     "systematic": 1100,
+     "standstill": 43,
+     "speed-accessory": 36,
+     "speed": 34,
+     "force-neutral": 31,
+     "rpm": 28,
+     "rpm-accessory": 26
+    }
+   },
+   "calibration_same_freq_band": {
+    "n": 275,
+    "rf_alert_rate": 0.0036363636363636364,
+    "median_z": {
+     "z_freq_hz": 1000000.0,
+     "z_mean_iat": -0.2332319816027525,
+     "z_min_iat": 0.04851767099196947,
+     "z_payload_entropy_bits": 0.0,
+     "z_mean_ham_bits": 0.0,
+     "z_frac_changing_bytes": 0.0
+    }
+   },
+   "attacked_same_freq_band": {
+    "n": 4187,
+    "rf_alert_rate": 0.9847145927871984,
+    "median_z": {
+     "z_freq_hz": 1000000.0,
+     "z_mean_iat": -136.154512420932,
+     "z_min_iat": -128.63502341446494,
+     "z_payload_entropy_bits": 188230.45055901757,
+     "z_mean_ham_bits": 0.6726247681842131,
+     "z_frac_changing_bytes": 0.0
+    }
+   }
+  },
+  "silverado": {
+   "theta_rf": 0.23841000000000348,
+   "theta_stat4_uni": 1548794.940695399,
+   "theta_stat4_uni_frames": 1.548794940695399,
+   "n_pos": 3068,
+   "n_other": 113196,
+   "impurity_importance": {
+    "z_freq_hz": 0.2852799723315361,
+    "z_mean_iat": 0.4071798399086333,
+    "z_min_iat": 0.2275397966192295,
+    "z_payload_entropy_bits": 0.051985920823789535,
+    "z_mean_ham_bits": 0.0038803364554611305,
+    "z_frac_changing_bytes": 0.02413413386135034
+   },
+   "auc_other": 0.997327766464122,
+   "permutation_auc_drop": {
+    "z_freq_hz": {
+     "mean": 0.010078646627996957,
+     "max": 0.010477436582060351
+    },
+    "z_mean_iat": {
+     "mean": 0.02974199042465746,
+     "max": 0.030124316107013938
+    },
+    "z_min_iat": {
+     "mean": 0.002145253599656849,
+     "max": 0.002569657938443104
+    },
+    "z_payload_entropy_bits": {
+     "mean": 0.000660467003662224,
+     "max": 0.001276499363082828
+    },
+    "z_mean_ham_bits": {
+     "mean": 0.0001751165255101661,
+     "max": 0.00030321321262383183
+    },
+    "z_frac_changing_bytes": {
+     "mean": 0.0005349016644896176,
+     "max": 0.001148090540698088
+    }
+   },
+   "pos_counts": {
+    "both": 1443,
+    "rf_only": 1557,
+    "stat_only": 18,
+    "neither": 50
+   },
+   "rf_only": {
+    "median_z": {
+     "z_freq_hz": 1000000.0,
+     "z_mean_iat": -225.895908765873,
+     "z_min_iat": -86.46580860411207,
+     "z_payload_entropy_bits": 1.9662609346752395,
+     "z_mean_ham_bits": 0.0,
+     "z_frac_changing_bytes": 0.0
+    },
+    "freq_frames_hist": {
+     "0": 35,
+     "1": 1522
+    },
+    "still_alert_if_zeroed": {
+     "z_freq_hz": 0.75208734746307,
+     "z_mean_iat": 0.09248554913294797,
+     "z_min_iat": 0.0,
+     "z_payload_entropy_bits": 0.9775208734746307,
+     "z_mean_ham_bits": 1.0,
+     "z_frac_changing_bytes": 0.9955041746949261
+    },
+    "alert_with_only_this_feature": {
+     "z_freq_hz": 0.0,
+     "z_mean_iat": 0.0,
+     "z_min_iat": 0.0,
+     "z_payload_entropy_bits": 0.0,
+     "z_mean_ham_bits": 0.0,
+     "z_frac_changing_bytes": 0.0
+    },
+    "by_unit": {
+     "fuzzing": 1430,
+     "systematic": 52,
+     "rpm-accessory": 48,
+     "rpm": 26,
+     "speed-accessory": 1
+    }
+   },
+   "calibration_same_freq_band": {
+    "n": 528,
+    "rf_alert_rate": 0.07196969696969698,
+    "median_z": {
+     "z_freq_hz": 1000000.0,
+     "z_mean_iat": -0.018354310220848886,
+     "z_min_iat": -0.13429567540259216,
+     "z_payload_entropy_bits": -0.06901178687470667,
+     "z_mean_ham_bits": 0.0,
+     "z_frac_changing_bytes": 0.0
+    }
+   },
+   "attacked_same_freq_band": {
+    "n": 2123,
+    "rf_alert_rate": 0.9712670748940179,
+    "median_z": {
+     "z_freq_hz": 1000000.0,
+     "z_mean_iat": -247.776942283469,
+     "z_min_iat": -96.33534541683038,
+     "z_payload_entropy_bits": 5.041427192953229,
+     "z_mean_ham_bits": 0.0,
+     "z_frac_changing_bytes": 0.0
+    }
+   }
+  },
+  "subaru": {
+   "theta_rf": 0.31134000000000017,
+   "theta_stat4_uni": 2883601.075010834,
+   "theta_stat4_uni_frames": 2.8836010750108336,
+   "n_pos": 3041,
+   "n_other": 71409,
+   "impurity_importance": {
+    "z_freq_hz": 0.25036791088020593,
+    "z_mean_iat": 0.39407139660553453,
+    "z_min_iat": 0.2749384926486987,
+    "z_payload_entropy_bits": 0.05219382390297628,
+    "z_mean_ham_bits": 0.004461774978671939,
+    "z_frac_changing_bytes": 0.023966600983912636
+   },
+   "auc_other": 0.9777544880904734,
+   "permutation_auc_drop": {
+    "z_freq_hz": {
+     "mean": 0.0009920053839572729,
+     "max": 0.001243520928614683
+    },
+    "z_mean_iat": {
+     "mean": 0.02650277047334839,
+     "max": 0.026811660765322598
+    },
+    "z_min_iat": {
+     "mean": -0.0008922792757086739,
+     "max": 2.9907240950310943e-05
+    },
+    "z_payload_entropy_bits": {
+     "mean": 0.00043504455571039544,
+     "max": 0.0006871942103191531
+    },
+    "z_mean_ham_bits": {
+     "mean": -0.00011774781699591674,
+     "max": 6.650786472017778e-05
+    },
+    "z_frac_changing_bytes": {
+     "mean": -0.0013192065793406593,
+     "max": -0.001280052477226512
+    }
+   },
+   "pos_counts": {
+    "both": 1622,
+    "rf_only": 1260,
+    "stat_only": 32,
+    "neither": 127
+   },
+   "rf_only": {
+    "median_z": {
+     "z_freq_hz": 1000000.0,
+     "z_mean_iat": -534.476407705962,
+     "z_min_iat": -162.00011689188113,
+     "z_payload_entropy_bits": 3.322322043155224,
+     "z_mean_ham_bits": 1.1064015089659949,
+     "z_frac_changing_bytes": 2.023472278429786
+    },
+    "freq_frames_hist": {
+     "0": 24,
+     "1": 1134,
+     "2": 102
+    },
+    "still_alert_if_zeroed": {
+     "z_freq_hz": 0.8873015873015873,
+     "z_mean_iat": 0.0007936507936507937,
+     "z_min_iat": 0.0,
+     "z_payload_entropy_bits": 0.9809523809523809,
+     "z_mean_ham_bits": 0.9984126984126984,
+     "z_frac_changing_bytes": 1.0
+    },
+    "alert_with_only_this_feature": {
+     "z_freq_hz": 0.0,
+     "z_mean_iat": 0.0,
+     "z_min_iat": 0.0,
+     "z_payload_entropy_bits": 0.0,
+     "z_mean_ham_bits": 0.0,
+     "z_frac_changing_bytes": 0.0
+    },
+    "by_unit": {
+     "fuzzing": 638,
+     "systematic": 612,
+     "rpm": 5,
+     "triple": 3,
+     "DoS": 1,
+     "speed": 1
+    }
+   },
+   "calibration_same_freq_band": {
+    "n": 57,
+    "rf_alert_rate": 0.22807017543859648,
+    "median_z": {
+     "z_freq_hz": 1000000.0,
+     "z_mean_iat": -2204.302959058119,
+     "z_min_iat": -4408.042382546632,
+     "z_payload_entropy_bits": 124999.99999999978,
+     "z_mean_ham_bits": 500000.0,
+     "z_frac_changing_bytes": 125000.0
+    }
+   },
+   "attacked_same_freq_band": {
+    "n": 1255,
+    "rf_alert_rate": 0.9944223107569721,
+    "median_z": {
+     "z_freq_hz": 1000000.0,
+     "z_mean_iat": -533.9018557202708,
+     "z_min_iat": -161.1913465781977,
+     "z_payload_entropy_bits": 3.382175393520978,
+     "z_mean_ham_bits": 1.1444744354961516,
+     "z_frac_changing_bytes": 2.023472278429786
+    }
+   }
+  }
+ }
+}

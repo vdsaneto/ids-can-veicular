@@ -1,0 +1,13 @@
+{
+  "channel": "vcan0",
+  "calib_capture": "road/ambient/ambient_dyno_drive_extended_short",
+  "seconds": 40.0,
+  "n_evals": 30404,
+  "n_frames_received": 63628,
+  "theta_rf@q0.99": 0.06,
+  "theta_baseline@q0.99": 8000000.0,
+  "theta_rf@q0.999": 0.15,
+  "theta_baseline@q0.999": 72000000.0,
+  "theta_rf@q0.9999": 0.3387909999999829,
+  "theta_baseline@q0.9999": 97000000.0
+}

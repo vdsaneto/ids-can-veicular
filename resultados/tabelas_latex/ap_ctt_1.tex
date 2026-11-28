@@ -1,0 +1,35 @@
+% Gerado por scripts/e7_tabelas_latex.py a partir de ec_final_v2.json. Não editar.
+\providecommand{\fx}[3]{\begin{tabular}[t]{@{}c@{}}#1\\[-3pt]{\tiny[#2--#3]}\end{tabular}}
+\begin{tabular}{lrrccccccc}
+\hline
+ & & & \multicolumn{6}{c}{\textit{recall}} & \texttt{FP\_other} \\
+\textbf{Tipo} & \textbf{n} & \textbf{ID desc.} & Unilateral & Bilateral & RF & Fusão & OU 2$\times$ & OU =  & Fusão \\
+\hline
+\multicolumn{10}{l}{\textit{Impala}} \\
+\quad \textit{DoS} & 77 & 10\,\% & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & \fx{0,011}{0,010}{0,012} \\ % src: targets.ctt_impala.rf.range.units.type:DoS.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{fuzzing} & 5.880 & 98\,\% & 0,991 & 0,991 & 1,000 & 1,000 & 1,000 & 1,000 & \fx{0,001}{0,000}{0,001} \\ % src: targets.ctt_impala.rf.range.units.type:fuzzing.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{systematic} & 1.043 & 97\,\% & 0,986 & 0,986 & 0,999 & 0,999 & 0,999 & 0,999 & \fx{0,001}{0,000}{0,001} \\ % src: targets.ctt_impala.rf.range.units.type:systematic.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{interval} & 444 & 0\,\% & 0,964 & 0,964 & 1,000 & 1,000 & 1,000 & 1,000 & \fx{0,001}{0,000}{0,001} \\ % src: targets.ctt_impala.rf.range.units.type:interval.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{double} & 22 & 0\,\% & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 0,000 \\ % src: targets.ctt_impala.rf.range.units.type:double.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{triple} & 45 & 0\,\% & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 0,000 \\ % src: targets.ctt_impala.rf.range.units.type:triple.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{force-neutral} & 40 & 0\,\% & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 0,000 \\ % src: targets.ctt_impala.rf.range.units.type:force-neutral.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{rpm} & 33 & 0\,\% & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & \fx{0,000}{0,000}{0,002} \\ % src: targets.ctt_impala.rf.range.units.type:rpm.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{speed} & 18 & 0\,\% & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 0,000 \\ % src: targets.ctt_impala.rf.range.units.type:speed.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{standstill}$^{\dagger}$ & 37 & 0\,\% & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 0,000 \\ % src: targets.ctt_impala.rf.range.units.type:standstill.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad média dos arquivos & 7.626 & 89\,\% & 0,995 & 0,995 & 1,000 & 1,000 & 1,000 & 1,000 & 0,002 \\ % src: targets.ctt_impala.rf.range.units._all_noleak.operating.q0.999.recall (+ stat4_*, hyb_*)
+\multicolumn{10}{l}{\textit{Traverse}} \\
+\quad \textit{DoS} & 76 & 25\,\% & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 0,004 \\ % src: targets.ctt_traverse.rf.range.units.type:DoS.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{fuzzing} & 102.460 & 97\,\% & 0,974 & 0,974 & 0,998 & 0,998 & 0,998 & 0,998 & \fx{0,016}{0,015}{0,017} \\ % src: targets.ctt_traverse.rf.range.units.type:fuzzing.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{systematic} & 40.365 & 97\,\% & 0,976 & 0,976 & 0,999 & \fx{1,000}{0,999}{1,000} & 0,999 & 0,999 & \fx{0,017}{0,016}{0,017} \\ % src: targets.ctt_traverse.rf.range.units.type:systematic.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{interval} & 333 & 0\,\% & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & \fx{0,002}{0,001}{0,002} \\ % src: targets.ctt_traverse.rf.range.units.type:interval.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{double} & 84 & 0\,\% & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 0,001 \\ % src: targets.ctt_traverse.rf.range.units.type:double.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{triple} & 195 & 0\,\% & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & 1,000 & \fx{0,006}{0,005}{0,006} \\ % src: targets.ctt_traverse.rf.range.units.type:triple.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{force-neutral} & 49 & 0\,\% & 0,392 & 0,392 & 1,000 & 1,000 & 1,000 & 1,000 & 0,007 \\ % src: targets.ctt_traverse.rf.range.units.type:force-neutral.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{rpm} & 44 & 0\,\% & 0,477 & 0,477 & 1,000 & 1,000 & 1,000 & 1,000 & \fx{0,003}{0,002}{0,003} \\ % src: targets.ctt_traverse.rf.range.units.type:rpm.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{speed} & 51 & 0\,\% & 0,500 & 0,500 & 1,000 & 1,000 & 1,000 & 1,000 & 0,003 \\ % src: targets.ctt_traverse.rf.range.units.type:speed.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{standstill} & 60 & 0\,\% & 0,250 & 0,250 & 1,000 & 1,000 & 1,000 & 1,000 & 0,001 \\ % src: targets.ctt_traverse.rf.range.units.type:standstill.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{rpm-accessory}$^{\dagger}$ & 58 & 0\,\% & 0,521 & 0,521 & 1,000 & 1,000 & 1,000 & 1,000 & 0,000 \\ % src: targets.ctt_traverse.rf.range.units.type:rpm-accessory.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad \textit{speed-accessory}$^{\dagger}$ & 36 & 0\,\% & 0,000 & 0,000 & 1,000 & 1,000 & 1,000 & 1,000 & 0,000 \\ % src: targets.ctt_traverse.rf.range.units.type:speed-accessory.operating.q0.999.recall (+ stat4_*, hyb_*)
+\quad média dos arquivos & 143.717 & 96\,\% & 0,766 & 0,766 & 1,000 & 1,000 & 1,000 & 1,000 & \fx{0,006}{0,005}{0,006} \\ % src: targets.ctt_traverse.rf.range.units._all_noleak.operating.q0.999.recall (+ stat4_*, hyb_*)
+\hline
+\end{tabular}

@@ -1,0 +1,19 @@
+% Gerado por scripts/e7_tabelas_latex.py a partir de ec_final_v2.json. Não editar.
+\providecommand{\fx}[3]{\begin{tabular}[t]{@{}c@{}}#1\\[-3pt]{\tiny[#2--#3]}\end{tabular}}
+\begin{tabular}{lccccc}
+\hline
+ & Unilateral & \multicolumn{2}{c}{RF} & \multicolumn{2}{c}{Fusão} \\
+\textbf{Unidade} & \textit{recall} & \textit{recall} & \texttt{FP\_other} & \textit{recall} & \texttt{FP\_other} \\
+\hline
+ROAD, média de 9 capturas & 0,000 & \fx{0,355}{0,350}{0,366} & 0,002 & \fx{0,327}{0,288}{0,337} & 0,002 \\ % src: targets.road.rf.range.units._masquerade.operating.q0.999.recall
+ROAD, agregado (245 pares) & 0,000 & \fx{0,288}{0,278}{0,290} & --- & \fx{0,251}{0,237}{0,261} & --- \\ % src: targets.road.rf.range.units._masquerade.operating.q0.999.recall_pooled
+\quad \texttt{correlated\_signal} & 0,000 & \fx{1,000}{0,958}{1,000} & \fx{0,001}{0,000}{0,001} & \fx{1,000}{0,833}{1,000} & \fx{0,002}{0,001}{0,002} \\ % src: targets.road.rf.range.units.correlated_signal_masquerade.operating.q0.999.recall
+\quad \texttt{reverse\_light\_off} & 0,000 & \fx{0,460}{0,430}{0,489} & \fx{0,002}{0,002}{0,003} & \fx{0,338}{0,307}{0,367} & 0,002 \\ % src: targets.road.rf.range.units.reverse_light_off_masquerade.operating.q0.999.recall
+\quad \texttt{max\_speedometer} & 0,000 & \fx{0,088}{0,072}{0,112} & \fx{0,002}{0,001}{0,002} & \fx{0,076}{0,056}{0,088} & 0,001 \\ % src: targets.road.rf.range.units.max_speedometer_masquerade.operating.q0.999.recall
+\quad \texttt{reverse\_light\_on} & 0,000 & \fx{0,076}{0,055}{0,076} & \fx{0,001}{0,001}{0,002} & \fx{0,065}{0,055}{0,076} & \fx{0,001}{0,000}{0,001} \\ % src: targets.road.rf.range.units.reverse_light_on_masquerade.operating.q0.999.recall
+\quad \texttt{max\_engine\_coolant\_temp} & 0,000 & 0,000 & 0,005 & 0,000 & \fx{0,005}{0,003}{0,005} \\ % src: targets.road.rf.range.units.max_engine_coolant_temp_masquerade.operating.q0.999.recall
+HCRL $\to$ ROAD (RF do HCRL) & 0,000 & 0,013 & 0,000 & \fx{0,009}{0,005}{0,013} & 0,000 \\ % src: targets.road_from_hcrl.rf.range.units._masquerade.operating.q0.999.recall
+CAN-MIRGU (RF do ROAD) & 0,000 & 0,003 & \fx{0,001}{0,001}{0,002} & 0,003 & 0,001 \\ % src: targets.mirgu.rf.range.units.masquerade.operating.q0.999.recall
+CAN-MIRGU (RF do ctt) & --- & 0,000 & 0,000 & 0,000 & 0,000 \\ % src: targets.mirgu_from_ctt.rf.range.units.masquerade.operating.q0.999.recall
+\hline
+\end{tabular}

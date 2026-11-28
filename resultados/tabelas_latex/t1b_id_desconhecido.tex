@@ -1,0 +1,17 @@
+% Gerado por scripts/e7_tabelas_latex.py a partir de ec_final_v2.json. Não editar.
+\providecommand{\fx}[3]{\begin{tabular}[t]{@{}c@{}}#1\\[-3pt]{\tiny[#2--#3]}\end{tabular}}
+\begin{tabular}{lrccccccc}
+\hline
+ & & & \multicolumn{2}{c}{Unilateral} & \multicolumn{2}{c}{RF} & \multicolumn{2}{c}{Fusão} \\
+\textbf{Unidade} & \textbf{ID conh.} & \textbf{ID desc.} & média & agreg. & média & agreg. & média & agreg. \\
+\hline
+ROAD fabricação & 258 & 54\,\% & 0,867 & 0,942 & 0,900 & 0,977 & 0,967 & 0,992 \\ % src: targets.road.stat4_uni.units._fabricacao.operating.q0.999.recall_known_id (+ _pooled; units.unknown_share, n_pos, n_pos_unknown_id)
+HCRL (4 capturas) & 2.884 & 98\,\% & 0,726 & 0,465 & \fx{0,999}{0,999}{1,000} & \fx{0,999}{0,998}{0,999} & \fx{0,999}{0,999}{1,000} & \fx{0,999}{0,998}{0,999} \\ % src: targets.hcrl.stat4_uni.units._all.operating.q0.999.recall_known_id (+ _pooled; units.unknown_share, n_pos, n_pos_unknown_id)
+\quad HCRL \textit{Fuzzy} & 1.885 & 99\,\% & 0,184 & 0,184 & \fx{0,998}{0,997}{0,999} & \fx{0,998}{0,997}{0,999} & \fx{0,998}{0,997}{0,999} & \fx{0,998}{0,997}{0,999} \\ % src: targets.hcrl.stat4_uni.units.Fuzzy_dataset.operating.q0.999.recall_known_id (+ _pooled; units.unknown_share, n_pos, n_pos_unknown_id)
+CAN-MIRGU, injeções & 2.720 & 73\,\% & 0,770 & 0,769 & \fx{0,840}{0,835}{0,844} & \fx{0,832}{0,826}{0,836} & \fx{0,880}{0,877}{0,883} & \fx{0,857}{0,855}{0,861} \\ % src: targets.mirgu.stat4_uni.units.real.operating.q0.999.recall_known_id (+ _pooled; units.unknown_share, n_pos, n_pos_unknown_id)
+ctt Impala & 853 & 89\,\% & 0,924 & 0,845 & \fx{0,999}{0,998}{0,999} & \fx{0,999}{0,998}{0,999} & \fx{0,999}{0,998}{0,999} & \fx{0,999}{0,998}{0,999} \\ % src: targets.ctt_impala.stat4_uni.units._all_noleak.operating.q0.999.recall_known_id (+ _pooled; units.unknown_share, n_pos, n_pos_unknown_id)
+ctt Traverse & 5.155 & 96\,\% & 0,583 & 0,227 & \fx{0,991}{0,989}{0,992} & \fx{0,973}{0,969}{0,979} & \fx{0,992}{0,991}{0,993} & \fx{0,979}{0,976}{0,982} \\ % src: targets.ctt_traverse.stat4_uni.units._all_noleak.operating.q0.999.recall_known_id (+ _pooled; units.unknown_share, n_pos, n_pos_unknown_id)
+ctt Silverado & 3.068 & 93\,\% & 0,784 & 0,476 & \fx{0,985}{0,983}{0,990} & \fx{0,978}{0,978}{0,981} & \fx{0,957}{0,942}{0,967} & \fx{0,968}{0,963}{0,973} \\ % src: targets.ctt_silverado.stat4_uni.units._all.operating.q0.999.recall_known_id (+ _pooled; units.unknown_share, n_pos, n_pos_unknown_id)
+ctt Forester & 3.041 & 95\,\% & 0,830 & 0,544 & \fx{0,977}{0,976}{0,977} & \fx{0,947}{0,946}{0,948} & \fx{0,980}{0,980}{0,981} & \fx{0,957}{0,957}{0,958} \\ % src: targets.ctt_subaru.stat4_uni.units._all.operating.q0.999.recall_known_id (+ _pooled; units.unknown_share, n_pos, n_pos_unknown_id)
+\hline
+\end{tabular}

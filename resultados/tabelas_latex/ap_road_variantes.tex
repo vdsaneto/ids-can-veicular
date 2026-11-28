@@ -1,0 +1,24 @@
+% Gerado por scripts/e7_tabelas_latex.py a partir de ec_final_v2.json. Não editar.
+\providecommand{\fx}[3]{\begin{tabular}[t]{@{}c@{}}#1\\[-3pt]{\tiny[#2--#3]}\end{tabular}}
+\begin{tabular}{lrrcccccccc}
+\hline
+ & & & \multicolumn{6}{c}{\textit{recall}} & \texttt{FP\_other} & \textit{recall} \\
+\textbf{Variante} & \textbf{n} & \textbf{ID desc.} & Unilateral & Bilateral & RF & Fusão & OU 2$\times$ & OU =  & Fusão & RF do HCRL \\
+\hline
+\multicolumn{11}{l}{\textit{Fabricação}} \\
+\quad \texttt{correlated\_signal} & 34 & 0\,\% & 1,000 & 0,936 & 1,000 & 1,000 & 1,000 & 1,000 & \fx{0,001}{0,001}{0,002} & \fx{0,576}{0,023}{0,890} \\ % src: targets.road.rf.range.units.correlated_signal.operating.q0.999.recall (+ stat4_*, hyb_*; road_from_hcrl.rf)
+\quad \texttt{max\_speedometer} & 94 & 0\,\% & 1,000 & 0,968 & 1,000 & 1,000 & 1,000 & 1,000 & 0,001 & 1,000 \\ % src: targets.road.rf.range.units.max_speedometer.operating.q0.999.recall (+ stat4_*, hyb_*; road_from_hcrl.rf)
+\quad \texttt{reverse\_light\_off} & 49 & 0\,\% & 1,000 & 0,980 & 1,000 & 1,000 & 1,000 & 1,000 & 0,002 & 1,000 \\ % src: targets.road.rf.range.units.reverse_light_off.operating.q0.999.recall (+ stat4_*, hyb_*; road_from_hcrl.rf)
+\quad \texttt{reverse\_light\_on} & 62 & 0\,\% & 1,000 & 0,953 & 1,000 & 1,000 & 1,000 & 1,000 & \fx{0,001}{0,000}{0,001} & 1,000 \\ % src: targets.road.rf.range.units.reverse_light_on.operating.q0.999.recall (+ stat4_*, hyb_*; road_from_hcrl.rf)
+\quad \texttt{max\_engine\_coolant\_temp} & 6 & 0\,\% & 0,667 & 0,000 & 0,000 & 0,667 & 0,667 & 0,667 & \fx{0,005}{0,003}{0,005} & 0,000 \\ % src: targets.road.rf.range.units.max_engine_coolant_temp.operating.q0.999.recall (+ stat4_*, hyb_*; road_from_hcrl.rf)
+\quad \texttt{fuzzing} & 320 & 96\,\% & 0,977 & 0,977 & 1,000 & 1,000 & 1,000 & 1,000 & \fx{0,003}{0,003}{0,005} & 1,000 \\ % src: targets.road.rf.range.units.fuzzing.operating.q0.999.recall (+ stat4_*, hyb_*; road_from_hcrl.rf)
+\quad média das capturas & 565 & 54\,\% & 0,966 & 0,875 & 0,909 & 0,970 & 0,970 & 0,970 & 0,002 & \fx{0,832}{0,731}{0,889} \\ % src: targets.road.rf.range.units._fabricacao.operating.q0.999.recall (+ stat4_*, hyb_*; road_from_hcrl.rf)
+\multicolumn{11}{l}{\textit{Masquerade}} \\
+\quad \texttt{correlated\_signal} & 34 & 0\,\% & 0,000 & 0,000 & \fx{1,000}{0,958}{1,000} & \fx{1,000}{0,833}{1,000} & \fx{1,000}{0,958}{1,000} & \fx{0,979}{0,833}{1,000} & \fx{0,002}{0,001}{0,002} & 0,000 \\ % src: targets.road.rf.range.units.correlated_signal_masquerade.operating.q0.999.recall (+ stat4_*, hyb_*; road_from_hcrl.rf)
+\quad \texttt{max\_speedometer} & 94 & 0\,\% & 0,000 & 0,000 & \fx{0,088}{0,072}{0,112} & \fx{0,076}{0,056}{0,088} & \fx{0,088}{0,072}{0,112} & \fx{0,068}{0,048}{0,088} & 0,001 & 0,024 \\ % src: targets.road.rf.range.units.max_speedometer_masquerade.operating.q0.999.recall (+ stat4_*, hyb_*; road_from_hcrl.rf)
+\quad \texttt{reverse\_light\_off} & 49 & 0\,\% & 0,000 & 0,000 & \fx{0,460}{0,430}{0,489} & \fx{0,338}{0,307}{0,367} & \fx{0,460}{0,430}{0,489} & \fx{0,297}{0,266}{0,327} & 0,002 & 0,021 \\ % src: targets.road.rf.range.units.reverse_light_off_masquerade.operating.q0.999.recall (+ stat4_*, hyb_*; road_from_hcrl.rf)
+\quad \texttt{reverse\_light\_on} & 62 & 0\,\% & 0,000 & 0,000 & \fx{0,076}{0,055}{0,076} & \fx{0,065}{0,055}{0,076} & \fx{0,076}{0,055}{0,076} & \fx{0,065}{0,055}{0,076} & \fx{0,001}{0,000}{0,001} & 0,013 \\ % src: targets.road.rf.range.units.reverse_light_on_masquerade.operating.q0.999.recall (+ stat4_*, hyb_*; road_from_hcrl.rf)
+\quad \texttt{max\_engine\_coolant\_temp} & 6 & 0\,\% & 0,000 & 0,000 & 0,000 & 0,000 & 0,000 & 0,000 & \fx{0,005}{0,003}{0,005} & 0,000 \\ % src: targets.road.rf.range.units.max_engine_coolant_temp_masquerade.operating.q0.999.recall (+ stat4_*, hyb_*; road_from_hcrl.rf)
+\quad média das capturas & 245 & 0\,\% & 0,000 & 0,000 & \fx{0,355}{0,350}{0,366} & \fx{0,327}{0,288}{0,337} & \fx{0,355}{0,350}{0,366} & \fx{0,311}{0,282}{0,326} & 0,002 & 0,013 \\ % src: targets.road.rf.range.units._masquerade.operating.q0.999.recall (+ stat4_*, hyb_*; road_from_hcrl.rf)
+\hline
+\end{tabular}

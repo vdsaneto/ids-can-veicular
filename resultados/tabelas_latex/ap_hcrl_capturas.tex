@@ -1,0 +1,14 @@
+% Gerado por scripts/e7_tabelas_latex.py a partir de ec_final_v2.json. Não editar.
+\providecommand{\fx}[3]{\begin{tabular}[t]{@{}c@{}}#1\\[-3pt]{\tiny[#2--#3]}\end{tabular}}
+\begin{tabular}{lrrcccccccc}
+\hline
+ & & & \multicolumn{2}{c}{Unilateral} & \multicolumn{2}{c}{Bilateral} & \multicolumn{2}{c}{RF} & \multicolumn{2}{c}{Fusão} \\
+\textbf{Captura} & \textbf{n} & \textbf{ID desc.} & \textit{rec.} & FP\_o. & \textit{rec.} & FP\_o. & \textit{rec.} & FP\_o. & \textit{rec.} & FP\_o. \\
+\hline
+DoS & 644 & 100\,\% & 1,000 & 0,000 & 1,000 & 0,893 & 1,000 & \fx{0,001}{0,001}{0,002} & 1,000 & \fx{0,001}{0,001}{0,002} \\ % src: targets.hcrl.stat4_bi.units.DoS_dataset.operating.q0.999.fp_other (+ recall; stat4_uni, rf, hyb_maxcal_uni4)
+\textit{Fuzzy} & 135.621 & 99\,\% & 0,989 & 0,009 & 0,999 & 0,896 & 1,000 & \fx{0,015}{0,015}{0,017} & 1,000 & \fx{0,018}{0,017}{0,019} \\ % src: targets.hcrl.stat4_bi.units.Fuzzy_dataset.operating.q0.999.fp_other (+ recall; stat4_uni, rf, hyb_maxcal_uni4)
+\textit{Spoofing} (marcha) & 499 & 0\,\% & 0,994 & 0,000 & 0,998 & 0,776 & 1,000 & \fx{0,000}{0,000}{0,001} & 1,000 & \fx{0,000}{0,000}{0,001} \\ % src: targets.hcrl.stat4_bi.units.gear_dataset.operating.q0.999.fp_other (+ recall; stat4_uni, rf, hyb_maxcal_uni4)
+\textit{Spoofing} (RPM) & 500 & 0\,\% & 1,000 & 0,000 & 1,000 & 0,707 & 1,000 & 0,000 & 1,000 & 0,000 \\ % src: targets.hcrl.stat4_bi.units.RPM_dataset.operating.q0.999.fp_other (+ recall; stat4_uni, rf, hyb_maxcal_uni4)
+Média das 4 capturas & 137.264 & 98\,\% & 0,996 & 0,002 & 0,999 & 0,818 & 1,000 & \fx{0,004}{0,004}{0,005} & 1,000 & 0,005 \\ % src: targets.hcrl.stat4_bi.units._all.operating.q0.999.fp_other (+ recall; stat4_uni, rf, hyb_maxcal_uni4)
+\hline
+\end{tabular}

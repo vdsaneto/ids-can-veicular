@@ -1,0 +1,683 @@
+{
+  "gap_threshold_s": 1.0,
+  "road": {
+    "ambient": {
+      "ambient_dyno_drive_basic_long": {
+        "n_frames": 2991272,
+        "n_label_benign": 2991272,
+        "n_label_attack": 0,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 1250.944,
+        "active_sec": 1250.944,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106
+      },
+      "ambient_dyno_drive_basic_short": {
+        "n_frames": 1063624,
+        "n_label_benign": 1063624,
+        "n_label_attack": 0,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 444.751,
+        "active_sec": 444.751,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106
+      },
+      "ambient_dyno_drive_benign_anomaly": {
+        "n_frames": 771519,
+        "n_label_benign": 771519,
+        "n_label_attack": 0,
+        "n_label_unknown": 0,
+        "n_segments": 3,
+        "span_sec": 456.456,
+        "active_sec": 430.53,
+        "gap_removed_sec": 25.926,
+        "n_unique_ids": 106
+      },
+      "ambient_dyno_drive_extended_long": {
+        "n_frames": 1424208,
+        "n_label_benign": 1424208,
+        "n_label_attack": 0,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 657.876,
+        "active_sec": 657.876,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106
+      },
+      "ambient_dyno_drive_extended_short": {
+        "n_frames": 790442,
+        "n_label_benign": 790442,
+        "n_label_attack": 0,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 359.81,
+        "active_sec": 359.81,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106
+      },
+      "ambient_dyno_drive_radio_infotainment": {
+        "n_frames": 932852,
+        "n_label_benign": 932852,
+        "n_label_attack": 0,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 390.456,
+        "active_sec": 390.456,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106
+      },
+      "ambient_dyno_drive_winter": {
+        "n_frames": 114148,
+        "n_label_benign": 114148,
+        "n_label_attack": 0,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 47.731,
+        "active_sec": 47.731,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106
+      },
+      "ambient_dyno_exercise_all_bits": {
+        "n_frames": 4419422,
+        "n_label_benign": 4419422,
+        "n_label_attack": 0,
+        "n_label_unknown": 0,
+        "n_segments": 5,
+        "span_sec": 2172.804,
+        "active_sec": 2137.806,
+        "gap_removed_sec": 34.998,
+        "n_unique_ids": 106
+      },
+      "ambient_dyno_idle_radio_infotainment": {
+        "n_frames": 1572318,
+        "n_label_benign": 1572318,
+        "n_label_attack": 0,
+        "n_label_unknown": 0,
+        "n_segments": 2,
+        "span_sec": 660.784,
+        "active_sec": 658.433,
+        "gap_removed_sec": 2.351,
+        "n_unique_ids": 106
+      },
+      "ambient_dyno_reverse": {
+        "n_frames": 123047,
+        "n_label_benign": 123047,
+        "n_label_attack": 0,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 51.434,
+        "active_sec": 51.434,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106
+      },
+      "ambient_highway_street_driving_diagnostics": {
+        "n_frames": 1124751,
+        "n_label_benign": 1124751,
+        "n_label_attack": 0,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 469.942,
+        "active_sec": 469.942,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106
+      },
+      "ambient_highway_street_driving_long": {
+        "n_frames": 8821916,
+        "n_label_benign": 8821916,
+        "n_label_attack": 0,
+        "n_label_unknown": 0,
+        "n_segments": 12,
+        "span_sec": 3764.318,
+        "active_sec": 3729.47,
+        "gap_removed_sec": 34.847,
+        "n_unique_ids": 106
+      }
+    },
+    "attacks": {
+      "accelerator_attack_drive_1": {
+        "n_frames": 204760,
+        "n_label_benign": 0,
+        "n_label_attack": 0,
+        "n_label_unknown": 204760,
+        "n_segments": 1,
+        "span_sec": 86.463,
+        "active_sec": 86.463,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106
+      },
+      "accelerator_attack_drive_2": {
+        "n_frames": 171936,
+        "n_label_benign": 0,
+        "n_label_attack": 0,
+        "n_label_unknown": 171936,
+        "n_segments": 1,
+        "span_sec": 72.868,
+        "active_sec": 72.868,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106
+      },
+      "accelerator_attack_reverse_1": {
+        "n_frames": 202447,
+        "n_label_benign": 0,
+        "n_label_attack": 0,
+        "n_label_unknown": 202447,
+        "n_segments": 1,
+        "span_sec": 86.134,
+        "active_sec": 86.134,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106
+      },
+      "accelerator_attack_reverse_2": {
+        "n_frames": 249413,
+        "n_label_benign": 0,
+        "n_label_attack": 0,
+        "n_label_unknown": 249413,
+        "n_segments": 1,
+        "span_sec": 105.438,
+        "active_sec": 105.438,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106
+      },
+      "correlated_signal_attack_1": {
+        "n_frames": 81262,
+        "n_label_benign": 79175,
+        "n_label_attack": 2087,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 33.102,
+        "active_sec": 33.102,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 1224,
+        "pattern_match_outside_window": 0
+      },
+      "correlated_signal_attack_1_masquerade": {
+        "n_frames": 79176,
+        "n_label_benign": 77089,
+        "n_label_attack": 2087,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 33.102,
+        "active_sec": 33.102,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 1224
+      },
+      "correlated_signal_attack_2": {
+        "n_frames": 69657,
+        "n_label_benign": 67516,
+        "n_label_attack": 2141,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 28.227,
+        "active_sec": 28.227,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 683,
+        "pattern_match_outside_window": 0
+      },
+      "correlated_signal_attack_2_masquerade": {
+        "n_frames": 67517,
+        "n_label_benign": 65376,
+        "n_label_attack": 2141,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 28.227,
+        "active_sec": 28.227,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 683
+      },
+      "correlated_signal_attack_3": {
+        "n_frames": 41829,
+        "n_label_benign": 40564,
+        "n_label_attack": 1265,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 16.964,
+        "active_sec": 16.964,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 105,
+        "target_frames_outside_window": 433,
+        "pattern_match_outside_window": 0
+      },
+      "correlated_signal_attack_3_masquerade": {
+        "n_frames": 40565,
+        "n_label_benign": 39300,
+        "n_label_attack": 1265,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 16.964,
+        "active_sec": 16.964,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 105,
+        "target_frames_outside_window": 433
+      },
+      "fuzzing_attack_1": {
+        "n_frames": 49342,
+        "n_label_benign": 48750,
+        "n_label_attack": 592,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 20.339,
+        "active_sec": 20.339,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 662,
+        "ff_payload_outside_window": 0
+      },
+      "fuzzing_attack_2": {
+        "n_frames": 32351,
+        "n_label_benign": 31999,
+        "n_label_attack": 352,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 13.365,
+        "active_sec": 13.365,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 443,
+        "ff_payload_outside_window": 1
+      },
+      "fuzzing_attack_3": {
+        "n_frames": 13238,
+        "n_label_benign": 13123,
+        "n_label_attack": 115,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 5.483,
+        "active_sec": 5.483,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 217,
+        "ff_payload_outside_window": 1
+      },
+      "max_engine_coolant_temp_attack": {
+        "n_frames": 61923,
+        "n_label_benign": 61880,
+        "n_label_attack": 43,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 25.876,
+        "active_sec": 25.876,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 217,
+        "pattern_match_outside_window": 0
+      },
+      "max_engine_coolant_temp_attack_masquerade": {
+        "n_frames": 61881,
+        "n_label_benign": 61838,
+        "n_label_attack": 43,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 25.876,
+        "active_sec": 25.876,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 217
+      },
+      "max_speedometer_attack_1": {
+        "n_frames": 213397,
+        "n_label_benign": 210952,
+        "n_label_attack": 2445,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 88.022,
+        "active_sec": 88.022,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 6358,
+        "pattern_match_outside_window": 0
+      },
+      "max_speedometer_attack_1_masquerade": {
+        "n_frames": 210953,
+        "n_label_benign": 208508,
+        "n_label_attack": 2445,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 88.022,
+        "active_sec": 88.022,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 6358
+      },
+      "max_speedometer_attack_2": {
+        "n_frames": 145894,
+        "n_label_benign": 142753,
+        "n_label_attack": 3141,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 59.697,
+        "active_sec": 59.697,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 2830,
+        "pattern_match_outside_window": 0
+      },
+      "max_speedometer_attack_2_masquerade": {
+        "n_frames": 142754,
+        "n_label_benign": 139613,
+        "n_label_attack": 3141,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 59.697,
+        "active_sec": 59.697,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 2830
+      },
+      "max_speedometer_attack_3": {
+        "n_frames": 213551,
+        "n_label_benign": 207443,
+        "n_label_attack": 6108,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 86.767,
+        "active_sec": 86.767,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 2570,
+        "pattern_match_outside_window": 0
+      },
+      "max_speedometer_attack_3_masquerade": {
+        "n_frames": 207444,
+        "n_label_benign": 201336,
+        "n_label_attack": 6108,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 86.767,
+        "active_sec": 86.767,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 2570
+      },
+      "reverse_light_off_attack_1": {
+        "n_frames": 67902,
+        "n_label_benign": 67229,
+        "n_label_attack": 673,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 28.11,
+        "active_sec": 28.11,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 2139,
+        "pattern_match_outside_window": 330
+      },
+      "reverse_light_off_attack_1_masquerade": {
+        "n_frames": 67230,
+        "n_label_benign": 66557,
+        "n_label_attack": 673,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 28.11,
+        "active_sec": 28.11,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 2139
+      },
+      "reverse_light_off_attack_2": {
+        "n_frames": 99628,
+        "n_label_benign": 97256,
+        "n_label_attack": 2372,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 40.665,
+        "active_sec": 40.665,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 1695,
+        "pattern_match_outside_window": 367
+      },
+      "reverse_light_off_attack_2_masquerade": {
+        "n_frames": 97257,
+        "n_label_benign": 94885,
+        "n_label_attack": 2372,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 40.665,
+        "active_sec": 40.665,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 1695
+      },
+      "reverse_light_off_attack_3": {
+        "n_frames": 140855,
+        "n_label_benign": 138420,
+        "n_label_attack": 2435,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 57.885,
+        "active_sec": 57.885,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 3355,
+        "pattern_match_outside_window": 788
+      },
+      "reverse_light_off_attack_3_masquerade": {
+        "n_frames": 138421,
+        "n_label_benign": 135986,
+        "n_label_attack": 2435,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 57.885,
+        "active_sec": 57.885,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 3355
+      },
+      "reverse_light_on_attack_1": {
+        "n_frames": 133237,
+        "n_label_benign": 131245,
+        "n_label_attack": 1992,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 54.85,
+        "active_sec": 54.85,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 3494,
+        "pattern_match_outside_window": 12
+      },
+      "reverse_light_on_attack_1_masquerade": {
+        "n_frames": 131246,
+        "n_label_benign": 129254,
+        "n_label_attack": 1992,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 54.85,
+        "active_sec": 54.85,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 3494
+      },
+      "reverse_light_on_attack_2": {
+        "n_frames": 175945,
+        "n_label_benign": 172255,
+        "n_label_attack": 3690,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 72.021,
+        "active_sec": 72.021,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 3513,
+        "pattern_match_outside_window": 12
+      },
+      "reverse_light_on_attack_2_masquerade": {
+        "n_frames": 172256,
+        "n_label_benign": 168566,
+        "n_label_attack": 3690,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 72.021,
+        "active_sec": 72.021,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 3513
+      },
+      "reverse_light_on_attack_3": {
+        "n_frames": 156052,
+        "n_label_benign": 153700,
+        "n_label_attack": 2352,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 64.259,
+        "active_sec": 64.259,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 4075,
+        "pattern_match_outside_window": 12
+      },
+      "reverse_light_on_attack_3_masquerade": {
+        "n_frames": 153701,
+        "n_label_benign": 151349,
+        "n_label_attack": 2352,
+        "n_label_unknown": 0,
+        "n_segments": 1,
+        "span_sec": 64.259,
+        "active_sec": 64.259,
+        "gap_removed_sec": 0.0,
+        "n_unique_ids": 106,
+        "target_frames_outside_window": 4075
+      }
+    },
+    "label_validation": {
+      "correlated_signal_attack_1": {
+        "n_injected_fabrication_rule": 2087,
+        "n_injected_masquerade_baseline": 2087,
+        "ratio": 1.0
+      },
+      "correlated_signal_attack_2": {
+        "n_injected_fabrication_rule": 2141,
+        "n_injected_masquerade_baseline": 2141,
+        "ratio": 1.0
+      },
+      "correlated_signal_attack_3": {
+        "n_injected_fabrication_rule": 1265,
+        "n_injected_masquerade_baseline": 1265,
+        "ratio": 1.0
+      },
+      "max_engine_coolant_temp_attack": {
+        "n_injected_fabrication_rule": 43,
+        "n_injected_masquerade_baseline": 43,
+        "ratio": 1.0
+      },
+      "max_speedometer_attack_1": {
+        "n_injected_fabrication_rule": 2445,
+        "n_injected_masquerade_baseline": 2445,
+        "ratio": 1.0
+      },
+      "max_speedometer_attack_2": {
+        "n_injected_fabrication_rule": 3141,
+        "n_injected_masquerade_baseline": 3141,
+        "ratio": 1.0
+      },
+      "max_speedometer_attack_3": {
+        "n_injected_fabrication_rule": 6108,
+        "n_injected_masquerade_baseline": 6108,
+        "ratio": 1.0
+      },
+      "reverse_light_off_attack_1": {
+        "n_injected_fabrication_rule": 673,
+        "n_injected_masquerade_baseline": 673,
+        "ratio": 1.0
+      },
+      "reverse_light_off_attack_2": {
+        "n_injected_fabrication_rule": 2372,
+        "n_injected_masquerade_baseline": 2372,
+        "ratio": 1.0
+      },
+      "reverse_light_off_attack_3": {
+        "n_injected_fabrication_rule": 2435,
+        "n_injected_masquerade_baseline": 2435,
+        "ratio": 1.0
+      },
+      "reverse_light_on_attack_1": {
+        "n_injected_fabrication_rule": 1992,
+        "n_injected_masquerade_baseline": 1992,
+        "ratio": 1.0
+      },
+      "reverse_light_on_attack_2": {
+        "n_injected_fabrication_rule": 3690,
+        "n_injected_masquerade_baseline": 3690,
+        "ratio": 1.0
+      },
+      "reverse_light_on_attack_3": {
+        "n_injected_fabrication_rule": 2352,
+        "n_injected_masquerade_baseline": 2352,
+        "ratio": 1.0
+      }
+    }
+  },
+  "hcrl": {
+    "DoS_dataset": {
+      "n_frames": 3665771,
+      "n_label_benign": 3078250,
+      "n_label_attack": 587521,
+      "n_label_unknown": 0,
+      "n_segments": 2,
+      "span_sec": 2832.67,
+      "active_sec": 2810.311,
+      "gap_removed_sec": 22.358,
+      "n_unique_ids": 27,
+      "attack_frames_per_segment": {
+        "0": 587521
+      }
+    },
+    "Fuzzy_dataset": {
+      "n_frames": 3838860,
+      "n_label_benign": 3347013,
+      "n_label_attack": 491847,
+      "n_label_unknown": 0,
+      "n_segments": 2,
+      "span_sec": 5487.155,
+      "active_sec": 2947.673,
+      "gap_removed_sec": 2539.482,
+      "n_unique_ids": 2048,
+      "attack_frames_per_segment": {
+        "0": 491847
+      }
+    },
+    "gear_dataset": {
+      "n_frames": 4443142,
+      "n_label_benign": 3845890,
+      "n_label_attack": 597252,
+      "n_label_unknown": 0,
+      "n_segments": 2,
+      "span_sec": 8019.002,
+      "active_sec": 2430.877,
+      "gap_removed_sec": 5588.126,
+      "n_unique_ids": 26,
+      "attack_frames_per_segment": {
+        "0": 597252
+      }
+    },
+    "RPM_dataset": {
+      "n_frames": 4621702,
+      "n_label_benign": 3966805,
+      "n_label_attack": 654897,
+      "n_label_unknown": 0,
+      "n_segments": 2,
+      "span_sec": 10179.014,
+      "active_sec": 2434.079,
+      "gap_removed_sec": 7744.935,
+      "n_unique_ids": 26,
+      "attack_frames_per_segment": {
+        "0": 654897
+      }
+    },
+    "normal_run_data": {
+      "n_frames": 988871,
+      "n_label_benign": 988871,
+      "n_label_attack": 0,
+      "n_label_unknown": 0,
+      "n_segments": 1,
+      "span_sec": 506.437,
+      "active_sec": 506.437,
+      "gap_removed_sec": 0.0,
+      "n_unique_ids": 27,
+      "n_bad_lines_discarded": 1
+    }
+  }
+}

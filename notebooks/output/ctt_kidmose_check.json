@@ -1,0 +1,111 @@
+{
+ "params": {
+  "sample_per_group": 200000,
+  "seed": 42
+ },
+ "negative_delta": {
+  "n_dropped": 7028,
+  "n_dropped_label1": 4153,
+  "n_dropped_in_benign_files": 0,
+  "by_attack_type": {
+   "DoS": {
+    "n_attack": 483764,
+    "n_attack_dropped": 29,
+    "n_dropped": 31
+   },
+   "force-neutral": {
+    "n_attack": 19148,
+    "n_attack_dropped": 197,
+    "n_dropped": 356
+   },
+   "rpm": {
+    "n_attack": 16811,
+    "n_attack_dropped": 123,
+    "n_dropped": 257
+   },
+   "standstill": {
+    "n_attack": 19130,
+    "n_attack_dropped": 93,
+    "n_dropped": 193
+   },
+   "double": {
+    "n_attack": 41376,
+    "n_attack_dropped": 409,
+    "n_dropped": 803
+   },
+   "fuzzing": {
+    "n_attack": 224403,
+    "n_attack_dropped": 0,
+    "n_dropped": 0
+   },
+   "interval": {
+    "n_attack": 135139,
+    "n_attack_dropped": 2297,
+    "n_dropped": 3495
+   },
+   "speed": {
+    "n_attack": 24902,
+    "n_attack_dropped": 69,
+    "n_dropped": 146
+   },
+   "systematic": {
+    "n_attack": 65970,
+    "n_attack_dropped": 0,
+    "n_dropped": 0
+   },
+   "triple": {
+    "n_attack": 111650,
+    "n_attack_dropped": 881,
+    "n_dropped": 1639
+   },
+   "rpm-accessory": {
+    "n_attack": 10487,
+    "n_attack_dropped": 9,
+    "n_dropped": 14
+   },
+   "speed-accessory": {
+    "n_attack": 7524,
+    "n_attack_dropped": 46,
+    "n_dropped": 94
+   }
+  }
+ },
+ "time_delta_separation": {
+  "impala": {
+   "median_delta_us": {
+    "attack_frame": 631.0939788818359,
+    "benign_in_attack_file": 11.920928955078125,
+    "benign_file": 248.90899658203125
+   },
+   "auc_attack_vs_benign_same_files": 0.3473968515920413,
+   "auc_benign_attackfile_vs_benign_file": 0.6719293690375
+  },
+  "silverado": {
+   "median_delta_us": {
+    "attack_frame": 611.0668182373047,
+    "benign_in_attack_file": 9.059906005859375,
+    "benign_file": 230.0739288330078
+   },
+   "auc_attack_vs_benign_same_files": 0.28417022695,
+   "auc_benign_attackfile_vs_benign_file": 0.7343329356375
+  },
+  "subaru": {
+   "median_delta_us": {
+    "attack_frame": 509.9773406982422,
+    "benign_in_attack_file": 11.920928955078125,
+    "benign_file": 247.955322265625
+   },
+   "auc_attack_vs_benign_same_files": 0.3484006031875,
+   "auc_benign_attackfile_vs_benign_file": 0.6758730648125
+  },
+  "traverse": {
+   "median_delta_us": {
+    "attack_frame": 707.8647613525391,
+    "benign_in_attack_file": 10.013580322265625,
+    "benign_file": 240.08750915527344
+   },
+   "auc_attack_vs_benign_same_files": 0.2964540647,
+   "auc_benign_attackfile_vs_benign_file": 0.70660062265
+  }
+ }
+}
